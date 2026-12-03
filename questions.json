@@ -1783,34 +1783,34 @@
  {
   "id": "q59",
   "type": "single",
-  "section": "Describe the business value of Microsoft Power Platform",
-  "text": "A team is planning a Power Pages site where customers submit requests.<br><br>Where is the information entered through the site stored?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A company wants its Copilot Studio agent to answer questions from its own SharePoint documents instead of relying only on what the AI model learned in training.<br><br>Which approach does Copilot Studio use to do this?",
   "options": [
    {
     "id": "a",
-    "text": "In Microsoft Dataverse",
-    "explanation": "Correct. Power Pages connects to Dataverse, so information entered through the site is stored as structured data in Dataverse tables."
+    "text": "Retrieval-Augmented Generation: it retrieves relevant passages from the knowledge sources and generates a response grounded in them",
+    "explanation": "Correct. Copilot Studio uses Retrieval-Augmented Generation. It searches the configured knowledge sources, combines the retrieved content with the question, and generates a grounded response."
    },
    {
     "id": "b",
-    "text": "In a Microsoft Excel workbook on each visitor's computer",
-    "explanation": "This is incorrect. Submissions from a Power Pages site are stored in Dataverse, not on visitors' computers."
+    "text": "It retrains the AI model on the documents before every conversation",
+    "explanation": "This is incorrect. The content is retrieved at question time and given to the model as context; the model is not retrained."
    },
    {
     "id": "c",
-    "text": "In a Power BI report",
-    "explanation": "This is incorrect. Power BI can analyze the data, but it is not where the submitted data is stored."
+    "text": "It only returns answers that a maker has typed into topics word for word",
+    "explanation": "This is incorrect. With knowledge sources, the agent generates responses grounded in the retrieved content."
    },
    {
     "id": "d",
-    "text": "Nowhere, because Power Pages sites cannot collect data",
-    "explanation": "This is incorrect. Power Pages sites let external users submit structured requests, upload documents, and track progress."
+    "text": "It requires every document to be converted into a Power BI report",
+    "explanation": "This is incorrect. SharePoint sites, documents, websites, uploaded files, and Dataverse tables can be used as knowledge sources directly."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "Power Pages sites use the same business data stored in Microsoft Dataverse that apps and flows use. Because Power Pages connects to Dataverse, information entered through the site can be used right away, for example to trigger Power Automate workflows or to be reviewed in Power Apps. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/4-describe-value-power-pages-build-websites\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of Power Pages to build websites - Training | Microsoft Learn</a>",
+  "explanation": "Copilot Studio uses Retrieval-Augmented Generation (RAG) to ground answers in organizational data. It retrieves the most relevant passages from the configured knowledge sources, passes them to the AI model with the question, and the model generates a response from that content, citing sources where applicable. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">How Copilot Studio uses your data - Training | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -8236,34 +8236,34 @@
  {
   "id": "q265",
   "type": "single",
-  "section": "Describe the business value of Microsoft Power Platform",
-  "text": "Match each Power Platform product to what it is used for. Products: 1. Power Apps, 2. Power Automate, 3. Power Pages, 4. Copilot Studio. Uses: A. Building apps for people inside the organization, B. Automating repetitive processes with flows, C. Building secure external-facing websites for customers and partners, D. Creating agents that talk with users.",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "An employee asks a Copilot Studio agent about information in a SharePoint document that the employee does not have permission to open. The agent uses SharePoint as a knowledge source with user authentication.<br><br>What happens?",
   "options": [
    {
     "id": "a",
-    "text": "1 - A, 2 - B, 3 - C, 4 - D",
-    "explanation": ""
+    "text": "The agent cannot use that content, because it can only access what the signed-in user already has permission to see",
+    "explanation": "Correct. The agent retrieves information as the authenticated user, so it never has more access than the user does."
    },
    {
     "id": "b",
-    "text": "1 - B, 2 - C, 3 - D, 4 - A",
-    "explanation": ""
+    "text": "The agent shows the content, because agents have administrator access to all knowledge sources",
+    "explanation": "This is incorrect. Agents never have elevated privileges beyond those of the user."
    },
    {
     "id": "c",
-    "text": "1 - C, 2 - D, 3 - A, 4 - B",
-    "explanation": ""
+    "text": "The agent shows the content once, then asks the user to request permission",
+    "explanation": "This is incorrect. Content the user cannot access is not made available through the agent."
    },
    {
     "id": "d",
-    "text": "1 - D, 2 - A, 3 - B, 4 - C",
-    "explanation": ""
+    "text": "The agent changes the SharePoint permissions so the user can open the document",
+    "explanation": "This is incorrect. An agent does not grant itself or the user extra permissions."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "Power Apps (1 - A) is used to build apps. Power Automate (2 - B) automates repetitive processes with flows. Power Pages (3 - C) is used to build secure external-facing websites for people outside the organization, such as customers and partners. Copilot Studio (4 - D) is used to create agents that talk with users. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/4-describe-value-power-pages-build-websites\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of Power Pages to build websites - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/training/paths/pl-900-power-platform-fundamentals/\" target=\"_blank\" rel=\"noopener noreferrer\">Explore the fundamentals of Microsoft Power Platform - Training | Microsoft Learn</a>",
+  "explanation": "Copilot Studio inherits the security model of the Power Platform environment. Agents run as the authenticated user, so when an agent retrieves information from SharePoint, Dataverse, or other secured systems, it can only access content the signed-in user already has permission to see. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">How Copilot Studio uses your data - Training | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -9216,7 +9216,7 @@
    {
     "id": "d",
     "text": "Business Process Flow",
-    "explanation": "This option is incorrect. Business Process Flows are used to guide users through a specific process or set of steps, ensuring consistency and compliance. They are not designed for triggering actions based on user interactions in the Power Automate mobile app, making them an incorrect choice for this scenario."
+    "explanation": "This option is incorrect. Business Process Flows are used to guide users through a specific process or set of steps, ensuring consistency and compliance. They are not designed for triggering actions based on a user selecting Run in the Power Automate web portal, making them an incorrect choice for this scenario."
    }
   ],
   "correct": [
@@ -13997,29 +13997,34 @@
  {
   "id": "q446",
   "type": "single",
-  "section": "Describe the business value of Microsoft Power Platform",
-  "text": "A company builds a Power Pages site for external users.<br><br>Which statement best describes how the site can handle access to information?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A team is designing a Copilot Studio agent and wants some tasks to follow exactly the same rules every time.<br><br>Which task is best handled by an agent flow rather than a generative response?",
   "options": [
    {
     "id": "a",
-    "text": "a) External users can sign in and view only the information they are allowed to see",
-    "explanation": "Correct. Power Pages lets external users sign in, view only the information they are allowed to see, submit requests, and track progress."
+    "text": "Calculating sales commission from a fixed rate table",
+    "explanation": "Correct. Business rules that must always apply exactly the same way, with no variation, suit a deterministic agent flow."
    },
    {
     "id": "b",
-    "text": "b) Every visitor can see all records in Dataverse",
-    "explanation": "This is incorrect. Access is controlled, so users see only what they are allowed to see."
+    "text": "Answering a question about a company policy",
+    "explanation": "This is incorrect. A generative response from a knowledge source is appropriate and flexible for policy questions."
    },
    {
     "id": "c",
-    "text": "c) External users cannot sign in to a Power Pages site",
-    "explanation": "This is incorrect. Power Pages is designed to let people outside the organization sign in securely."
+    "text": "Summarizing a document the user uploaded",
+    "explanation": "This is incorrect. Summarization is well suited to a generative response."
+   },
+   {
+    "id": "d",
+    "text": "Answering an open-ended onboarding question",
+    "explanation": "This is incorrect. Open-ended, context-aware guidance is better handled generatively."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "Power Pages gives organizations a secure way to extend business processes to people outside the company. External users can sign in, view only the information they are allowed to see, submit structured requests, and track progress. Makers control access with authentication, web roles, and table and page permissions. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/4-describe-value-power-pages-build-websites\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of Power Pages to build websites - Training | Microsoft Learn</a>",
+  "explanation": "Agent flows are deterministic, rule-based automations that an agent can invoke. Use them when rules must apply the same way every time or a system action must follow a fixed process, such as calculating commission from a rate table. Generative responses suit policy questions, summaries, and open-ended guidance. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-agent-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe agent flows - Training | Microsoft Learn</a>",
   "testSet": 3
  },
  {
