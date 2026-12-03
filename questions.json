@@ -564,33 +564,33 @@
   "id": "q19",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "For each statement about managed solutions, decide Yes or No: 1) Managed solutions can be used to group multiple Power Platform components together for packaging and deployment. 2) Managed solutions are used to deploy applications and components to non-development environments, such as test and production environments. 3) Managed solutions prevent components from being edited once they're exported to another environment.",
+  "text": "For each statement about managed solutions, decide Yes or No: 1) Managed solutions can be used to group multiple Power Platform components together for packaging and deployment. 2) Managed solutions are used to deploy applications and components to non-development environments, such as test and production environments. 3) Managed solutions prevent components from being edited directly within the managed solution.",
   "options": [
    {
     "id": "a",
     "text": "Yes / Yes / Yes",
-    "explanation": "Statement 1 is Yes: managed solutions group multiple components together for packaging and deployment - that's their core purpose once development work is ready to move out of the unmanaged solution it was built in. Statement 2 is Yes: managed solutions are deployed to environments that are not development environments, such as test and production. Statement 3 is Yes: managed solutions restrict modification of components once exported to another environment."
+    "explanation": "Statement 1 is Yes: managed solutions group multiple components together for packaging and deployment - that's their core purpose once development work is ready to move out of the unmanaged solution it was built in. Statement 2 is Yes: managed solutions are deployed to environments that are not development environments, such as test and production. Statement 3 is Yes: components can't be edited directly within a managed solution."
    },
    {
     "id": "b",
     "text": "No / Yes / Yes",
-    "explanation": "This is incorrect option."
+    "explanation": "This is incorrect. Statement 1 is Yes, not No: managed solutions group multiple components together for packaging and deployment."
    },
    {
     "id": "c",
     "text": "Yes / No / Yes",
-    "explanation": "This is incorrect option."
+    "explanation": "This is incorrect. Statement 2 is Yes, not No: managed solutions are deployed to non-development environments, such as test and production."
    },
    {
     "id": "d",
     "text": "Yes / Yes / No",
-    "explanation": "This is incorrect option."
+    "explanation": "This is incorrect. Statement 3 is Yes, not No: components can't be edited directly within a managed solution."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "1. Managed solutions can be used to group multiple Power Platform components together for packaging and deployment. Answer: Yes. Managed solutions group components like apps, flows, tables, and more into a single deployable unit. Active development normally happens in an unmanaged solution, since its components stay editable; once that work is ready to move to another environment, it's packaged and grouped as a managed solution for deployment. So this statement is true.\n\n2. Managed solutions are used to deploy applications and components to non-development environments, such as test and production environments. Answer: Yes. Unmanaged solutions are used in development environments while changes are being made. Managed solutions are deployed to any environment that is not a development environment for that solution, including test, user acceptance testing, and production. So this statement is true.\n\n3. Managed solutions prevent components from being edited when components are exported to another environment. Answer: Yes, managed solutions are designed to restrict modification of components in target environments. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/solution-concepts-alm\" target=\"_blank\" rel=\"noopener noreferrer\">Solution concepts - Power Platform | Microsoft Learn</a>",
+  "explanation": "1. Managed solutions can be used to group multiple Power Platform components together for packaging and deployment. Answer: Yes. Managed solutions group components like apps, flows, tables, and more into a single deployable unit. Active development normally happens in an unmanaged solution, since its components stay editable; once that work is ready to move to another environment, it's packaged and grouped as a managed solution for deployment. So this statement is true.\n\n2. Managed solutions are used to deploy applications and components to non-development environments, such as test and production environments. Answer: Yes. Unmanaged solutions are used in development environments while changes are being made. Managed solutions are deployed to any environment that is not a development environment for that solution, including test, user acceptance testing, and production. So this statement is true.\n\n3. Managed solutions prevent components from being edited directly within the managed solution. Answer: Yes. You can't edit components directly within a managed solution. To edit a managed component, you first add it to an unmanaged solution, and its managed properties control whether it can be changed. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/solution-concepts-alm\" target=\"_blank\" rel=\"noopener noreferrer\">Solution concepts - Power Platform | Microsoft Learn</a>",
   "testSet": 3
  },
  {
@@ -1126,7 +1126,7 @@
    {
     "id": "b",
     "text": "False",
-    "explanation": "This statement is incorrect."
+    "explanation": "This statement is incorrect. All licensed users are automatically added to the Environment Maker role in the default environment."
    }
   ],
   "correct": [
@@ -3233,7 +3233,7 @@
   "id": "q105",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "True or false: environments can have different roles, security requirements, and target audiences, and each one is created in its own separate location.",
+  "text": "True or false: environments can have different roles, security requirements, and target audiences, and each one is bound to a geographic location.",
   "options": [
    {
     "id": "a",
@@ -3249,7 +3249,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Environments Overview:\n\nEnvironments in Power Platform act as containers for apps, flows, and data. They provide separate spaces for different purposes such as development, testing, and production. Each environment can have its own security settings, roles, and access controls.\n\nRoles and Security:\n\nMultiple roles can be assigned to users within an environment. Security requirements vary depending on the environment’s purpose. This ensures proper governance and prevents unauthorized access.\n\nConnectors.\n\nConnectors allow makers to connect apps and flows to external applications and APIs. More than 1,800 prebuilt connectors are available from Microsoft and third-party providers. While connectors are important, environments are critical for managing apps, data, and security.\n\nKey Features of Environments: Serve as secure containers for apps and flows. Every flow must be tied to an environment. A default environment is automatically available for every licensed user. Organizations can choose the geographic region where their environment is hosted. Data generated in one region cannot leave that region, ensuring compliance with local regulations.\n\nBenefits: Helps organizations meet compliance and governance requirements. Improves productivity by providing structured spaces for app development and deployment. Ensures data security and proper lifecycle management. Exam Tips Understand the role of environments in creating and enforcing Data Loss Prevention (DLP) policies. Be prepared for scenario-based questions about environments and DLP.<img src=\"images/b2-image5.jpeg\" alt=\"Reference diagram\">",
+  "explanation": "Environments Overview:\n\nEnvironments in Power Platform act as containers for apps, flows, and data. They provide separate spaces for different purposes such as development, testing, and production. Each environment can have its own security settings, roles, and access controls.\n\nRoles and Security:\n\nMultiple roles can be assigned to users within an environment. Security requirements vary depending on the environment’s purpose. This ensures proper governance and prevents unauthorized access.\n\nConnectors.\n\nConnectors allow makers to connect apps and flows to external applications and APIs. More than 1,800 prebuilt connectors are available from Microsoft and third-party providers. While connectors are important, environments are critical for managing apps, data, and security.\n\nKey Features of Environments: Serve as secure containers for apps and flows. Every flow must be tied to an environment. A default environment is automatically available for every licensed user. Organizations can choose the geographic region where their environment is hosted. The region determines where the environment's data is stored, which helps meet local compliance requirements. Some features, such as generative AI, can move prompts and responses across regions when data movement is allowed.\n\nBenefits: Helps organizations meet compliance and governance requirements. Improves productivity by providing structured spaces for app development and deployment. Ensures data security and proper lifecycle management. Exam Tips Understand the role of environments in creating and enforcing Data Loss Prevention (DLP) policies. Be prepared for scenario-based questions about environments and DLP.<img src=\"images/b2-image5.jpeg\" alt=\"Reference diagram\">",
   "testSet": 3
  },
  {
@@ -4445,8 +4445,8 @@
    },
    {
     "id": "d",
-    "text": "Microsoft Dataverse User",
-    "explanation": "This option is incorrect. The Microsoft Dataverse User role in Power Platform is focused on users who interact with data stored in Dataverse. It does not provide the necessary permissions for creating new resources like apps, connections, APIs, gateways, and flows. This role is not suitable for users who need to create new resources without accessing the data."
+    "text": "Basic User",
+    "explanation": "This option is incorrect. The Basic User role in Power Platform is focused on users who interact with data stored in Dataverse. It does not provide the necessary permissions for creating new resources like apps, connections, APIs, gateways, and flows. This role is not suitable for users who need to create new resources without accessing the data."
    }
   ],
   "correct": [
@@ -4909,8 +4909,8 @@
    },
    {
     "id": "c",
-    "text": "C. Dataverse automatically creates relationships between tables for seamless data access",
-    "explanation": "Dataverse automatically creates relationships between tables to establish seamless data access and maintain data integrity. This feature simplifies data management and ensures consistency across different data entities within Dataverse."
+    "text": "C. Dataverse has built-in support for relationships between tables for seamless data access",
+    "explanation": "Dataverse has built-in support for relationships between tables: standard tables come with predefined relationships, and makers can create more, for example by adding a lookup column. This gives seamless data access and maintains data integrity. This feature simplifies data management and ensures consistency across different data entities within Dataverse."
    },
    {
     "id": "d",
@@ -4921,7 +4921,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "Dataverse automatically creates relationships between tables, allowing apps to pull data from multiple tables efficiently without costly lookups. A is incorrect because Power Apps does not require manual connection setup for Dataverse. B is incorrect because data retrieval from Dataverse does not require API calls. D is incorrect because Dataverse can store large amounts of data and can be expanded with additional licensing. Exam Tip: Understand how Dataverse simplifies data access, supports scalability, and integrates natively with Power Apps. Look for keywords like “automatic relationships,” “no API calls,” and “environment-based access” in exam scenarios. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/build-canvas-app/2-connect-data-sources-use-connectors\" target=\"_blank\" rel=\"noopener noreferrer\">Connect to data sources by using connectors - Training | Microsoft Learn</a>",
+  "explanation": "Dataverse has built-in support for relationships between tables, predefined for standard tables and created by makers for others, allowing apps to pull related data from multiple tables efficiently. A is incorrect because Power Apps does not require manual connection setup for Dataverse. B is incorrect because data retrieval from Dataverse does not require API calls. D is incorrect because Dataverse can store large amounts of data and can be expanded with additional licensing. Exam Tip: Understand how Dataverse simplifies data access, supports scalability, and integrates natively with Power Apps. Look for keywords like “built-in relationships,” “no API calls,” and “environment-based access” in exam scenarios. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/build-canvas-app/2-connect-data-sources-use-connectors\" target=\"_blank\" rel=\"noopener noreferrer\">Connect to data sources by using connectors - Training | Microsoft Learn</a>",
   "testSet": 3
  },
  {
@@ -5139,7 +5139,7 @@
    {
     "id": "a",
     "text": "A. The agent has no channels configured.",
-    "explanation": "If the agent has no channels configured, it means that it cannot interact with users through any communication channels, which would result in the inability to perform any actions, even if it can answer questions correctly."
+    "explanation": "This is incorrect. Channels control where users can reach the agent. The agent is already answering questions, so a missing channel does not explain why it cannot perform actions."
    },
    {
     "id": "b",
@@ -5149,7 +5149,7 @@
    {
     "id": "c",
     "text": "C. The agent has no topics.",
-    "explanation": "Having no topics means that the agent lacks the knowledge or information necessary to understand the context of the questions being asked. While this could impact its ability to provide accurate answers, it does not directly explain why it cannot perform any actions."
+    "explanation": "This is incorrect. Topics are structured conversation paths, and the agent is already answering questions correctly. Missing topics do not best explain why it cannot perform actions; actions come from tools."
    },
    {
     "id": "d",
@@ -6341,7 +6341,7 @@
    {
     "id": "b",
     "text": "b) It can process and analyze large datasets efficiently",
-    "explanation": "SQL Server is a good choice for a financial reporting app because it is known for its ability to efficiently process and analyze large datasets. This capability is crucial for handling the complex data analysis and reporting requirements typically found in financial applications. Exam Tip for PL-900 SQL Server is an enterprise-grade, scalable database. Best suited for large datasets and complex applications like financial reporting. Remember: Power Platform"
+    "explanation": "SQL Server is a good choice for a financial reporting app because it is known for its ability to efficiently process and analyze large datasets. This capability is crucial for handling the complex data analysis and reporting requirements typically found in financial applications. Exam Tip for PL-900 SQL Server is an enterprise-grade, scalable database. Best suited for large datasets and complex applications like financial reporting."
    },
    {
     "id": "c",
@@ -6568,7 +6568,7 @@
    {
     "id": "b",
     "text": "Create an instant cloud flow and set the trigger to \"When an email is received\", then add an action for creating the SharePoint item.",
-    "explanation": "This option is incorrect. This choice involves creating an instant cloud flow with the trigger set to \"When an email is received\" and adding an action to create the SharePoint item. While this option can achieve the desired outcome, it may not be the most efficient approach as it does not consider the availability of templates or the potential for customization based on specific needs."
+    "explanation": "This option is incorrect. This choice involves creating an instant cloud flow with the trigger set to \"When an email is received\" and adding an action to create the SharePoint item. However, this cannot work as described: instant cloud flows are started manually, while a flow that runs when an email arrives is an automated cloud flow."
    },
    {
     "id": "c",
@@ -8665,7 +8665,7 @@
   "id": "q277",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "Match each Power Automate app to its correct definition. Apps: 1. Power Automate, 2. Power Automate for desktop, 3. Power Automate mobile app. Definitions: A. Used to create and run desktop flows that automate tasks on a computer. B. Used to create, manage, and monitor cloud flows. C. Used to monitor and manage flows from a mobile device.",
+  "text": "Match each Power Automate tool to its correct definition. Tools: 1. Power Automate portal, 2. Power Automate for desktop, 3. Approvals app in Microsoft Teams. Definitions: A. Used to create and run desktop flows that automate tasks on a computer. B. Used to create, manage, and monitor cloud flows. C. Used to view and respond to approval requests.",
   "options": [
    {
     "id": "a",
@@ -8687,7 +8687,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "The correct answer is 1 - B; 2 - A; 3 - C\n\n1. Power Automate (the web portal) is used to create, manage, and monitor cloud flows.\n\n2. Power Automate for desktop is used to create and run desktop flows that automate tasks on a computer.\n\n3. The Power Automate mobile app is used to monitor and manage flows from a mobile device.\n\nExam Tips: To remember these: Portal = Control Center (for building and managing). Desktop = RPA-focused tasks. Mobile = On the Go.<img src=\"images/b4-image8.png\" alt=\"Reference diagram\"><img src=\"images/b4-image9.png\" alt=\"Reference diagram\">",
+  "explanation": "The correct answer is 1 - B; 2 - A; 3 - C\n\n1. The Power Automate portal is used to create, manage, and monitor cloud flows.\n\n2. Power Automate for desktop is used to create and run desktop flows that automate tasks on a computer.\n\n3. The Approvals app in Microsoft Teams is where approvers view and respond to approval requests, including on mobile.\n\nNote: the separate Power Automate mobile app is deprecated. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-microsoft-power-automate-components/describe-power-automate-use-cases\" target=\"_blank\" rel=\"noopener noreferrer\">Describe Power Automate use cases - Training | Microsoft Learn</a>",
   "testSet": 3
  },
  {
@@ -11285,7 +11285,7 @@
    {
     "id": "a",
     "text": "TRUE",
-    "explanation": "TRUE. Microsoft Dataverse environments provide a centralized platform for managing user access, security settings, and storage associated with the database. This includes defining roles, permissions, and data policies to ensure data security and compliance within the environment. Q​: What is a Microsoft Dataverse environment? A​: A Dataverse environment is a secure, scalable container for data, apps, and flows within the Power Platform. It provides isolation and governance for different business units or development stages. Q​: What can be managed within a Dataverse environment? A​: You can manage user access, security roles, data storage, tables, apps, flows, and integration settings all tailored to the needs of that environment. Q​: How is user access controlled in Dataverse? A​: Access is managed through security roles and team assignments, allowing granular control over who can view, edit, or administer data and components. Q​: Can I customize security settings for each environment? A​: Yes, each environment can have its own security configuration, including role-based access, field-level security, and data loss prevention policies. Q​: How is storage handled in Dataverse environments? A​: Storage is allocated per environment and includes database, file, and log capacity. You can monitor and manage usage through the Power Platform Admin Centre. Q​: Why use multiple environments in Dataverse? A​: Using separate environments for development, testing, and production helps maintain stability, enforce governance, and streamline deployment workflows. Q​: Can environments be backed up or restored? A​: Yes, environments can be backed up manually or automatically, and restored as needed to recover data or revert changes."
+    "explanation": "TRUE. Microsoft Dataverse environments provide a centralized platform for managing user access, security settings, and storage associated with the database. This includes defining roles, permissions, and data policies to ensure data security and compliance within the environment. Q​: What is a Microsoft Dataverse environment? A​: A Dataverse environment is a secure, scalable container for data, apps, and flows within the Power Platform. It provides isolation and governance for different business units or development stages. Q​: What can be managed within a Dataverse environment? A​: You can manage user access, security roles, data storage, tables, apps, flows, and integration settings all tailored to the needs of that environment. Q​: How is user access controlled in Dataverse? A​: Access is managed through security roles and team assignments, allowing granular control over who can view, edit, or administer data and components. Q​: Can I customize security settings for each environment? A​: Yes, each environment can have its own security configuration, including role-based access, column-level security, and data loss prevention policies. Q​: How is storage handled in Dataverse environments? A​: Database, file, and log storage capacity is pooled at the tenant level. Consumption is tracked for each environment, and admins can optionally allocate capacity to an environment. You can monitor and manage usage through the Power Platform Admin Centre. Q​: Why use multiple environments in Dataverse? A​: Using separate environments for development, testing, and production helps maintain stability, enforce governance, and streamline deployment workflows. Q​: Can environments be backed up or restored? A​: Yes, environments can be backed up manually or automatically, and restored as needed to recover data or revert changes."
    },
    {
     "id": "b",
@@ -11308,12 +11308,12 @@
    {
     "id": "a",
     "text": "Environments, Business Units and Multi Factor Authentication.",
-    "explanation": "Environments, Business Units, and Multi-Factor Authentication are important features in Power Apps, but they do not directly address the concern of data mixing up and data protection rules in a Model Driven app."
+    "explanation": "This is incorrect. Environments and Business Units help separate data, but Multi-Factor Authentication only secures sign-in, and this combination is missing role-based security."
    },
    {
     "id": "b",
     "text": "Business Units, Role Based Security and Conditional Access Policies.",
-    "explanation": "Business Units, Role-Based Security, and Conditional Access Policies are essential features in Power Apps, but they do not directly address the concern of data mixing up and data protection rules in a Model Driven app."
+    "explanation": "This is incorrect. Business Units and role-based security help, but Conditional Access Policies control sign-in conditions, and this combination is missing separate environments."
    },
    {
     "id": "c",
@@ -11323,7 +11323,7 @@
    {
     "id": "d",
     "text": "Environments, Licenses and Admin Roles",
-    "explanation": "Environments, Licenses, and Admin Roles are important features in Power Apps, but they do not directly address the concern of data mixing up and data protection rules in a Model Driven app."
+    "explanation": "This is incorrect. Environments help separate data, but licenses and admin roles do not control which records each user can access."
    }
   ],
   "correct": [
@@ -11473,7 +11473,7 @@
    {
     "id": "c",
     "text": "Create a custom form to collect data from users and automatically perform actions based on the responses.",
-    "explanation": "This is incorrect. Describes a Business Process Flow or Custom Form; it involves user input, not automation triggered by events."
+    "explanation": "This is incorrect. This describes building a data-collection form, which is done with a tool such as Microsoft Forms or Power Apps. An automated cloud flow does not create the form; it runs after an event, such as a form response being submitted."
    },
    {
     "id": "d",
@@ -11484,7 +11484,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Automated Cloud Flow: Automated Cloud Flows are triggered by a specific event, like an incoming email or new data entry.\n\nUse Cases for Automated Cloud Flow.\n\nEmail notifications: Automatically send an email to a team member when a high-priority email is received. New SharePoint item creation: Trigger actions, such as notifying a manager or logging the data in Excel, when a new item is created in SharePoint. Task creation in Planner: When a new row is added to a specific Excel table, automatically create a task in Planner. New file in OneDrive: Trigger a flow to copy files into a backup folder when a new file is uploaded to OneDrive. New form submission: Automatically collect responses from Microsoft Forms and save them in a SharePoint list or Excel file.\n\nInstant Cloud Flow: Instant Cloud Flows are manually triggered by the user via a button, for example, in the Power Automate mobile app or within other apps like SharePoint.\n\nUse Cases for Instant Cloud Flow.\n\nSend reminder emails: Trigger a flow via a button to send reminder emails to a group of users for a meeting. File approval process: Manually approve or reject documents by pressing a button in SharePoint, triggering an approval workflow. Power Automate button trigger: Initiate a flow from within a Power Apps app, like submitting a form to create a record in a database. Data clean-up: Trigger a flow that removes or archives old data in a SharePoint list at the click of a button. Send emergency alerts: Press a button in Power Automate to send out urgent notifications via email or Teams chat in case of critical events.\n\nScheduled Flow: Scheduled Flows run at specific times or intervals, which you define in the flow settings.\n\nUse Cases for Scheduled Flow.\n\nWeekly data backup: Automatically back up a database or SharePoint list to another storage system at regular intervals (e.g., every night). Invoice reminders: Send reminders to customers to pay their invoices every month. Monthly report generation: Automatically generate a report every month and email it to stakeholders. System health checks: Run an automated task to check the health of key systems (e.g., ensuring backup jobs ran successfully). Data synchronization: Sync data from one system to another (e.g., from Salesforce to a SQL database) every day at midnight.\n\nBusiness Process Flow: Business Process Flows are designed to ensure that users follow a defined set of steps in a process, such as lead qualification in sales or case management.\n\nUse Cases for Business Process Flow.\n\nLead qualification in sales: Guide sales reps through the steps to qualify leads (e.g., collecting contact info, evaluating needs, setting appointments). Customer service case management: Ensure customer service agents follow a specific set of actions for case resolution (e.g., initial review, investigation, escalation). Employee onboarding: Manage a sequence of onboarding tasks for new hires, ensuring they complete documents, training, and setup steps in order. Project management workflows: Standardize steps for managing project milestones, from initiation to completion, including approvals and documentation. Incident management: Define the process to investigate and resolve IT issues or security incidents, with steps for escalating and closing cases.\n\nUI Flow (Desktop Flow): UI Flows automate tasks on a local desktop application or web interface that doesn't have APIs for integration.\n\nUse Cases for UI Flow.\n\nAutomate repetitive desktop tasks: Automate tasks in desktop apps like Excel, Outlook, or SAP that don’t have direct API access. Fill out web forms: Automate the process of filling out and submitting web forms across various websites for data entry tasks. Data entry automation: Use UI Flows to input data from Excel sheets into a desktop application, like an ERP system, which doesn't support APIs. Automated report generation: Use UI Flows to generate reports in desktop applications by extracting data and compiling reports in specific formats. End-of-day system updates: Trigger the automation of logging into desktop applications, performing routine tasks like checking logs or running updates at the end of the day.",
+  "explanation": "Automated Cloud Flow: Automated Cloud Flows are triggered by a specific event, like an incoming email or new data entry.\n\nUse Cases for Automated Cloud Flow.\n\nEmail notifications: Automatically send an email to a team member when a high-priority email is received. New SharePoint item creation: Trigger actions, such as notifying a manager or logging the data in Excel, when a new item is created in SharePoint. Task creation in Planner: When a new row is added to a specific Excel table, automatically create a task in Planner. New file in OneDrive: Trigger a flow to copy files into a backup folder when a new file is uploaded to OneDrive. New form submission: Automatically collect responses from Microsoft Forms and save them in a SharePoint list or Excel file.\n\nInstant Cloud Flow: Instant Cloud Flows are manually triggered by the user via a button, for example, in the Power Automate portal, in a Power Apps app, or within other apps like SharePoint.\n\nUse Cases for Instant Cloud Flow.\n\nSend reminder emails: Trigger a flow via a button to send reminder emails to a group of users for a meeting. File approval process: Manually approve or reject documents by pressing a button in SharePoint, triggering an approval workflow. Power Automate button trigger: Initiate a flow from within a Power Apps app, like submitting a form to create a record in a database. Data clean-up: Trigger a flow that removes or archives old data in a SharePoint list at the click of a button. Send emergency alerts: Press a button in Power Automate to send out urgent notifications via email or Teams chat in case of critical events.\n\nScheduled Flow: Scheduled Flows run at specific times or intervals, which you define in the flow settings.\n\nUse Cases for Scheduled Flow.\n\nWeekly data backup: Automatically back up a database or SharePoint list to another storage system at regular intervals (e.g., every night). Invoice reminders: Send reminders to customers to pay their invoices every month. Monthly report generation: Automatically generate a report every month and email it to stakeholders. System health checks: Run an automated task to check the health of key systems (e.g., ensuring backup jobs ran successfully). Data synchronization: Sync data from one system to another (e.g., from Salesforce to a SQL database) every day at midnight.\n\nBusiness Process Flow: Business Process Flows are designed to ensure that users follow a defined set of steps in a process, such as lead qualification in sales or case management.\n\nUse Cases for Business Process Flow.\n\nLead qualification in sales: Guide sales reps through the steps to qualify leads (e.g., collecting contact info, evaluating needs, setting appointments). Customer service case management: Ensure customer service agents follow a specific set of actions for case resolution (e.g., initial review, investigation, escalation). Employee onboarding: Manage a sequence of onboarding tasks for new hires, ensuring they complete documents, training, and setup steps in order. Project management workflows: Standardize steps for managing project milestones, from initiation to completion, including approvals and documentation. Incident management: Define the process to investigate and resolve IT issues or security incidents, with steps for escalating and closing cases.\n\nDesktop Flow: Desktop flows automate tasks on a local desktop application or web interface that doesn't have APIs for integration.\n\nUse Cases for Desktop Flow.\n\nAutomate repetitive desktop tasks: Automate tasks in desktop apps like Excel, Outlook, or SAP that don’t have direct API access. Fill out web forms: Automate the process of filling out and submitting web forms across various websites for data entry tasks. Data entry automation: Use desktop flows to input data from Excel sheets into a desktop application, like an ERP system, which doesn't support APIs. Automated report generation: Use desktop flows to generate reports in desktop applications by extracting data and compiling reports in specific formats. End-of-day system updates: Trigger the automation of logging into desktop applications, performing routine tasks like checking logs or running updates at the end of the day.",
   "testSet": 3
  },
  {
@@ -12483,12 +12483,12 @@
    {
     "id": "a",
     "text": "Yes",
-    "explanation": "This is incorrect option."
+    "explanation": "This is incorrect. The flow must be in the same environment as the agent, so a flow in a different Dataverse environment can't be used as the agent's tool."
    },
    {
     "id": "b",
     "text": "No",
-    "explanation": "You cannot achieve your goal if the flow is in another Dataverse environment. Copilot Studio are limited to accessing and interacting with Power Automate flows within the same Dataverse environment. If the flow is in a different environment, it cannot be directly called from the chatbot."
+    "explanation": "You cannot achieve your goal if the flow is in another Dataverse environment. Copilot Studio are limited to accessing and interacting with Power Automate flows within the same Dataverse environment. If the flow is in a different environment, it cannot be directly called from the agent."
    }
   ],
   "correct": [
@@ -13810,7 +13810,7 @@
    {
     "id": "a",
     "text": "Instant flow",
-    "explanation": "Instant flow is triggered manually by a user or an event, and it does not support scheduling the flow to run automatically at a specific time. Therefore, it is not suitable for generating and emailing a weekly sales performance report every Monday morning without manual intervention."
+    "explanation": "Instant flow is triggered manually by a user, and it does not support scheduling the flow to run automatically at a specific time. Therefore, it is not suitable for generating and emailing a weekly sales performance report every Monday morning without manual intervention."
    },
    {
     "id": "b",
@@ -13820,7 +13820,7 @@
    {
     "id": "c",
     "text": "Automated flow",
-    "explanation": "Automated flow is a generic term and does not specifically refer to a flow type that supports scheduling for automatic execution at specific times. Without the ability to schedule the flow, it would not be suitable for generating and emailing a weekly sales performance report every Monday morning without manual intervention."
+    "explanation": "An automated flow is a cloud flow type that is triggered by an event, such as a new email arriving, not by a time schedule. It is therefore not suitable for generating and emailing a weekly sales performance report every Monday morning."
    },
    {
     "id": "d",
@@ -14889,7 +14889,7 @@
    {
     "id": "b",
     "text": "B) Prevent users from creating new apps",
-    "explanation": "Preventing users from creating new apps is not a functionality of the \"Limit sharing\" feature in Managed Environments. This feature specifically focuses on controlling the sharing of existing canvas apps within the environment."
+    "explanation": "Preventing users from creating new apps is not a functionality of the \"Limit sharing\" feature in Managed Environments. This feature controls how broadly canvas apps, flows, and agents can be shared within the environment."
    },
    {
     "id": "c",
