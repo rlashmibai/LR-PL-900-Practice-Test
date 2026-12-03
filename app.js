@@ -1313,6 +1313,19 @@ function shuffle(arr) {
   return arr;
 }
 
+// Starting order for an "ordering" question: shuffled, and never already correct.
+function startingOrder(q) {
+  const ids = q.options.map((o) => o.id);
+  let order = shuffle(ids);
+  while (ids.length > 1 && order.every((id, i) => id === q.correct[i])) order = shuffle(ids);
+  return order;
+}
+
+// An ordering answer as text, keeping the sequence of the ids passed in.
+function orderingText(q, ids) {
+  return ids.map((id, i) => `${i + 1}. ${q.options.find((o) => o.id === id).text}`).join(" → ");
+}
+
 function startTimer() {
   updateTimerDisplay();
   session.timerHandle = setInterval(() => {
@@ -1652,11 +1665,11 @@ function renderQuestion() {
     const hint = document.createElement("div");
     hint.className = "question-meta";
     hint.style.marginBottom = "8px";
-    hint.textContent = locked ? "Correct order shown below" : "Use the arrows to put these in the correct order";
+    hint.textContent = locked ? "Your order is shown below" : "Use the arrows to put these in the correct order";
     body.appendChild(hint);
 
-    // Initialize order with option order the first time it's viewed
-    let order = selected.length ? selected : q.options.map((o) => o.id);
+    // Initialize with a shuffled order the first time it's viewed
+    let order = selected.length ? selected : startingOrder(q);
     session.answers[q.id] = order;
 
     const ul = document.createElement("ul");
@@ -1719,6 +1732,8 @@ function renderQuestion() {
       const correctText =
         q.type === "fillblank"
           ? q.correct[0]
+          : q.type === "ordering"
+          ? orderingText(q, q.correct)
           : q.options.filter((o) => q.correct.includes(o.id)).map((o) => o.text).join(", ");
       const hasOptionExpl =
         (q.type === "single" || q.type === "multi" || q.type === "truefalse") &&
@@ -1728,7 +1743,7 @@ function renderQuestion() {
       wrap.innerHTML = `
         <div class="verdict-banner ${correct ? "correct" : "incorrect"}">
           <div class="verdict-title">${correct ? "✓ Correct" : "✗ Incorrect"}</div>
-          ${!correct && q.type !== "ordering" && !hasOptionExpl ? `<div class="verdict-answer">Correct answer: ${correctText}</div>` : ""}
+          ${!correct && !hasOptionExpl ? `<div class="verdict-answer">Correct answer: ${correctText}</div>` : ""}
         </div>
         ${renderExplanationBreakdown(q, given)}
       `;
@@ -1840,10 +1855,14 @@ function renderResults(reviewItems, attempt) {
     const givenText =
       q.type === "fillblank"
         ? r.given[0] || "(no answer)"
+        : q.type === "ordering"
+        ? orderingText(q, r.given) || "(no answer)"
         : q.options.filter((o) => r.given.includes(o.id)).map((o) => o.text).join(", ") || "(no answer)";
     const correctText =
       q.type === "fillblank"
         ? q.correct[0]
+        : q.type === "ordering"
+        ? orderingText(q, q.correct)
         : q.options.filter((o) => q.correct.includes(o.id)).map((o) => o.text).join(", ");
     const hasOptionExpl =
       (q.type === "single" || q.type === "multi" || q.type === "truefalse") &&
