@@ -8842,8 +8842,8 @@
   "options": [
    {
     "id": "a",
-    "text": "A data policy",
-    "explanation": "This is incorrect. A data policy controls which connectors can be used, not support access."
+    "text": "A DLP policy",
+    "explanation": "This is incorrect. A DLP policy controls which connectors can be used, not support access."
    },
    {
     "id": "b",
@@ -8956,8 +8956,8 @@
    },
    {
     "id": "d",
-    "text": "The server bypasses data policies",
-    "explanation": "This is incorrect. MCP connections are subject to data policies."
+    "text": "The server bypasses data loss prevention policies",
+    "explanation": "This is incorrect. MCP connections are subject to DLP policies."
    }
   ],
   "correct": [
