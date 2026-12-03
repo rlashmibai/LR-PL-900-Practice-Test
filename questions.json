@@ -514,7 +514,7 @@
   "id": "q17",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "Match each admin task to the correct place to perform it. Tasks: 1. Managing user licenses and subscriptions, 2. Configuring data loss prevention policies, 3. Creating and managing custom connectors, 4. Monitoring Power Platform usage and analytics. Places: A. Power Platform admin center, B. Microsoft 365 admin center.",
+  "text": "Match each admin task to the correct place to perform it. Tasks: 1. Managing user licenses and subscriptions, 2. Configuring data loss prevention policies, 3. Managing and governing custom connectors through data policies, 4. Monitoring Power Platform usage and analytics. Places: A. Power Platform admin center, B. Microsoft 365 admin center.",
   "options": [
    {
     "id": "a",
@@ -536,7 +536,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "The correct answer is Managing user licenses and subscriptions - B. Microsoft 365 admin centre. Configuring data loss prevention policies - A. Microsoft Power Platform admin center. Creating and managing custom connectors - A. Microsoft Power Platform admin center. Monitoring Power Platform usage and analytics - A. Microsoft Power Platform admin center.\n\nUse the Microsoft 365 Admin Center for: User and license management. Billing and subscription control.\n\nUse the <a href=\"https://www.youtube.com/watch?v=OAoY4NwEqvQ\" target=\"_blank\" rel=\"noopener noreferrer\">Power Platform Admin Center</a> for: Environment setup. DLP policy configuration. Monitoring Power Platform usage and connectors. References: <a href=\"https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide\" target=\"_blank\" rel=\"noopener noreferrer\">Assign licenses to users in the Microsoft 365 admin center - Microsoft 365 admin | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/microsoft-365/admin/manage/remove-licenses-from-users?view=o365-worldwide\" target=\"_blank\" rel=\"noopener noreferrer\">Unassign licenses from users - Microsoft 365 admin | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/create-dlp-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Create a data loss prevention (DLP) policy - Power Platform | Microsoft Learn</a> <a href=\"https://powerapps.microsoft.com/en-us/blog/powerapps-admin-analytics-get-an-enterprise-wide-view-2/\" target=\"_blank\" rel=\"noopener noreferrer\">PowerApps Admin Analytics | Microsoft Power Apps</a> <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/overview-role-powerapps-admin\" target=\"_blank\" rel=\"noopener noreferrer\">Overview of the role of a Power Platform administrator - Power Platform | Microsoft Learn</a> Recommended Youtube Video: <a href=\"https://www.youtube.com/watch?v=TQepkapBq3Q\" target=\"_blank\" rel=\"noopener noreferrer\">Overview of the Microsoft 365 admin center</a> Power Platform Admin Center <a href=\"https://www.youtube.com/watch?v=lsQEDNj7-60\" target=\"_blank\" rel=\"noopener noreferrer\">Power Platform Admin Center Enhancements</a><img src=\"images/image7.png\" alt=\"Reference diagram\">",
+  "explanation": "The correct answer is Managing user licenses and subscriptions - B. Microsoft 365 admin centre. Configuring data loss prevention policies - A. Microsoft Power Platform admin center. Managing and governing custom connectors through data policies - A. Microsoft Power Platform admin center. Monitoring Power Platform usage and analytics - A. Microsoft Power Platform admin center.\n\nUse the Microsoft 365 Admin Center for: User and license management. Billing and subscription control.\n\nUse the <a href=\"https://www.youtube.com/watch?v=OAoY4NwEqvQ\" target=\"_blank\" rel=\"noopener noreferrer\">Power Platform Admin Center</a> for: Environment setup. DLP policy configuration. Monitoring Power Platform usage and connectors. References: <a href=\"https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide\" target=\"_blank\" rel=\"noopener noreferrer\">Assign licenses to users in the Microsoft 365 admin center - Microsoft 365 admin | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/microsoft-365/admin/manage/remove-licenses-from-users?view=o365-worldwide\" target=\"_blank\" rel=\"noopener noreferrer\">Unassign licenses from users - Microsoft 365 admin | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/create-dlp-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Create a data loss prevention (DLP) policy - Power Platform | Microsoft Learn</a> <a href=\"https://powerapps.microsoft.com/en-us/blog/powerapps-admin-analytics-get-an-enterprise-wide-view-2/\" target=\"_blank\" rel=\"noopener noreferrer\">PowerApps Admin Analytics | Microsoft Power Apps</a> <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/overview-role-powerapps-admin\" target=\"_blank\" rel=\"noopener noreferrer\">Overview of the role of a Power Platform administrator - Power Platform | Microsoft Learn</a> Recommended Youtube Video: <a href=\"https://www.youtube.com/watch?v=TQepkapBq3Q\" target=\"_blank\" rel=\"noopener noreferrer\">Overview of the Microsoft 365 admin center</a> Power Platform Admin Center <a href=\"https://www.youtube.com/watch?v=lsQEDNj7-60\" target=\"_blank\" rel=\"noopener noreferrer\">Power Platform Admin Center Enhancements</a><img src=\"images/image7.png\" alt=\"Reference diagram\">",
   "testSet": 2
  },
  {
@@ -564,12 +564,12 @@
   "id": "q19",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "For each statement about managed solutions, decide Yes or No: 1) Managed solutions can be used to group multiple Power Platform components together for packaging and deployment. 2) Managed solutions must be used to distribute a Power Platform application on AppSource. 3) Managed solutions prevent components from being edited once they're exported to another environment.",
+  "text": "For each statement about managed solutions, decide Yes or No: 1) Managed solutions can be used to group multiple Power Platform components together for packaging and deployment. 2) Managed solutions are used to deploy applications and components to non-development environments, such as test and production environments. 3) Managed solutions prevent components from being edited once they're exported to another environment.",
   "options": [
    {
     "id": "a",
     "text": "Yes / Yes / Yes",
-    "explanation": "Statement 1 is Yes: managed solutions group multiple components together for packaging and deployment - that's their core purpose once development work is ready to move out of the unmanaged solution it was built in. Statement 2 is Yes: apps distributed on AppSource must be packaged as a managed solution. Statement 3 is Yes: managed solutions restrict modification of components once exported to another environment."
+    "explanation": "Statement 1 is Yes: managed solutions group multiple components together for packaging and deployment - that's their core purpose once development work is ready to move out of the unmanaged solution it was built in. Statement 2 is Yes: managed solutions are deployed to environments that are not development environments, such as test and production. Statement 3 is Yes: managed solutions restrict modification of components once exported to another environment."
    },
    {
     "id": "b",
@@ -590,7 +590,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "1. Managed solutions can be used to group multiple Power Platform components together for packaging and deployment. Answer: Yes. Managed solutions group components like apps, flows, tables, and more into a single deployable unit. Active development normally happens in an unmanaged solution, since its components stay editable; once that work is ready to move to another environment, it's packaged and grouped as a managed solution for deployment. So this statement is true.\n\n2. Managed solutions must be used to distribute a Power Platform application on AppSource. Answer: Yes. Microsoft requires that any app submitted to AppSource be packaged as a managed solution. This ensures the solution is locked, versioned, and protected from unintended changes by customers. So this statement is also true.\n\n3. Managed solutions prevent components from being edited when components are exported to another environment. Answer: Yes, managed solutions are designed to restrict modification of components in target environments.",
+  "explanation": "1. Managed solutions can be used to group multiple Power Platform components together for packaging and deployment. Answer: Yes. Managed solutions group components like apps, flows, tables, and more into a single deployable unit. Active development normally happens in an unmanaged solution, since its components stay editable; once that work is ready to move to another environment, it's packaged and grouped as a managed solution for deployment. So this statement is true.\n\n2. Managed solutions are used to deploy applications and components to non-development environments, such as test and production environments. Answer: Yes. Unmanaged solutions are used in development environments while changes are being made. Managed solutions are deployed to any environment that is not a development environment for that solution, including test, user acceptance testing, and production. So this statement is true.\n\n3. Managed solutions prevent components from being edited when components are exported to another environment. Answer: Yes, managed solutions are designed to restrict modification of components in target environments. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/solution-concepts-alm\" target=\"_blank\" rel=\"noopener noreferrer\">Solution concepts - Power Platform | Microsoft Learn</a>",
   "testSet": 3
  },
  {
@@ -754,23 +754,23 @@
   "id": "q25",
   "type": "truefalse",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "True or false: model-driven apps need an internet connection to work properly, since they depend on cloud-based data storage and services, meaning users must be online to view or update data.",
+  "text": "True or false: model-driven apps can support offline work through the Power Apps mobile app, so field users can view and edit records when connectivity is unavailable.",
   "options": [
    {
     "id": "a",
     "text": "True",
-    "explanation": "This statement is correct. Model-driven apps are built on the Power Platform, which relies on cloud-based data storage and services. Therefore, users need to be connected to the internet to access and update data in model-driven apps effectively."
+    "explanation": "This statement is correct. Model-driven apps support offline mode through the Power Apps mobile app, so field users can view and edit records when connectivity is unavailable. An app maker has to set offline mode up."
    },
    {
     "id": "b",
     "text": "False",
-    "explanation": "This statement is incorrect."
+    "explanation": "This statement is incorrect. Model-driven apps do support offline mode through the Power Apps mobile app once it is set up."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "Key Difference: Canvas Apps vs. Model-Driven Apps   Model-driven apps generally require an internet connection because they rely on Microsoft Dataverse and cloud-based services to access and update data. Exam Tips: Use Canvas Apps when offline functionality is a core requirement. Model-Driven Apps are better suited for connected environments with large datasets and enterprise-level complexity. If offline access is necessary in a model-driven app: Microsoft Power Apps provides native, first-party offline support through offline-first mode, which lets users view and update data without a live connection and syncs changes once connectivity returns. This requires additional setup and configuration by an app maker, so it is not available by default.<img src=\"images/image11.png\" alt=\"Reference diagram\">",
+  "explanation": "True. Model-driven apps support offline mode through the Power Apps mobile app, allowing field users to view and edit records when connectivity is unavailable. Offline mode is not available by default; an app maker needs to set it up, and changes sync once connectivity returns. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-basic-microsoft-power-apps-capabilities/4-describe-use-cases-model-driven-apps\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for model-driven apps - Training | Microsoft Learn</a><img src=\"images/image11.png\" alt=\"Reference diagram\">",
   "testSet": 3
  },
  {
@@ -1017,33 +1017,33 @@
   "id": "q35",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Shaun built a canvas app and wants to pull data from a SQL database and hold onto that tabular data locally for use in the app, instead of querying the database every time.<br><br>Where would he store it?",
+  "text": "A maker at Northwind Traders already has customer data in a SQL Server database and wants a canvas app on top of it quickly.<br><br>What can Power Apps do?",
   "options": [
    {
     "id": "a",
-    "text": "A. Table",
-    "explanation": "Storing tabular data in a Table is not a common practice in Power Platform applications. Tables are typically used in databases to store structured data, but in this scenario, where Shaun wants to store data locally for use in the app, a different approach is needed."
+    "text": "Connect directly to the SQL database and automatically generate a canvas app with browse, detail, and edit screens",
+    "explanation": "Correct. Power Apps can generate a canvas app from an existing data source. SQL Server and Azure SQL are supported starting points, and the generated app has a browse screen, a details screen, and an edit screen."
    },
    {
     "id": "b",
-    "text": "B. Dataset",
-    "explanation": "Datasets in Power Platform are typically used for connecting to external data sources, performing data transformations, and creating visualizations. They are not designed for storing tabular data locally within an app for repeated use."
+    "text": "Nothing, because canvas apps can only be built on Microsoft Dataverse tables",
+    "explanation": "This is incorrect. Canvas apps can be created from existing data such as Excel, SharePoint, SQL Server, and Dataverse."
    },
    {
     "id": "c",
-    "text": "C. Array",
-    "explanation": "Arrays are used to store a collection of values in programming languages, but they are not the most efficient way to store tabular data from a SQL database in a Power Platform app. Arrays are more suitable for temporary data storage or processing."
+    "text": "Only after the data is exported to an Excel file first",
+    "explanation": "This is incorrect. Power Apps can connect directly to a SQL database; no export is needed."
    },
    {
     "id": "d",
-    "text": "D. Collection",
-    "explanation": "Collections in Power Apps are used to store and manage a set of records or data in memory. They are ideal for storing tabular data from a SQL database locally within an app for quick access and manipulation without the need to repeatedly query the database. This makes Collection the correct choice for Shaun's scenario."
+    "text": "Only a model-driven app can use SQL Server data",
+    "explanation": "This is incorrect. Canvas apps can connect to SQL Server or Azure SQL and generate an app from the data."
    }
   ],
   "correct": [
-   "d"
+   "a"
   ],
-  "explanation": "In Power Apps Canvas Apps, a collection is used to store tabular data locally within the app. This allows the app to access and manipulate the data without repeatedly querying the external source like a SQL database.",
+  "explanation": "Canvas apps can be created from existing data, for example from Excel spreadsheets, SharePoint sites, Dataverse tables, or a SQL Server or Azure SQL database. Power Apps generates a three-screen app (browse, detail, edit) automatically, which gives makers a working app in minutes. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-basic-microsoft-power-apps-capabilities/3-describe-use-cases-canvas-apps\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for canvas apps - Training | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -1132,7 +1132,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "What does it mean that all licensed users will be automatically added to the Environment Maker role? When a new user is added to your Power Platform tenant and has a valid license, they will automatically be assigned the Environment Maker role in the default environment. Environment Maker role allows users to: Create and edit apps, flows, connections, and other resources within an environment. It does not allow users to create new environments themselves; that requires a separate, tenant-level permission. Why would you want to automatically add all licensed users to the Environment Maker role? Easier Onboarding: Automatically adding users to this role helps them get started with Power Platform quickly by giving them the necessary permissions to create apps and flows right away. Fostering Innovation and Collaboration: By allowing all licensed users to create and manage environments, organizations can promote experimentation and new ideas, leading to innovative solutions. Reducing IT Workload: Automatically assigning the role reduces the need for IT staff to manually create and manage environments, streamlining the process. Potential Downsides to Automatically Adding All Licensed Users to the Environment Maker Role.\n\nIncreased Risk of Accidental or Malicious Changes: Automatically adding all users may lead to potential issues such as accidental or malicious changes to environments and resources. Mitigation: Provide training and implement security policies to ensure responsible use of Power Platform. Challenges in Managing User Access: With many users having this role, managing access to specific environments and resources can become difficult. Mitigation: Use security groups and roles to control access to particular environments and resources more effectively. Exam Tips: Automatically adding licensed users to the Environment Maker role provides ease of use, promotes innovation, and reduces IT workload. However, it may introduce risks, and managing user access could become complex. Mitigation strategies like training and using security roles/groups can help balance these challenges. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/environments-overview\" target=\"_blank\" rel=\"noopener noreferrer\">Power Platform environments overview - Power Platform | Microsoft Learn</a> Recommended Youtube Video: <a href=\"https://www.youtube.com/watch?v=YLKSjryLtGk\" target=\"_blank\" rel=\"noopener noreferrer\">Manage Environment Roles and users - Power Apps Security</a>",
+  "explanation": "What does it mean that all licensed users will be automatically added to the Environment Maker role? When a new user is added to your Power Platform tenant and has a valid license, they will automatically be assigned the Environment Maker role in the default environment. Environment Maker role allows users to: Create and edit apps, flows, connections, and other resources within an environment. It does not allow users to create new environments themselves; that requires a separate, tenant-level permission. Why would you want to automatically add all licensed users to the Environment Maker role? Easier Onboarding: Automatically adding users to this role helps them get started with Power Platform quickly by giving them the necessary permissions to create apps and flows right away. Fostering Innovation and Collaboration: By allowing all licensed users to create apps, flows, and connections in the default environment, organizations can promote experimentation and new ideas, leading to innovative solutions. Reducing IT Workload: Automatically assigning the role reduces the need for IT staff to manually assign the role to each user, streamlining the process. Potential Downsides to Automatically Adding All Licensed Users to the Environment Maker Role.\n\nIncreased Risk of Accidental or Malicious Changes: Automatically adding all users may lead to potential issues such as accidental or malicious changes to environments and resources. Mitigation: Provide training and implement security policies to ensure responsible use of Power Platform. Challenges in Managing User Access: With many users having this role, managing access to specific environments and resources can become difficult. Mitigation: Use security groups and roles to control access to particular environments and resources more effectively. Exam Tips: Automatically adding licensed users to the Environment Maker role provides ease of use, promotes innovation, and reduces IT workload. However, it may introduce risks, and managing user access could become complex. Mitigation strategies like training and using security roles/groups can help balance these challenges. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/environments-overview\" target=\"_blank\" rel=\"noopener noreferrer\">Power Platform environments overview - Power Platform | Microsoft Learn</a> Recommended Youtube Video: <a href=\"https://www.youtube.com/watch?v=YLKSjryLtGk\" target=\"_blank\" rel=\"noopener noreferrer\">Manage Environment Roles and users - Power Apps Security</a>",
   "testSet": 3
  },
  {
@@ -1187,12 +1187,12 @@
    {
     "id": "c",
     "text": "C. Views",
-    "explanation": "Views in Copilot Studio are used for visualizing data and information within the platform. While views can be helpful for displaying information, they do not provide the necessary functionality for securely connecting to external systems like ServiceNow and SAP without custom coding."
+    "explanation": "Views in Dataverse are used to filter, sort and display the rows of a table. While views can be helpful for displaying information, they do not provide the necessary functionality for securely connecting to external systems like ServiceNow and SAP without custom coding."
    },
    {
     "id": "d",
     "text": "D. Tables",
-    "explanation": "Tables in Copilot Studio are used for organizing and storing data within the platform. While tables are essential for managing data, they do not offer the specific capabilities required to securely connect to external systems like ServiceNow and SAP without custom coding."
+    "explanation": "Tables in Dataverse are used for organizing and storing structured business data. While tables are essential for managing data, they do not offer the specific capabilities required to securely connect to external systems like ServiceNow and SAP without custom coding."
    }
   ],
   "correct": [
@@ -1475,8 +1475,8 @@
    },
    {
     "id": "d",
-    "text": "D. Simplifying internal processes for employees via branded portals",
-    "explanation": "Power Pages can simplify internal processes for employees by providing branded portals that streamline workflows and access to necessary information, enhancing productivity and efficiency within the organization."
+    "text": "D. Giving suppliers or applicants a branded self-service website to submit and track requests",
+    "explanation": "Power Pages gives people outside the organization, such as suppliers and applicants, a secure self-service website where they can submit structured requests, upload documents, and track progress."
    },
    {
     "id": "e",
@@ -1496,7 +1496,7 @@
    "e",
    "f"
   ],
-  "explanation": "A. Power Pages enables organizations to build portals that improve customer engagement through secure and intuitive interfaces. B. External partners can collaborate via portals that expose relevant data securely. C. This is a use case for Power Automate, not Power Pages. Power Pages focuses on user-facing portals, not backend-only automation. D. Internal portals can streamline workflows and improve employee productivity. E. Power Pages integrates with Dataverse to share data securely with external users. F. Organizations can customize portals to match branding and functional requirements using templates and design tools.",
+  "explanation": "A. Power Pages enables organizations to build portals that improve customer engagement through secure and intuitive interfaces. B. External partners can collaborate via portals that expose relevant data securely. C. This is a use case for Power Automate, not Power Pages. Power Pages focuses on user-facing portals, not backend-only automation. D. Suppliers and applicants can use a self-service website to submit and track requests. E. Power Pages integrates with Dataverse to share data securely with external users. F. Organizations can customize portals to match branding and functional requirements using templates and design tools.",
   "testSet": 3
  },
  {
@@ -1749,77 +1749,68 @@
  },
  {
   "id": "q58",
-  "type": "multi",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Priya mentions Power Pages offers different ways to build and customize a website.<br><br>Arjun asks which of these methods are actually available in Power Pages.",
+  "type": "single",
+  "section": "Describe the business value of Microsoft Power Platform",
+  "text": "A maker at Fabrikam wants to add a customer registration form to a Power Pages site and describes the form to Copilot in plain language.<br><br>What can Copilot in Power Pages do?",
   "options": [
    {
     "id": "a",
-    "text": "A. Building a site manually from scratch for complete control over design and functionality",
-    "explanation": "Building a site manually from scratch in Power Pages allows users to have complete control over the design and functionality of the website. This method is suitable for users who want to customize every aspect of their website according to their specific requirements."
+    "text": "Generate the form and the Dataverse table that stores the submissions",
+    "explanation": "Correct. Copilot in Power Pages can generate page layouts, forms, and site text from natural language descriptions, and it can create the supporting Dataverse table for the form."
    },
    {
     "id": "b",
-    "text": "B. Using the developer site to integrate custom code, APIs, and advanced functionality",
-    "explanation": "Using the developer site in Power Pages enables users to integrate custom code, APIs, and advanced functionality into their websites. This method is ideal for users who have technical expertise and want to extend the capabilities of their websites beyond the standard features provided."
+    "text": "Only suggest wording; it cannot create forms or tables",
+    "explanation": "This is incorrect. Copilot can suggest fields, create the Dataverse table structure, and place the form on the page."
    },
    {
     "id": "c",
-    "text": "C. Automating backend workflows without user interfaces",
-    "explanation": "Automating backend workflows without user interfaces is not a method available in Power Pages for building and customizing websites. This option focuses on backend automation processes and does not directly relate to website design and customization."
+    "text": "Create the form but store the submissions in an Excel file",
+    "explanation": "This is incorrect. Power Pages connects to Dataverse, and Copilot creates the Dataverse table that stores the submissions."
    },
    {
     "id": "d",
-    "text": "D. Leveraging the design studio for a low-code environment with in-context editing and no-code widgets",
-    "explanation": "Leveraging the design studio in Power Pages provides users with a low-code environment for building and customizing websites. It offers in-context editing and no-code widgets, making it easy for users with varying levels of technical expertise to create visually appealing and functional websites."
-   },
-   {
-    "id": "e",
-    "text": "E. Creating a fully automated website using AI without any user input",
-    "explanation": "Creating a fully automated website using AI without any user input is not a method available in Power Pages for building and customizing websites. While AI technology can be integrated into Power Platform solutions, the process of building and customizing websites typically involves user input and design decisions."
+    "text": "Nothing, because Copilot is not available in Power Pages",
+    "explanation": "This is incorrect. Copilot capabilities in Power Pages help makers build sites faster from natural language descriptions."
    }
   ],
   "correct": [
-   "a",
-   "b",
-   "d"
+   "a"
   ],
-  "explanation": "Building a site manually from scratch in Power Pages allows users to have complete control over the design and functionality of the website. This method is suitable for users who want to customize every aspect of their website according to their specific requirements.",
+  "explanation": "Copilot in Power Pages helps you build sites faster by generating page layouts, forms, and site text from natural language descriptions. When you describe a form, Copilot can suggest the fields, create the supporting Dataverse table, and place the form on the page, so the site can collect structured data right away. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/4-describe-value-power-pages-build-websites\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of Power Pages to build websites - Training | Microsoft Learn</a>",
   "testSet": 2
  },
  {
   "id": "q59",
-  "type": "multi",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Joseph mentions Power Pages can pull in data from different sources.<br><br>James asks: which of these are valid data sources Power Pages can present data from?",
+  "type": "single",
+  "section": "Describe the business value of Microsoft Power Platform",
+  "text": "A team is planning a Power Pages site where customers submit requests.<br><br>Where is the information entered through the site stored?",
   "options": [
    {
     "id": "a",
-    "text": "Azure SQL",
-    "explanation": "Power Pages can present data from Azure SQL as it is a cloud-based relational database service provided by Microsoft that can be integrated with Power Platform for data presentation."
+    "text": "In Microsoft Dataverse",
+    "explanation": "Correct. Power Pages connects to Dataverse, so information entered through the site is stored as structured data in Dataverse tables."
    },
    {
     "id": "b",
-    "text": "Common data service (Dataverse)",
-    "explanation": "Power Pages can present data from the Common Data Service (Dataverse) as it is a secure and scalable data platform that comes with Power Platform and allows users to securely store and manage data used by business applications."
+    "text": "In a Microsoft Excel workbook on each visitor's computer",
+    "explanation": "This is incorrect. Submissions from a Power Pages site are stored in Dataverse, not on visitors' computers."
    },
    {
     "id": "c",
-    "text": "Microsoft Excel",
-    "explanation": "Microsoft Excel is not a valid data source that Power Pages can present data from. While Excel can be used as a data source in Power Platform, it is not specifically supported for data presentation in Power Pages."
+    "text": "In a Power BI report",
+    "explanation": "This is incorrect. Power BI can analyze the data, but it is not where the submitted data is stored."
    },
    {
     "id": "d",
-    "text": "Microsoft SQL Server",
-    "explanation": "Power Pages can present data from Microsoft SQL Server as it is a relational database management system developed by Microsoft that can be integrated with Power Platform for data presentation."
+    "text": "Nowhere, because Power Pages sites cannot collect data",
+    "explanation": "This is incorrect. Power Pages sites let external users submit structured requests, upload documents, and track progress."
    }
   ],
   "correct": [
-   "a",
-   "b",
-   "d"
+   "a"
   ],
-  "explanation": "Power Apps portals and Dynamics 365 portals have officially been rebranded as Power Pages.<img src=\"images/image20.png\" alt=\"Reference diagram\">",
+  "explanation": "Power Pages sites use the same business data stored in Microsoft Dataverse that apps and flows use. Because Power Pages connects to Dataverse, information entered through the site can be used right away, for example to trigger Power Automate workflows or to be reviewed in Power Apps. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/4-describe-value-power-pages-build-websites\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of Power Pages to build websites - Training | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -1924,35 +1915,47 @@
  },
  {
   "id": "q63",
-  "type": "single",
+  "type": "multi",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A maker at Contoso Retail wants to create a canvas app quickly without starting from a blank canvas.<br><br>Which statement best describes how Copilot in Power Apps can help?",
+  "text": "You build a canvas app starting from a tabular data source, and Power Apps automatically generates three screens for you.<br><br>Which three screens are they?",
   "options": [
    {
     "id": "a",
-    "text": "The maker describes the business need in natural language, and Copilot generates an app and a data model",
-    "explanation": "Correct. Copilot in Power Apps lets you build apps by using natural language. You describe your business needs, and the service generates an app and data model for you, with no coding required."
+    "text": "Browse screen",
+    "explanation": "The Browse screen is generated by Power Apps when creating a canvas app from a tabular data source. It displays a scrollable gallery of records so users can view and search through the data."
    },
    {
     "id": "b",
-    "text": "Copilot can only edit apps that already exist; it cannot create a new app",
-    "explanation": "This is incorrect. Copilot in Power Apps can generate a new app and its data model from a description of the business need."
+    "text": "About Screen",
+    "explanation": "This is incorrect option. The About Screen is not typically generated when creating a canvas app from a tabular data source. It is usually used to provide information about the app or the organization behind it."
    },
    {
     "id": "c",
-    "text": "The maker must first write all the Power Fx formulas, and then Copilot draws the screens",
-    "explanation": "This is incorrect. No coding is required: the maker describes the need in everyday language and Copilot generates the app."
+    "text": "Edit screen",
+    "explanation": "The Edit screen is generated by Power Apps when creating a canvas app from a tabular data source. It allows users to edit and update the data in the app."
    },
    {
     "id": "d",
-    "text": "Copilot can only be used to build model-driven apps, not canvas apps",
-    "explanation": "This is incorrect. Copilot can be used to create canvas apps, and the PL-900 skills also cover using AI to create model-driven apps."
+    "text": "Details screen",
+    "explanation": "The Details screen is generated by Power Apps when creating a canvas app from a tabular data source. It provides detailed information about a specific record or item in the data source."
+   },
+   {
+    "id": "e",
+    "text": "Settings screen",
+    "explanation": "This is incorrect option. The Settings screen is not typically generated when creating a canvas app from a tabular data source. It is usually used to allow users to customize app settings or preferences."
+   },
+   {
+    "id": "f",
+    "text": "Document screen",
+    "explanation": "This is incorrect option. The Document screen is not typically generated when creating a canvas app from a tabular data source. It is usually used to display documents or files within the app."
    }
   ],
   "correct": [
-   "a"
+   "a",
+   "c",
+   "d"
   ],
-  "explanation": "Copilot in Power Apps lets you quickly build apps by using natural language. You describe your business needs, and the service generates an app and a data model for you, with no coding required. References: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/ai-overview\" target=\"_blank\" rel=\"noopener noreferrer\">Copilot in Power Apps overview - Power Apps | Microsoft Learn</a>",
+  "explanation": "When you create a canvas app from a tabular data source, Power Apps automatically generates three screens: the Browse screen, which shows a scrollable gallery of records; the Details screen, which shows detailed information about a specific selected record; and the Edit screen, which lets users edit and update a record's data.",
   "testSet": 1
  },
  {
@@ -2259,30 +2262,42 @@
  },
  {
   "id": "q74",
-  "type": "single",
+  "type": "multi",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "In Power Apps, what's the main benefit of using flexible-height containers in a responsive layout?",
+  "text": "A maker creates a new canvas app from a blank canvas and must choose the app size that fits the scenario.<br><br>Which of these app size options are available? (Select all that apply)",
   "options": [
    {
     "id": "a",
-    "text": "A. They automatically adjust their height based on content size, ensuring a clean layout",
-    "explanation": "Flexible height containers in Power Apps are advantageous because they automatically adjust their height based on the content size. This feature ensures that the layout remains clean and organized, regardless of the amount of content within the container."
+    "text": "Responsive",
+    "explanation": "Correct. Responsive is one of the app sizes you can choose when creating a canvas app from blank."
    },
    {
     "id": "b",
-    "text": "B. They maintain fixed positions for all components",
-    "explanation": "Maintaining fixed positions for all components is not the main advantage of using flexible height containers in a responsive layout in Power Apps. The primary benefit lies in the ability of these containers to adjust their height based on content size, ensuring a visually appealing and responsive design."
+    "text": "Tablet size",
+    "explanation": "Correct. Tablet size is one of the app sizes you can choose when creating a canvas app from blank."
    },
    {
     "id": "c",
-    "text": "C. They allow for precise control of X and Y coordinates",
-    "explanation": "While flexible height containers in Power Apps do allow for precise control of X and Y coordinates, the main advantage of using them in a responsive layout is their ability to automatically adjust their height based on content size. This feature is crucial for creating a visually consistent and user-friendly interface."
+    "text": "Phone size",
+    "explanation": "Correct. Phone size is one of the app sizes you can choose when creating a canvas app from blank."
+   },
+   {
+    "id": "d",
+    "text": "Smartwatch size",
+    "explanation": "This option is incorrect. Smartwatch size is not an app size option for a canvas app."
+   },
+   {
+    "id": "e",
+    "text": "Kiosk size",
+    "explanation": "This option is incorrect. Kiosk size is not an app size option for a canvas app."
    }
   ],
   "correct": [
-   "a"
+   "a",
+   "b",
+   "c"
   ],
-  "explanation": "A is correct because flexible height containers adapt to content size, improving responsiveness. B is wrong because fixed positions reduce flexibility. C is wrong because X/Y coordinates are rigid and not responsive.",
+  "explanation": "When you create a canvas app from blank, you choose the app size that fits your scenario: Responsive, Tablet size, or Phone size. A blank canvas app gives makers an empty design surface and complete design freedom, which works well for custom scenarios with unique layouts. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-basic-microsoft-power-apps-capabilities/3-describe-use-cases-canvas-apps\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for canvas apps - Training | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -2877,33 +2892,28 @@
   "id": "q94",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "Ramkumar, a developer, is building a proof-of-concept app that uses premium connectors and Dataverse.<br><br>Which license should he use for this testing?",
+  "text": "A company wants a place to build and test apps separately from its live apps, with features such as copy and reset.<br><br>Which type of environment is intended for this?",
   "options": [
    {
     "id": "a",
-    "text": "A. Power Apps developer plan",
-    "explanation": "The Power Apps developer plan is designed for developers who need access to premium connectors and Dataverse for building and testing applications. It provides a cost-effective way to experiment with advanced features before deploying them in production environments."
+    "text": "Sandbox",
+    "explanation": "Correct. Sandbox environments are nonproduction environments that offer features like copy and reset, and they are used for development and testing, separate from production."
    },
    {
     "id": "b",
-    "text": "B. Power Apps per app plan",
-    "explanation": "The Power Apps per app plan is more suitable for users who need access to specific apps and functionalities, rather than developers who require testing capabilities with premium connectors and Dataverse."
+    "text": "Production",
+    "explanation": "This is incorrect. A production environment is intended for permanent work in an organization."
    },
    {
     "id": "c",
-    "text": "C. Microsoft 365 license",
-    "explanation": "The Microsoft 365 license is a broader license that includes a range of Microsoft products and services, but it may not specifically cater to the needs of a developer building a proof-of-concept app with premium connectors and Dataverse."
-   },
-   {
-    "id": "d",
-    "text": "D. Power Automate per user plan",
-    "explanation": "The Power Automate per user plan is focused on automation workflows and may not provide the necessary features and capabilities required for testing a proof-of-concept app with premium connectors and Dataverse."
+    "text": "Trial",
+    "explanation": "This is incorrect. Trial environments are for short-term testing and are cleaned up automatically; they expire after 30 days."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "Correct Answer: A. Power Apps developer plan - The developer plan is free and includes access to premium features for non-production use. Why the other options are incorrect: B. Per app plan is for production use. C. Microsoft 365 license does not support premium connectors. D. Power Automate plan is for flows, not app development.",
+  "explanation": "Environments can be of different types. Production environments are for permanent work, sandbox environments are nonproduction environments used for development and testing that offer features like copy and reset, and trial environments support short-term testing and expire after 30 days. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/environments-overview\" target=\"_blank\" rel=\"noopener noreferrer\">Power Platform environments overview | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -3088,7 +3098,7 @@
    "c",
    "d"
   ],
-  "explanation": "Topics = intent recognition and conversation flow. Knowledge Sources = Q&A. Tools = actions and workflows. Dataverse = data storage, views, analytics. Channels = where the agent is published (Teams, Website, Outlook, Facebook, Direct Line).",
+  "explanation": "Topics = intent recognition and conversation flow. Knowledge Sources = Q&A. Tools = actions and workflows. Dataverse = data storage, views, analytics. Channels = where the agent is published (Teams and Microsoft Copilot, Website, SharePoint, Facebook, WhatsApp, and Azure Bot Service channels such as Slack and Email).",
   "testSet": 3
  },
  {
@@ -3239,7 +3249,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Environments Overview:\n\nEnvironments in Power Platform act as containers for apps, flows, and data. They provide separate spaces for different purposes such as development, testing, and production. Each environment can have its own security settings, roles, and access controls.\n\nRoles and Security:\n\nMultiple roles can be assigned to users within an environment. Security requirements vary depending on the environment’s purpose. This ensures proper governance and prevents unauthorized access.\n\nConnectors.\n\nConnectors allow makers to connect apps and flows to external applications and APIs. Over 900 connectors are available from Microsoft and third-party providers. While connectors are important, environments are critical for managing apps, data, and security.\n\nKey Features of Environments: Serve as secure containers for apps and flows. Every flow must be tied to an environment. A default environment is automatically available for every licensed user. Organizations can choose the geographic region where their environment is hosted. Data generated in one region cannot leave that region, ensuring compliance with local regulations.\n\nBenefits: Helps organizations meet compliance and governance requirements. Improves productivity by providing structured spaces for app development and deployment. Ensures data security and proper lifecycle management. Exam Tips Understand the role of environments in creating and enforcing Data Loss Prevention (DLP) policies. Be prepared for scenario-based questions about environments and DLP.<img src=\"images/b2-image5.jpeg\" alt=\"Reference diagram\">",
+  "explanation": "Environments Overview:\n\nEnvironments in Power Platform act as containers for apps, flows, and data. They provide separate spaces for different purposes such as development, testing, and production. Each environment can have its own security settings, roles, and access controls.\n\nRoles and Security:\n\nMultiple roles can be assigned to users within an environment. Security requirements vary depending on the environment’s purpose. This ensures proper governance and prevents unauthorized access.\n\nConnectors.\n\nConnectors allow makers to connect apps and flows to external applications and APIs. More than 1,800 prebuilt connectors are available from Microsoft and third-party providers. While connectors are important, environments are critical for managing apps, data, and security.\n\nKey Features of Environments: Serve as secure containers for apps and flows. Every flow must be tied to an environment. A default environment is automatically available for every licensed user. Organizations can choose the geographic region where their environment is hosted. Data generated in one region cannot leave that region, ensuring compliance with local regulations.\n\nBenefits: Helps organizations meet compliance and governance requirements. Improves productivity by providing structured spaces for app development and deployment. Ensures data security and proper lifecycle management. Exam Tips Understand the role of environments in creating and enforcing Data Loss Prevention (DLP) policies. Be prepared for scenario-based questions about environments and DLP.<img src=\"images/b2-image5.jpeg\" alt=\"Reference diagram\">",
   "testSet": 3
  },
  {
@@ -3919,7 +3929,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "Environments in Power Platform What are Environments An environment is a container that holds resources such as apps, flows, connections, and Dataverse databases. Each environment has its own unique set of resources and configuration settings. You can create more than one environment per account to manage solution development and data storage. Why Multiple Environments Matter Flexibility: Organizations can create distinct environments for development, testing, production, and different business units. Isolation: Development and testing environments prevent accidental disruption to production users. Security: Sensitive data such as customer or financial information can be stored in separate environments to protect against unauthorized access. Regional setup: Environments can be created based on geographical location (e.g., Europe, Asia) to meet compliance and performance needs. Project-specific: Separate environments can be created for different projects, departments, or regions. Environment Limits Azure subscription impacts environment creation limits. Free subscriptions may restrict environment creation. Paid subscriptions allow for more environments. Region-based limits apply. Example: A free subscription may allow one environment in the United States region, while a paid subscription may allow up to 20 environments in the same region. Dataverse in Environments Each environment can have zero or only one instance of Microsoft Dataverse. Dataverse provides structured data storage and is tightly integrated with Power Platform apps and flows. Exam Tips Expect scenario-based questions about when to use multiple environments.<img src=\"images/b2-image7.png\" alt=\"Reference diagram\"><img src=\"images/b2-image8.png\" alt=\"Reference diagram\">",
+  "explanation": "Environments in Power Platform What are Environments An environment is a container that holds resources such as apps, flows, connections, and Dataverse databases. Each environment has its own unique set of resources and configuration settings. You can create more than one environment per account to manage solution development and data storage. Why Multiple Environments Matter Flexibility: Organizations can create distinct environments for development, testing, production, and different business units. Isolation: Development and testing environments prevent accidental disruption to production users. Security: Sensitive data such as customer or financial information can be stored in separate environments to protect against unauthorized access. Regional setup: Environments can be created based on geographical location (e.g., Europe, Asia) to meet compliance and performance needs. Project-specific: Separate environments can be created for different projects, departments, or regions. Environment Limits Whether you can create an environment depends on your licenses, permissions and available capacity (a production environment needs at least 1 GB of available database capacity), and admins can restrict who creates environments. Trial environments expire after 30 days and are limited to one per user. Dataverse in Environments Each environment can have zero or only one instance of Microsoft Dataverse. Dataverse provides structured data storage and is tightly integrated with Power Platform apps and flows. Exam Tips Expect scenario-based questions about when to use multiple environments.<img src=\"images/b2-image7.png\" alt=\"Reference diagram\"><img src=\"images/b2-image8.png\" alt=\"Reference diagram\">",
   "testSet": 3
  },
  {
@@ -3963,8 +3973,8 @@
   "options": [
    {
     "id": "a",
-    "text": "Environment",
-    "explanation": "The Environment section of the Microsoft Power Platform Admin Centre is where all instances of Microsoft Dataverse are listed. It provides a centralized view of all environments and their associated resources, including Dataverse instances. Environments serve as workspaces - They allow organizations to separate development, testing, and production instances. Each environment can have zero or one Microsoft Dataverse database -This ensures structured data storage and access control. Users must be assigned separate database access - Being assigned to an environment does not automatically grant access to its Dataverse database."
+    "text": "Environments",
+    "explanation": "The Environments section of the Microsoft Power Platform Admin Centre is where all instances of Microsoft Dataverse are listed. It provides a centralized view of all environments and their associated resources, including Dataverse instances. Environments serve as workspaces - They allow organizations to separate development, testing, and production instances. Each environment can have zero or one Microsoft Dataverse database -This ensures structured data storage and access control. Users must be assigned separate database access - Being assigned to an environment does not automatically grant access to its Dataverse database."
    },
    {
     "id": "b",
@@ -6714,8 +6724,8 @@
    },
    {
     "id": "b",
-    "text": "The Power Platform has over 270 connectors to use in these situations.",
-    "explanation": "This option is incorrect. While the Power Platform does offer a wide range of pre-built connectors, the availability of over 270 connectors may not guarantee direct compatibility with the client's custom API. In this case, creating a custom connector tailored to the client's specific API requirements would be the most effective approach to ensure a successful integration and meet the client's needs."
+    "text": "The Power Platform has over 1,800 connectors to use in these situations.",
+    "explanation": "This option is incorrect. While the Power Platform does offer a wide range of pre-built connectors, the availability of over 1,800 connectors may not guarantee direct compatibility with the client's custom API. In this case, creating a custom connector tailored to the client's specific API requirements would be the most effective approach to ensure a successful integration and meet the client's needs."
    },
    {
     "id": "c",
@@ -6726,7 +6736,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "The correct answer is The Power Platform offers the ability to create custom connectors for this purpose, which allow you to connect to Power Apps and Power Automate. This answer is correct because it addresses the client's concerns directly. Custom connectors can be created in Power Platform, enabling seamless integration with external APIs, including custom ones. It's crucial to grasp why the other choices are incorrect, not just to identify the correct one. This helps enhance your knowledge and decision-making during the exam to eliminate incorrect answers. The Power Platform has over 270 connectors to use in these situations: While it's true that Power Platform offers a wide range of pre-built connectors, this option does not specifically address the client's concern about their custom API. Custom connectors are often needed for unique integration scenarios. The Power Platform uses connectors that hold a series of functions available for developers: This statement is a bit technical and doesn't directly assure the client about the ability to interact with their custom API. It focuses on the technical aspects of connectors rather than addressing the client's concern. How to Create a Custom Connector: Access Power Automate or Power Apps. Navigate to \"Custom Connectors\" under Data or API settings. Define the API URL, authentication method, and request parameters. Test and deploy the connector for seamless integration. Exam Tip: For the PL-900 exam, focus on: Understanding how custom connectors bridge external APIs with Power Platform apps. The difference between built-in connectors and custom connectors.",
+  "explanation": "The correct answer is The Power Platform offers the ability to create custom connectors for this purpose, which allow you to connect to Power Apps and Power Automate. This answer is correct because it addresses the client's concerns directly. Custom connectors can be created in Power Platform, enabling seamless integration with external APIs, including custom ones. It's crucial to grasp why the other choices are incorrect, not just to identify the correct one. This helps enhance your knowledge and decision-making during the exam to eliminate incorrect answers. The Power Platform has over 1,800 connectors to use in these situations: While it's true that Power Platform offers a wide range of pre-built connectors, this option does not specifically address the client's concern about their custom API. Custom connectors are often needed for unique integration scenarios. The Power Platform uses connectors that hold a series of functions available for developers: This statement is a bit technical and doesn't directly assure the client about the ability to interact with their custom API. It focuses on the technical aspects of connectors rather than addressing the client's concern. How to Create a Custom Connector: Access Power Automate or Power Apps. Navigate to \"Custom Connectors\" under Data or API settings. Define the API URL, authentication method, and request parameters. Test and deploy the connector for seamless integration. Exam Tip: For the PL-900 exam, focus on: Understanding how custom connectors bridge external APIs with Power Platform apps. The difference between built-in connectors and custom connectors.",
   "testSet": 3
  },
  {
@@ -7330,35 +7340,34 @@
   "id": "q235",
   "type": "multi",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "You need to modify a cloud flow.<br><br>Which of these approaches could you use to do that?",
+  "text": "You need to modify a cloud flow.<br><br>Which of these approaches could you use to do that? (Select all that apply)",
   "options": [
    {
     "id": "a",
-    "text": "Power Automate mobile app",
-    "explanation": "The Power Automate mobile app enables you to access, monitor, and modify cloud flows on the go. It provides a convenient way to make quick changes and updates to workflows, ensuring your automations stay effective wherever you are. Access on the go: The mobile app lets you view and manage your cloud flows from anywhere. Quick modifications: You can make small edits, enable/disable flows, and adjust settings without needing a desktop. Monitoring: Provides notifications and activity tracking so you can see if flows succeed or fail. Convenience: Ideal for quick updates, approvals, or troubleshooting when you’re away from your workstation. Integration: Works seamlessly with other Microsoft Power Platform tools, keeping your workflows connected across devices."
+    "text": "Power Automate portal",
+    "explanation": "Correct. The Power Automate portal is the web-based place where you build, manage, and modify cloud flows."
    },
    {
     "id": "b",
-    "text": "Power Automate portal",
-    "explanation": "The Power Automate portal is a web-based platform that enables you to manage and customize cloud flows. It provides a comprehensive set of tools for building, modifying, and optimizing workflows, making it easier to automate processes across your apps and services."
+    "text": "Power Apps Studio",
+    "explanation": "Correct. The Power Automate pane in Power Apps Studio lets you add and edit flows that are used in a canvas app."
    },
    {
     "id": "c",
-    "text": "Power Apps Studio",
-    "explanation": "Power Apps Studio is a powerful tool that allows you to create and customize apps that work seamlessly with Power Automate. By using Power Apps Studio, you can integrate your cloud flows with custom applications to enhance their functionality. Power Apps Studio: It is indeed the primary design environment for building and customizing apps in Microsoft Power Apps. Provides a low-code/no-code interface to design screens, controls, and logic. Integration with Power Automate: Power Apps Studio allows you to connect apps with Power Automate cloud flows. This integration lets apps trigger flows (e.g., sending approvals, updating records, sending notifications) directly from user actions. Enhances app functionality by automating processes that go beyond the app itself. Seamless experience: Both tools are part of the Microsoft Power Platform, designed to work together. This makes it easy to extend apps with automation without heavy coding."
+    "text": "Power BI Desktop",
+    "explanation": "This option is incorrect. Power BI Desktop is used to build reports, not to modify cloud flows."
    },
    {
     "id": "d",
     "text": "Copilot Studio",
-    "explanation": "This option is incorrect. Copilot Studio is a platform for building AI Agents and Chatbots. While it can integrate with Power Automate to trigger automations, it is not a necessary solution for modifying or managing cloud flows."
+    "explanation": "This option is incorrect. Copilot Studio is a platform for building agents. While it can integrate with Power Automate to trigger automations, it is not the place to modify a cloud flow."
    }
   ],
   "correct": [
    "a",
-   "b",
-   "c"
+   "b"
   ],
-  "explanation": "This item tests the candidate’s knowledge of modifying a cloud flow. Power Automate portal – Primary place to edit cloud flows Power Apps Studio – You can open/edit flows created from a canvas app Power Automate mobile app – Allows editing basic flow details and management To modify a cloud flow, the correct tools to use are: Power Automate mobile app: This app allows you to modify cloud flows directly from your mobile device, making it convenient for quick changes while on the go. Power Automate portal: The Power Automate portal is the web-based platform that provides a comprehensive set of tools to create, manage, and modify cloud flows. This is the most robust platform for modifying flows. Power Apps Studio: Power Apps Studio is mainly used for building and customizing apps that interact with Power Automate flows. You can modify a cloud flow that is linked to a Power App via this platform, especially when you need to integrate your flow with custom applications. Explanation of Incorrect Options: Copilot Studio: This tool is used for creating chatbots, and while it can integrate with Power Automate, it is not used for modifying cloud flows. References: <a href=\"https://learn.microsoft.com/power-automate/mobile-create-flow\" target=\"_blank\" rel=\"noopener noreferrer\">Create a cloud flow from your phone - Power Automate | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/power-apps/teams/understand-power-apps-studio\" target=\"_blank\" rel=\"noopener noreferrer\">Understand Power Apps Studio in Dataverse for a Teams environment (contains video) - Power Apps | Microsoft Learn</a>",
+  "explanation": "Cloud flows are built and modified in the Power Automate portal. You can also create new flows or add and edit existing flows in the Power Automate pane within Power Apps Studio when the flow is used by a canvas app. Copilot Studio builds agents, and Power BI Desktop builds reports; neither is used to modify a cloud flow. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-microsoft-power-automate-components/describe-building-cloud-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe building cloud flows - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/working-with-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Use the Power Automate pane in Power Apps Studio | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -7529,14 +7538,14 @@
    },
    {
     "id": "c",
-    "text": "Dataverse (Common Data Service)",
-    "explanation": "Dataverse, also known as the Common Data Service, is the correct choice for building an app that allows customers to submit cases. Dataverse provides a secure and scalable data platform that allows you to easily create, manage, and share data with your Power Apps. It offers a relational database that can handle complex data structures and relationships, making it ideal for customer service applications. \n\nRecommended Youtube Video: <a href=\"https://www.youtube.com/watch?v=iSKVxx_ghbw\" target=\"_blank\" rel=\"noopener noreferrer\">What is Microsoft Dataverse?</a> <a href=\"https://www.youtube.com/watch?v=C1DJlmrZn5M\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Dataverse Intro in 20 Minutes #Dataverse</a>"
+    "text": "Microsoft Dataverse",
+    "explanation": "Microsoft Dataverse is the correct choice for building an app that allows customers to submit cases. Dataverse provides a secure and scalable data platform that allows you to easily create, manage, and share data with your Power Apps. It offers a relational database that can handle complex data structures and relationships, making it ideal for customer service applications. \n\nRecommended Youtube Video: <a href=\"https://www.youtube.com/watch?v=iSKVxx_ghbw\" target=\"_blank\" rel=\"noopener noreferrer\">What is Microsoft Dataverse?</a> <a href=\"https://www.youtube.com/watch?v=C1DJlmrZn5M\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Dataverse Intro in 20 Minutes #Dataverse</a>"
    }
   ],
   "correct": [
    "c"
   ],
-  "explanation": "The best data source to use for building a Power Pages that allows customers to submit cases is Dataverse (Common Data Service). It’s specifically designed to store and manage business data, including customer service cases. It provides robust features for data modeling, security, and integration with other applications. It’s the native data source for Power Pages, making it the most seamless and efficient option. It is the most common data source for customer service type applications within the power platform. Why others are wrong: Microsoft SharePoint: SharePoint is suitable for document management and collaboration, but it’s not ideal for managing structured data like customer service cases. It can be used, but it is not optimal. References: <a href=\"https://www.microsoft.com/en-us/power-platform/blog/power-apps/scenario-2-collect-customer-feedback-in-sharepoint-after-order-delivery/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.microsoft.com/en-us/power-platform/blog/power-apps/scenario-2-collect-customer-feedback-in-sharepoint-after-order-delivery/</a>",
+  "explanation": "The best data source to use for building a Power Pages that allows customers to submit cases is Microsoft Dataverse. It’s specifically designed to store and manage business data, including customer service cases. It provides robust features for data modeling, security, and integration with other applications. It’s the native data source for Power Pages, making it the most seamless and efficient option. It is the most common data source for customer service type applications within the power platform. Why others are wrong: Microsoft SharePoint: SharePoint is suitable for document management and collaboration, but it’s not ideal for managing structured data like customer service cases. It can be used, but it is not optimal. References: <a href=\"https://www.microsoft.com/en-us/power-platform/blog/power-apps/scenario-2-collect-customer-feedback-in-sharepoint-after-order-delivery/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.microsoft.com/en-us/power-platform/blog/power-apps/scenario-2-collect-customer-feedback-in-sharepoint-after-order-delivery/</a>",
   "testSet": 2
  },
  {
@@ -7741,7 +7750,7 @@
    {
     "id": "a",
     "text": "A. Environment Maker role",
-    "explanation": "The Environment Maker role is responsible for creating and managing environments within the Power Platform. While it can control the overall environment settings, it does not specifically address the prevention of users from building apps that connect sensitive financial data with social media platforms."
+    "explanation": "The Environment Maker role lets users create resources such as apps, connections, and flows within an environment; it does not control which connectors can be used together. It does not specifically address the prevention of users from building apps that connect sensitive financial data with social media platforms."
    },
    {
     "id": "b",
@@ -8092,7 +8101,7 @@
    {
     "id": "d",
     "text": "All of these",
-    "explanation": "All of these options do not apply as only Azure Active Directory / Microsoft Entra ID is specifically used by Dataverse for Security Governance. The other options are not directly related to the security governance mechanisms within Dataverse."
+    "explanation": "All of these options do not apply as only Microsoft Entra ID is specifically used by Dataverse for Security Governance. The other options are not directly related to the security governance mechanisms within Dataverse."
    }
   ],
   "correct": [
@@ -8226,43 +8235,35 @@
  },
  {
   "id": "q265",
-  "type": "multi",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A company is building an external-facing website with Power Pages, letting customers submit service requests, view their records, and log in securely through identity providers.<br><br>Which of these components and configuration options come into play when setting up and managing a Power Pages site? (Select all that apply)",
+  "type": "single",
+  "section": "Describe the business value of Microsoft Power Platform",
+  "text": "Match each Power Platform product to what it is used for. Products: 1. Power Apps, 2. Power Automate, 3. Power Pages, 4. Copilot Studio. Uses: A. Building apps for people inside the organization, B. Automating repetitive processes with flows, C. Building secure external-facing websites for customers and partners, D. Creating agents that talk with users.",
   "options": [
    {
     "id": "a",
-    "text": "a) Web pages and page templates",
-    "explanation": "Web pages and page templates are essential components for building and customizing the layout and design of a Power Pages site. They allow users to create visually appealing and user-friendly web pages for customers to interact with."
+    "text": "1 - A, 2 - B, 3 - C, 4 - D",
+    "explanation": ""
    },
    {
     "id": "b",
-    "text": "b) Dataverse tables and permissions",
-    "explanation": "Dataverse tables and permissions are used to store and manage data within the Power Pages site. By configuring tables and setting permissions, users can control access to data and ensure data security and integrity."
+    "text": "1 - B, 2 - C, 3 - D, 4 - A",
+    "explanation": ""
    },
    {
     "id": "c",
-    "text": "c) Site settings and security roles",
-    "explanation": "Site settings and security roles are crucial for managing the overall configuration and security of the Power Pages site. Site settings allow users to customize the site's behavior, while security roles help define access levels and permissions for different users."
+    "text": "1 - C, 2 - D, 3 - A, 4 - B",
+    "explanation": ""
    },
    {
     "id": "d",
-    "text": "d) Business Process Flows",
-    "explanation": "Business Process Flows are not directly related to setting up and managing a Power Pages site. They are used to automate and streamline business processes within the Power Platform, but they are not typically used for configuring a website."
-   },
-   {
-    "id": "e",
-    "text": "e) Forms and lists for displaying and capturing data",
-    "explanation": "Forms and lists are used for displaying and capturing data within the Power Pages site. Forms allow users to input data, while lists display data in a structured format. These components are essential for creating interactive and data-driven web pages for customers."
+    "text": "1 - D, 2 - A, 3 - B, 4 - C",
+    "explanation": ""
    }
   ],
   "correct": [
-   "a",
-   "b",
-   "c",
-   "e"
+   "a"
   ],
-  "explanation": "Key Concepts (Power Pages Components):\n\nWeb pages & templates - Define the structure and layout of the website. Dataverse tables & permissions - Store data and control access for external users. Site settings & security roles - Configure authentication, visibility, and access rules. Forms & lists - Allow users to submit and view data from Dataverse.<img src=\"images/b4-image3.jpeg\" alt=\"Reference diagram\">",
+  "explanation": "Power Apps (1 - A) is used to build apps. Power Automate (2 - B) automates repetitive processes with flows. Power Pages (3 - C) is used to build secure external-facing websites for people outside the organization, such as customers and partners. Copilot Studio (4 - D) is used to create agents that talk with users. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/4-describe-value-power-pages-build-websites\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of Power Pages to build websites - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/training/paths/pl-900-power-platform-fundamentals/\" target=\"_blank\" rel=\"noopener noreferrer\">Explore the fundamentals of Microsoft Power Platform - Training | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -8714,7 +8715,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "The correct answer is 1. A flow only has one trigger. The trigger serves as the entry point for the flow and determines when the flow should start running. Hence, A flow typically has one trigger because the trigger defines the event or condition that initiates the flow's execution. Advantages of having one trigger: Clarity: It provides a clear and straightforward understanding of when the flow will start. Focused Automation: The flow remains concentrated on a specific event or condition, ensuring accuracy. Ease of Maintenance: Simplifies maintenance and troubleshooting since there's one primary entry point to the flow. Predictable Behavior: This makes the behaviour of the flow predictable, as it responds consistently to the designated trigger. Simplicity: Keeps the flow logic simple and easy to follow for both creators and reviewers. Reduced Complexity: Minimizes the chances of conflicts or unexpected interactions with other flows. Scalability: Allows for scaling automation by creating additional flows with different triggers as needed. Improved Performance: Helps maintain optimal flow performance by reducing unnecessary complexity. Important points to remember: While most flows have one trigger, you can use conditions, actions, and branching logic within the flow to create complex workflows that respond to various conditions or events after the initial trigger. This allows for flexibility and customization in automating business processes. References: Triggers - <a href=\"https://learn.microsoft.com/en-us/training/modules/introduction-power-automate/4-describe-components-cloud-flow\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the components of a cloud flow - Training | Microsoft Learn</a>",
+  "explanation": "The correct answer is 1. A flow only has one trigger. The trigger serves as the entry point for the flow and determines when the flow should start running. Hence, A flow typically has one trigger because the trigger defines the event or condition that initiates the flow's execution. Advantages of having one trigger: Clarity: It provides a clear and straightforward understanding of when the flow will start. Focused Automation: The flow remains concentrated on a specific event or condition, ensuring accuracy. Ease of Maintenance: Simplifies maintenance and troubleshooting since there's one primary entry point to the flow. Predictable Behavior: This makes the behaviour of the flow predictable, as it responds consistently to the designated trigger. Simplicity: Keeps the flow logic simple and easy to follow for both creators and reviewers. Reduced Complexity: Minimizes the chances of conflicts or unexpected interactions with other flows. Scalability: Allows for scaling automation by creating additional flows with different triggers as needed. Improved Performance: Helps maintain optimal flow performance by reducing unnecessary complexity. Important points to remember: While most flows have one trigger, you can use conditions, actions, and branching logic within the flow to create complex workflows that respond to various conditions or events after the initial trigger. This allows for flexibility and customization in automating business processes. References: Triggers - <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-microsoft-power-automate-components/describe-triggers-cloud-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe triggers for cloud flows - Training | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -8914,17 +8915,17 @@
   "id": "q285",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Your project has a complex data model with multiple interconnected tables and relationships, and you also need a highly customizable UI with precise control over layout and design.<br><br>Which type of app fits best?",
+  "text": "Your project has a complex data model with multiple interconnected tables and relationships, and you want the user interface generated automatically from that data model, with consistent forms, views and built-in role-based security.<br><br>Which type of app fits best?",
   "options": [
    {
     "id": "a",
     "text": "Canvas App",
-    "explanation": "This option is incorrect. Canvas Apps are more suitable for projects that require a flexible and visually appealing user interface design. They are ideal for simple data models and do not provide as much control over complex data relationships and layouts as Model-Driven Apps do."
+    "explanation": "This option is incorrect. Canvas Apps are more suitable for projects that require a flexible and visually appealing user interface design. Makers have complete control over the layout, but the UI is not generated from the data model, so they are less suited to managing complex, related Dataverse data than Model-Driven Apps."
    },
    {
     "id": "b",
     "text": "Model-Driven App",
-    "explanation": "Model-Driven Apps are designed for projects with complex data models and interconnected tables. They offer a high level of customization for the user interface, allowing for precise control over layout and design. This makes them the most suitable choice for projects with intricate data relationships."
+    "explanation": "Model-Driven Apps are designed for projects with complex data models and interconnected tables. Their user interface is generated automatically from the data model (tables, relationships, forms and views) rather than designed screen by screen. This makes them the most suitable choice for projects with intricate data relationships."
    },
    {
     "id": "c",
@@ -9195,22 +9196,22 @@
   "id": "q295",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "You're planning a Power Automate flow that lets users tap a button in the Power Automate mobile app to send a reminder email.<br><br>Which type of flow should you build for this?",
+  "text": "You're planning a Power Automate flow that lets users select Run in the Power Automate web portal to send a reminder email.<br><br>Which type of flow should you build for this?",
   "options": [
    {
     "id": "a",
     "text": "Scheduled Flow",
-    "explanation": "This option is incorrect. Scheduled Flows are used to automate tasks on a recurring schedule, such as sending reports or notifications at specific times. In this case, where the flow needs to be triggered by a user pressing a button in the mobile app, a Scheduled Flow is not the appropriate choice."
+    "explanation": "This option is incorrect. Scheduled Flows are used to automate tasks on a recurring schedule, such as sending reports or notifications at specific times. In this case, where the flow needs to be triggered by a user selecting Run in the web portal, a Scheduled Flow is not the appropriate choice."
    },
    {
     "id": "b",
     "text": "Instant Flow",
-    "explanation": "Instant Flows are triggered manually by a user, such as pressing a button in a mobile app or clicking a link. This type of flow is ideal for scenarios where immediate action is required, making it the correct choice for sending a reminder email notification in response to a user action. Keep in Mind: Use Instant Flows for manual, user-triggered actions. Use Scheduled Flows for time-based automation. Use Automated Flows for event-driven tasks. Use Business Process Flows for structured, multi-step guidance. Use Approval flows for approval workflows."
+    "explanation": "Instant Flows are triggered manually by a user, such as selecting Run in the Power Automate web portal or using a button in a Power Apps canvas app. This type of flow is ideal for scenarios where immediate action is required, making it the correct choice for sending a reminder email notification in response to a user action. Keep in Mind: Use Instant Flows for manual, user-triggered actions. Use Scheduled Flows for time-based automation. Use Automated Flows for event-driven tasks. Use Business Process Flows for structured, multi-step guidance. Use Approval flows for approval workflows."
    },
    {
     "id": "c",
     "text": "Automated Flow",
-    "explanation": "This option is incorrect. Automated Flows are triggered by an event, such as a new email arriving or a file being added to a folder. Since the flow in this scenario needs to be initiated by a user action in the mobile app, an Automated Flow is not the suitable option."
+    "explanation": "This option is incorrect. Automated Flows are triggered by an event, such as a new email arriving or a file being added to a folder. Since the flow in this scenario needs to be initiated manually by a user, an Automated Flow is not the suitable option."
    },
    {
     "id": "d",
@@ -9927,7 +9928,7 @@
    {
     "id": "a",
     "text": "A. Instant flow",
-    "explanation": "Instant flows are triggered manually by a user or an event, and they do not have a specific schedule. They are not suitable for automating a process that needs to run at a specific time every week, such as sending reminders every Monday at 9 AM."
+    "explanation": "Instant flows are triggered manually by a user, and they do not have a specific schedule. They are not suitable for automating a process that needs to run at a specific time every week, such as sending reminders every Monday at 9 AM."
    },
    {
     "id": "b",
@@ -10459,34 +10460,34 @@
   "id": "q334",
   "type": "multi",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "At BrightLine Insurance, building an app for Customer Service to log policyholder claims, Mr. Carter raises a question in a review meeting: in Power Platform, what does process mining primarily help organizations achieve? (Select all that apply)",
+  "text": "BrightLine Insurance is deciding where to use Power Automate desktop flows.<br><br>Which TWO of these scenarios are a good fit for a desktop flow? (Select all that apply)",
   "options": [
    {
     "id": "a",
-    "text": "A. Analyze and visualize how business processes are actually executed based on system event logs.",
-    "explanation": "Process Mining in Power Platform primarily helps organizations analyze and visualize how business processes are actually executed based on system event logs. By doing so, organizations can gain insights into their processes, identify areas for improvement, and make data-driven decisions to optimize their operations."
+    "text": "A. Entering data into a legacy claims system that has no API and needs keyboard and mouse input",
+    "explanation": "Correct. Desktop flows suit legacy or on-premises applications with no modern API or cloud connector, where the work is done through the user interface."
    },
    {
     "id": "b",
-    "text": "B. Automatically generate new applications without user input.",
-    "explanation": "Generating new applications without user input is not the primary purpose of Process Mining in Power Platform. Process Mining focuses on analyzing and improving existing business processes based on event logs, rather than creating new applications automatically."
+    "text": "B. Extracting data from a government website and saving it to a spreadsheet",
+    "explanation": "Correct. Web data extraction is a common desktop flow use case."
    },
    {
     "id": "c",
-    "text": "C. Identify inefficiencies, bottlenecks, and opportunities for automation in workflows.",
-    "explanation": "Process Mining in Power Platform is used to identify inefficiencies, bottlenecks, and opportunities for automation in workflows. By analyzing process data, organizations can streamline their operations, automate repetitive tasks, and enhance overall efficiency."
+    "text": "C. Starting a process automatically when a new item is added to a SharePoint list",
+    "explanation": "This option is incorrect. A flow triggered by an event in a connected service is an automated cloud flow."
    },
    {
     "id": "d",
-    "text": "D. Replace all manual tasks with robotic process automation (RPA) instantly.",
-    "explanation": "While robotic process automation (RPA) can be a part of process automation initiatives, Process Mining in Power Platform does not aim to replace all manual tasks with RPA instantly. The primary goal is to analyze and optimize existing processes based on data insights, rather than automating all tasks without consideration."
+    "text": "D. Responding immediately when a Dataverse record is updated",
+    "explanation": "This option is incorrect. This is event-driven automation, which an automated cloud flow handles."
    }
   ],
   "correct": [
    "a",
-   "c"
+   "b"
   ],
-  "explanation": "Process Mining in Power Automate uses event logs and system data to reconstruct how processes are executed in reality, not just how they are designed. It provides visual maps of workflows, showing steps, variations, and performance metrics. The main value is to identify bottlenecks, inefficiencies, and areas where automation or optimization can improve outcomes. Option B is incorrect because process mining doesn’t automatically generate apps. Option D is misleading - while process mining can inform automation, it doesn’t instantly replace all manual tasks. This question is part of the study guide under the topic Describe Process Mining.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-automate/process-mining-overview\" target=\"_blank\" rel=\"noopener noreferrer\">Overview of process mining in Power Automate - Power Automate | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900\" target=\"_blank\" rel=\"noopener noreferrer\">Study guide for Exam PL-900: Microsoft Power Platform Fundamentals | Microsoft Learn</a>",
+  "explanation": "Desktop flows bring automation to your local computer. They use robotic process automation to simulate human actions, which suits installed applications, legacy systems, and websites or interfaces without APIs or cloud connectors. Cloud flows are the better choice when an event in a connected service should start the process. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-microsoft-power-automate-components/3-describe-use-cases-cloud-desktop-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for cloud and desktop flows - Training | Microsoft Learn</a>",
   "testSet": 3
  },
  {
@@ -10741,33 +10742,33 @@
   "id": "q343",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "A company wants to see how its purchase-approval process actually plays out in real life, spot delays, and improve efficiency using Power Platform.<br><br>Which feature best supports this?",
+  "text": "A company wants its purchase-request flow to pause until a manager approves or rejects the request, and then continue based on the answer.<br><br>Which Power Automate action supports this?",
   "options": [
    {
     "id": "a",
-    "text": "a) Power BI dashboards for reporting sales data",
-    "explanation": "Power BI dashboards are primarily used for reporting and visualizing sales data, not for analyzing and improving business processes like the purchase approval process. While Power BI can provide valuable insights into sales performance, it is not the best feature for analyzing process efficiency and identifying delays in the purchase approval process."
+    "text": "a) Start and wait for an approval",
+    "explanation": "Correct. Start and wait for an approval sends an approval request to one or more approvers and waits for a response before the flow continues."
    },
    {
     "id": "b",
-    "text": "b) Process mining in Power Automate",
-    "explanation": "Process mining in Power Automate is the best feature to support the company's requirement of analyzing the purchase approval process, identifying delays, and improving efficiency. Process mining allows organizations to visualize and analyze their business processes, identify bottlenecks, and optimize workflows for improved efficiency. It is specifically designed for process analysis and improvement, making it the most suitable choice for the company's needs."
+    "text": "b) A desktop flow that records mouse clicks",
+    "explanation": "This is incorrect. A desktop flow automates actions on a computer; it does not collect a manager's approval for the flow."
    },
    {
     "id": "c",
-    "text": "c) Power Pages web templates for external websites",
-    "explanation": "Power Pages web templates are used for creating external websites and web content, not for analyzing and improving internal business processes like the purchase approval process. While Power Pages can be useful for external-facing content, they do not provide the functionality needed to analyze process efficiency and identify delays within the company's internal processes."
+    "text": "c) A scheduled flow trigger",
+    "explanation": "This is incorrect. A scheduled trigger starts a flow at a set time; it does not wait for an approver."
    },
    {
     "id": "d",
-    "text": "d) Dataverse table relationships for data storage",
-    "explanation": "Dataverse table relationships are used for defining data relationships and storing data within the Dataverse environment. While data storage and relationships are important for analyzing processes, Dataverse table relationships alone do not provide the process analysis and optimization capabilities required to analyze the purchase approval process, identify delays, and improve efficiency. Process mining in Power Automate is better suited for this specific requirement."
+    "text": "d) A Power BI report",
+    "explanation": "This is incorrect. A Power BI report shows data; it does not send approval requests."
    }
   ],
   "correct": [
-   "b"
+   "a"
   ],
-  "explanation": "Process mining: Analyzes real business process data from systems Shows how processes actually flow (not just how they are designed) Identifies bottlenecks, delays, and inefficiencies Helps improve and optimize workflows Resources",
+  "explanation": "Approvals are a common Power Automate use case, for example for expense reports, purchase requisitions, and leave requests. The Start and wait for an approval action sends the request to one or more approvers and waits for their response before the flow continues. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-microsoft-power-automate-components/describe-power-automate-use-cases\" target=\"_blank\" rel=\"noopener noreferrer\">Describe Power Automate use cases - Training | Microsoft Learn</a>",
   "testSet": 3
  },
  {
@@ -11467,7 +11468,7 @@
    {
     "id": "b",
     "text": "Trigger a flow to perform a task, such as sending a reminder email at a specific time.",
-    "explanation": "This is incorrect. Describes a Scheduled Flow or Instant Flow, which requires user action."
+    "explanation": "This is incorrect. Describes a scheduled flow (runs at a set time) or an instant flow (started manually), not an automated flow triggered by an event."
    },
    {
     "id": "c",
@@ -11477,7 +11478,7 @@
    {
     "id": "d",
     "text": "Build a UI-based process to automate a sequence of tasks across multiple apps.",
-    "explanation": "This is incorrect. Describes a UI flow, which focuses on automating desktop applications and A"
+    "explanation": "This is incorrect. Describes a desktop flow, which focuses on automating desktop applications and web interfaces by simulating user actions, not an event-triggered automated cloud flow."
    }
   ],
   "correct": [
@@ -11490,28 +11491,33 @@
   "id": "q368",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "You're building an Inspection Capture app for Titan Motors.<br><br>Your instructor, Dr. Singh, asks: which Power Apps component offers a rich set of controls for accessing hardware features like the camera, barcode scanner, GPS, and more?",
+  "text": "Technicians at Contoso Utilities capture photos, signatures, and GPS locations during site inspections on their phones, sometimes where the internet connection is unreliable.<br><br>Which type of Power Apps app is a good fit for this scenario?",
   "options": [
    {
     "id": "a",
-    "text": "Security Controls",
-    "explanation": "This option is incorrect. Security Controls in Power Apps are focused on managing user access, permissions, and data security. They do not provide access to hardware features such as the camera, barcode scanner, or GPS."
+    "text": "A canvas app",
+    "explanation": "Correct. Canvas apps run on iOS and Android through the Power Apps mobile app and support offline mode, so they fit scenarios such as field inspections where technicians capture structured data, photos, signatures, and GPS locations."
    },
    {
     "id": "b",
-    "text": "Media Controls",
-    "explanation": "Media controls in Power Apps offer a rich set of controls that allow users to access hardware features like the camera, barcode scanner, GPS, and more. These controls enhance the functionality and user experience of Power Apps by integrating with various device hardware capabilities."
+    "text": "A Power Pages site",
+    "explanation": "This is incorrect. A Power Pages site is an external-facing website, not a mobile app for technicians."
    },
    {
     "id": "c",
-    "text": "Form Controls",
-    "explanation": "This option is incorrect. Form Controls in Power Apps are used to design and customize the layout and behavior of forms within the application. While they are essential for creating user-friendly interfaces, they do not provide access to hardware features like the camera, barcode scanner, or GPS."
+    "text": "A cloud flow",
+    "explanation": "This is incorrect. A cloud flow automates a process; it is not an app that technicians use to capture data."
+   },
+   {
+    "id": "d",
+    "text": "A desktop flow",
+    "explanation": "This is incorrect. A desktop flow automates tasks on a computer; it is not a mobile app for capturing data in the field."
    }
   ],
   "correct": [
-   "b"
+   "a"
   ],
-  "explanation": "The correct answer is Media controls - a rich set of controls that let a canvas app access hardware features like the camera, barcode scanner, GPS, and more.\n\nMedia controls allow you to interact with the device's hardware capabilities directly within your Power Apps canvas app. This enables you to create apps that can capture images, scan barcodes, track location using GPS, and use other device-specific features for a more comprehensive and dynamic user experience.\n\nWhy the other options are incorrect: Security Controls manage user access, permissions, and data security, not hardware access. Form Controls design and customize the layout and behavior of forms within the app, not hardware access.\n\nReference: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-images-pictures-audio-video\" target=\"_blank\" rel=\"noopener noreferrer\">Using multimedia files in canvas apps - Power Apps | Microsoft Learn</a>",
+  "explanation": "Canvas apps are mobile-first and support offline mode for scenarios where internet connectivity is unreliable, such as field inspections, warehouse operations, or remote service calls. Technicians, inspectors, and field workers use canvas apps on mobile devices to capture structured data, photos, signatures, and GPS locations. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-basic-microsoft-power-apps-capabilities/3-describe-use-cases-canvas-apps\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for canvas apps - Training | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -11602,7 +11608,7 @@
    {
     "id": "a",
     "text": "True - Yes, The whole system can have multiple flows.",
-    "explanation": "True - The Power Automate platform allows users to create both desktop flows and cloud flows. These flows can be independent of each other and can coexist within the same system, enabling users to automate tasks across different environments."
+    "explanation": "True - A cloud flow can run a desktop flow, so the two flow types can be connected. The cloud flow orchestrates the process and passes data to a desktop flow that performs work in a legacy or desktop application, then receives the results back."
    },
    {
     "id": "b",
@@ -12472,7 +12478,7 @@
   "id": "q399",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "You want to extend your Copilot Studio chatbot with actions that call a Power Automate flow.<br><br>Can this work if the flow lives in a different Dataverse environment than the chatbot?",
+  "text": "You want to extend your Copilot Studio agent with tools that call a Power Automate flow.<br><br>Can this work if the flow lives in a different Dataverse environment than the agent?",
   "options": [
    {
     "id": "a",
@@ -12488,7 +12494,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "You can use Power Automate flow for your chatbot actions ONLY if a flow and chatbot are in the same Dataverse Environment. When you create a chatbot in Copilot Studio, it runs within a specific Dataverse environment. To call a Power Automate flow from your chatbot (e.g., to perform an action like sending an email, updating a record, etc.), the flow must be in the same environment as the chatbot. Cross-environment execution is not supported for chatbot-triggered flows. Keep in mind: Chatbot environment scope: When you create a chatbot in Copilot Studio, it is tied to a specific Dataverse environment. Flow execution requirement: Power Automate flows can only be triggered by chatbot actions if they are created in the same Dataverse environment as the chatbot. Cross-environment limitation: Chatbots cannot call flows that reside in a different environment. Cross-environment execution is not supported for chatbot-triggered flows. Practical implication: If you want your chatbot to perform tasks like sending emails, updating records, or integrating with external systems, you must ensure the flow is built in the same environment where the chatbot resides.",
+  "explanation": "You can use Power Automate flow for your agent tools ONLY if a flow and agent are in the same Dataverse Environment. When you create an agent in Copilot Studio, it runs within a specific Dataverse environment. To call a Power Automate flow from your agent (e.g., to perform an action like sending an email, updating a record, etc.), the flow must be in the same environment as the agent. Cross-environment execution is not supported for agent-triggered flows. Keep in mind: Agent environment scope: When you create an agent in Copilot Studio, it is tied to a specific Dataverse environment. Flow execution requirement: Power Automate flows can only be triggered by agent tools if they are created in the same Dataverse environment as the agent. Cross-environment limitation: Agents cannot call flows that reside in a different environment. Cross-environment execution is not supported for agent-triggered flows. Practical implication: If you want your agent to perform tasks like sending emails, updating records, or integrating with external systems, you must ensure the flow is built in the same environment where the agent resides.",
   "testSet": 3
  },
  {
@@ -12744,17 +12750,17 @@
    {
     "id": "a",
     "text": "One Trigger and many actions",
-    "explanation": "A Power Automate connector can have multiple actions triggered by a single event, but it can only have one trigger that initiates the flow of actions. Triggers are events that start a flow. A connector can have one or more triggers, such as: When a new email arrives (Outlook) When a new item is added (SharePoint) Some connectors only support instant or scheduled triggers, while others support automated triggers. Therefore, the statement \"1 trigger and many actions\" is not accurate for a Power Automate connector."
+    "explanation": "A Power Automate connector can have multiple actions triggered by a single event, but a connector is not limited to one trigger (it is the flow, not the connector, that has exactly one trigger). Triggers are events that start a flow. A connector can have one or more triggers, such as: When a new email arrives (Outlook) When a new item is added (SharePoint) Some connectors only support instant or scheduled triggers, while others support automated triggers. Therefore, the statement \"1 trigger and many actions\" is not accurate for a Power Automate connector."
    },
    {
     "id": "b",
     "text": "Many triggers and 1 action",
-    "explanation": "A Power Automate connector can have multiple triggers that initiate different flows based on various events, but it can only have one action per trigger. Therefore, the statement \"Many triggers and 1 action\" is not correct for a Power Automate connector."
+    "explanation": "A Power Automate connector can have multiple triggers that initiate different flows based on various events, and it can also expose many actions, not just one. Therefore, the statement \"Many triggers and 1 action\" is not correct for a Power Automate connector."
    },
    {
     "id": "c",
     "text": "No triggers and many actions",
-    "explanation": "A Power Automate connector must have at least one trigger to start the flow of actions. Therefore, the statement \"No triggers and many actions\" is not applicable to a Power Automate connector."
+    "explanation": "Some connectors, such as Excel Online (Business), expose only actions and no triggers, so a connector does not need a trigger. This option is still not the best answer because the question asks how many triggers and actions a connector can have, and a connector can have many of both."
    },
    {
     "id": "d",
@@ -13991,29 +13997,29 @@
  {
   "id": "q446",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A company builds a Power Pages site for external users and wants to control what each user can see at the record level in Dataverse.<br><br>What should they configure?",
+  "section": "Describe the business value of Microsoft Power Platform",
+  "text": "A company builds a Power Pages site for external users.<br><br>Which statement best describes how the site can handle access to information?",
   "options": [
    {
     "id": "a",
-    "text": "a) Theme workspace",
-    "explanation": "Theme workspace configuration is related to the visual appearance and branding of the Power Pages site. It does not directly control what each user can see at the record level in Dataverse, so it is not the correct choice for this scenario."
+    "text": "a) External users can sign in and view only the information they are allowed to see",
+    "explanation": "Correct. Power Pages lets external users sign in, view only the information they are allowed to see, submit requests, and track progress."
    },
    {
     "id": "b",
-    "text": "b) Web roles only",
-    "explanation": "Web roles only provide access to specific areas and functions within the Power Platform environment. While they can control user access to certain features, they do not directly control what each user can see at the record level in Dataverse. Therefore, this choice is not the most appropriate for the given scenario."
+    "text": "b) Every visitor can see all records in Dataverse",
+    "explanation": "This is incorrect. Access is controlled, so users see only what they are allowed to see."
    },
    {
     "id": "c",
-    "text": "c) Table permissions with web roles",
-    "explanation": "Configuring table permissions with web roles allows the company to control what each user can see at the record level in Dataverse. By assigning specific permissions to different web roles, the company can restrict or grant access to certain records within the Dataverse tables, making this the correct choice for achieving the desired level of control."
+    "text": "c) External users cannot sign in to a Power Pages site",
+    "explanation": "This is incorrect. Power Pages is designed to let people outside the organization sign in securely."
    }
   ],
   "correct": [
-   "c"
+   "a"
   ],
-  "explanation": "When users access data through a Power Pages website, the company must control: Who can log in. What data they can access. Which records they can view/edit/delete.\n\nThis is done using: Web Roles. Table Permissions.\n\nTogether, they provide record-level security for Dataverse data. In Microsoft Power Pages, a web role is similar to a user role/security group. It defines: WHAT TYPE OF USER someone is.\n\nExamples: Customer, Employee, Manager, Partner, Admin.\n\nThink of web roles like: “Job titles” for portal users. Table permissions define: WHAT DATA users can access inside Dataverse.\n\nThis includes permissions like: Read, Create, Write, Delete, Append, Append To.",
+  "explanation": "Power Pages gives organizations a secure way to extend business processes to people outside the company. External users can sign in, view only the information they are allowed to see, submit structured requests, and track progress. Makers control access with authentication, web roles, and table and page permissions. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/4-describe-value-power-pages-build-websites\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of Power Pages to build websites - Training | Microsoft Learn</a>",
   "testSet": 3
  },
  {
@@ -14142,8 +14148,8 @@
   "options": [
    {
     "id": "a",
-    "text": "A. Agent Analytics and Evaluations",
-    "explanation": "Agent Analytics and Evaluations provide insights into the usage of the AI agent, including the number of employees using it, conversation failures, and overall adoption trends. This capability allows leadership to track and analyze the performance and effectiveness of the AI agent within the organization."
+    "text": "A. Agent analytics",
+    "explanation": "Agent analytics provides insights into the usage of the AI agent, including the number of employees using it, conversation failures, and overall adoption trends. This capability allows leadership to track and analyze the performance and effectiveness of the AI agent within the organization."
    },
    {
     "id": "b",
@@ -14164,7 +14170,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Agent Analytics and Evaluations provides dashboards for leaders. These show exactly how many employees use the agent. They also find which conversations fail and track adoption trends over time. Why the other options are incorrect: Dataverse Tables: This is the underlying database used to store data, not the reporting or analytics tool. Canvas Apps: These are custom user interface screens used for data entry and basic app building. Power Pages: This tool builds external websites for customers and partners, not AI performance reports. Reference: https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-intro",
+  "explanation": "Agent analytics provides dashboards for leaders. These show exactly how many employees use the agent. They also find which conversations fail and track adoption trends over time. Why the other options are incorrect: Dataverse Tables: This is the underlying database used to store data, not the reporting or analytics tool. Canvas Apps: These are custom user interface screens used for data entry and basic app building. Power Pages: This tool builds external websites for customers and partners, not AI performance reports. Reference: https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage",
   "testSet": 3
  },
  {
@@ -14199,21 +14205,28 @@
   "id": "q453",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Match each type of Power Apps to its correct description. Types: 1. Power Pages (formerly Portal apps), 2. Canvas apps, 3. Model-driven apps. Descriptions: A. Connect to multiple data sources. B. Use business process flows to guide the user. C. Allow anonymous users to interact with data stored in Dataverse.",
+  "text": "Match each type of Power Apps to its description. Types: 1. Canvas apps, 2. Model-driven apps, 3. Code apps. Descriptions: A. Makers get precise control over the user interface in a low-code designer, with logic written in Power Fx. B. The layout is determined by the data model, with forms and views over Dataverse tables. C. Developers build a custom web app with a framework such as React that runs under Power Platform governance.",
   "options": [
    {
     "id": "a",
-    "text": "1 - C, 2 - A, 3 - B"
+    "text": "1 - A, 2 - B, 3 - C",
+    "explanation": ""
    },
    {
     "id": "b",
-    "text": "1 - A, 2 - B, 3 - C"
+    "text": "1 - B, 2 - C, 3 - A",
+    "explanation": ""
+   },
+   {
+    "id": "c",
+    "text": "1 - C, 2 - A, 3 - B",
+    "explanation": ""
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "1. Power Pages - Allow anonymous users to interact with data stored in Microsoft Dataverse. Power Pages let organizations build external-facing websites where users even those without a login can view or submit data securely. This is ideal for customer portals, partner access, or any scenario requiring public interaction with Dataverse data. 2. Canvas apps - Connect to multiple data sources. Canvas apps offer a highly customizable drag-and-drop interface to build apps that can connect to a wide variety of data sources not just Dataverse but also SharePoint, Excel, SQL, and many others giving flexibility in app design and data integration. 3. Model-driven apps - Use business process flows to guide the user. Model-driven apps are built on Dataverse with a focus on structured data and processes. They include built-in business process flows that guide users step-by-step through complex workflows, ensuring consistency and compliance.",
+  "explanation": "Canvas apps (1 - A) give makers complete design freedom and use Power Fx for logic. Model-driven apps (2 - B) are built on Dataverse, and their layout comes from the data model, including forms and views. Code apps (3 - C) let developers use web frameworks such as React, Vue, or Angular, while the app still runs in a Power Platform environment with its governance controls. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-basic-microsoft-power-apps-capabilities/3-describe-use-cases-canvas-apps\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for canvas apps - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-basic-microsoft-power-apps-capabilities/4-describe-use-cases-model-driven-apps\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for model-driven apps - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-basic-microsoft-power-apps-capabilities/describe-use-cases-code-apps\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for code apps - Training | Microsoft Learn</a>",
   "testSet": 3
  },
  {
@@ -14826,26 +14839,35 @@
  },
  {
   "id": "q474",
-  "type": "multi",
+  "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "Which of these compliance regulations does DLP (Data Loss Prevention) help organizations adhere to? (Select all that apply)",
+  "text": "An administrator creates a data policy (also called a data loss prevention or DLP policy) to control how data flows between connectors.<br><br>Into which three groups does the administrator categorize connectors?",
   "options": [
    {
     "id": "a",
-    "text": "A) GDPR",
-    "explanation": "GDPR (General Data Protection Regulation) is a compliance regulation that focuses on the protection of personal data and privacy for individuals within the European Union (EU). DLP solutions help organizations comply with GDPR by preventing the unauthorized disclosure of sensitive data."
+    "text": "Business, Non-business, and Blocked",
+    "explanation": "Correct. Administrators categorize connectors into the Business, Non-business, and Blocked groups. A policy prevents data from flowing between connectors in different groups."
    },
    {
     "id": "b",
-    "text": "B) HIPAA",
-    "explanation": "HIPAA (Health Insurance Portability and Accountability Act) is a compliance regulation that sets standards for the protection of sensitive patient health information. DLP solutions assist healthcare organizations in adhering to HIPAA regulations by preventing the unauthorized transmission of patient data."
+    "text": "Public, Private, and Restricted",
+    "explanation": "This is incorrect. These are not the connector groups used in a data policy."
+   },
+   {
+    "id": "c",
+    "text": "Standard, Premium, and Custom",
+    "explanation": "This is incorrect. Standard, premium, and custom describe connector types, not the groups used in a data policy."
+   },
+   {
+    "id": "d",
+    "text": "Internal, External, and Archived",
+    "explanation": "This is incorrect. These are not the connector groups used in a data policy."
    }
   ],
   "correct": [
-   "a",
-   "b"
+   "a"
   ],
-  "explanation": "DLP policies reduce the risk of data breaches and help organizations comply with regulations like General Data Protection Regulation (GPDR) and HIPAA by enforcing strict controls. Exam Tip: Reading line by line of learning path is key to success to PL900 exam. The above lines appear in PL-900 learning path. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-power-platform-administration-governance/2-describe-microsoft-power-platform-security-model\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the Power Platform security model - Training | Microsoft Learn</a>",
+  "explanation": "Data policies (also called data loss prevention or DLP policies) are one of the most important governance controls for Power Platform administrators. Administrators categorize connectors into three groups: Business (approved for use with sensitive business data), Non-business (should not interact with sensitive business data), and Blocked. A policy prevents data from flowing between connectors in different groups. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-power-platform-administration-governance/2-describe-microsoft-power-platform-security-model\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the Power Platform security model - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention\" target=\"_blank\" rel=\"noopener noreferrer\">Data policies | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -15006,30 +15028,35 @@
  {
   "id": "q480",
   "type": "multi",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "You've built a Power Pages site and need to share Dataverse data with external users.<br><br>Which TWO components in Power Pages can you use to display that data? (Select all that apply)",
+  "section": "Describe the business value of Microsoft Power Platform",
+  "text": "Your organization is considering a Power Pages self-service portal for customers.<br><br>Which TWO of these are business benefits of such a portal? (Select all that apply)",
   "options": [
    {
     "id": "a",
-    "text": "Form",
-    "explanation": "Forms in Power Pages allow you to display and interact with data from Dataverse in a structured manner. They provide a user-friendly way to view and edit records, making them a suitable component for displaying data to external users."
+    "text": "Fewer routine calls and emails, because users complete common tasks themselves",
+    "explanation": "Correct. Routine service volume goes down because users can answer common questions and complete common tasks themselves."
    },
    {
     "id": "b",
-    "text": "iFrame",
-    "explanation": "This option is incorrect. iFrames in Power Pages can be used to embed external content or web pages within the site. While iFrames can display external data, they are not specifically designed to display Dataverse data. Therefore, they may not be the most efficient component for sharing Dataverse data with external users."
+    "text": "Better data quality, because information is captured in a structured format at the source",
+    "explanation": "Correct. Data quality improves when information is captured in a structured format instead of being retyped from emails or attachments."
    },
    {
     "id": "c",
-    "text": "List",
-    "explanation": "Lists in Power Pages allow you to display data from Dataverse in a tabular format, making it easy for external users to view multiple records at once. Lists provide a comprehensive view of data and are a suitable component for sharing Dataverse data with external users."
+    "text": "It replaces Microsoft Dataverse as the place to store business data",
+    "explanation": "This is incorrect. Power Pages connects to Dataverse; it does not replace it."
+   },
+   {
+    "id": "d",
+    "text": "It automates clicks in desktop applications on employees' computers",
+    "explanation": "This is incorrect. Automating desktop applications is the job of desktop flows."
    }
   ],
   "correct": [
    "a",
-   "c"
+   "b"
   ],
-  "explanation": "This item tests the candidate’s knowledge of how to share data externally by using Power Pages. Form and list components can be added to a web page in a Power Pages site to expose data from Dataverse to external customers. A form component displays rows from a table and can also be used to create and edit rows in the table. A list component displays a read-only view of the data in a Dataverse table. An iframe component is used to embed a web page from another website by using a URL, and it cannot display data from Dataverse. References: <a href=\"https://learn.microsoft.com/training/modules/power-pages-intro/core-components\" target=\"_blank\" rel=\"noopener noreferrer\">Core tools and components of Power Pages - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/power-pages/getting-started/add-form\" target=\"_blank\" rel=\"noopener noreferrer\">Add forms | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/power-pages/getting-started/add-list\" target=\"_blank\" rel=\"noopener noreferrer\">Add lists | Microsoft Learn</a> Recommended Youtube Video: <a href=\"https://www.youtube.com/watch?v=QFNbPeGCBqo\" target=\"_blank\" rel=\"noopener noreferrer\">How to use Microsoft Power Pages | Create Business Web Site</a>",
+  "explanation": "A Power Pages self-service portal reduces routine service volume, improves response times because submissions can trigger Power Automate workflows, and improves data quality because information is captured in a structured format at the source. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/4-describe-value-power-pages-build-websites\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of Power Pages to build websites - Training | Microsoft Learn</a>",
   "testSet": 3
  },
  {
@@ -15114,29 +15141,33 @@
   "id": "q483",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "Match each Power Platform environment type to its description. Types: 1. Production, 2. Default, 3. Sandbox, 4. Trial, 5. Developer, 6. Microsoft Dataverse for Teams. Descriptions: A. Automatically created for each tenant and shared by all users, B. Non-production environments for development and testing, C. Temporary, for short-term testing, expiring after 30 days, D. Used for permanent work in an organization, E. Created by users with the Developer Plan license, for personal use, F. Automatically created for Teams when apps are built or installed.",
+  "text": "Match each Power Platform environment type to its description. Types: 1. Production, 2. Default, 3. Sandbox, 4. Trial. Descriptions: A. Automatically created for each tenant and shared by all users, B. Non-production environments for development and testing, C. Temporary, for short-term testing, expiring after 30 days, D. Used for permanent work in an organization.",
   "options": [
    {
     "id": "a",
-    "text": "1 - D, 2 - A, 3 - B, 4 - C, 5 - E, 6 - F"
+    "text": "1 - D, 2 - A, 3 - B, 4 - C",
+    "explanation": ""
    },
    {
     "id": "b",
-    "text": "1 - A, 2 - B, 3 - C, 4 - E, 5 - F, 6 - D"
+    "text": "1 - A, 2 - B, 3 - C, 4 - D",
+    "explanation": ""
    },
    {
     "id": "c",
-    "text": "1 - B, 2 - C, 3 - E, 4 - F, 5 - D, 6 - A"
+    "text": "1 - B, 2 - C, 3 - D, 4 - A",
+    "explanation": ""
    },
    {
     "id": "d",
-    "text": "1 - C, 2 - E, 3 - F, 4 - D, 5 - A, 6 - B"
+    "text": "1 - C, 2 - D, 3 - A, 4 - B",
+    "explanation": ""
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "* Production environments are used for permanent work in an organization, matching description D. * Default environments are automatically created for each tenant and shared by all users, matching description A. * Sandbox environments are non-production environments for development and testing, matching description B. * Trial environments are temporary, expiring after 30 days, matching description C. * Developer environments are created by users with the Developer Plan license for personal use, matching description E. * Microsoft Dataverse for Teams environments are automatically created for Teams when apps are built or installed, matching description F.",
+  "explanation": "* Production environments are used for permanent work in an organization, matching description D. * Default environments are automatically created for each tenant and shared by all users, matching description A. * Sandbox environments are non-production environments for development and testing, matching description B. * Trial environments are temporary, expiring after 30 days, matching description C. Note: developer environments and Microsoft Dataverse for Teams environments also exist, but Dataverse for Teams environments and unmanaged developer environments are deprecated. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/environments-overview\" target=\"_blank\" rel=\"noopener noreferrer\">Power Platform environments overview | Microsoft Learn</a>",
   "testSet": 3
  },
  {
@@ -15706,7 +15737,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "Power Automate Flow Basics: Every flow begins with a trigger (e.g., receiving an email in your inbox). After the trigger, you define one or more actions (e.g., sending an approval request or email). In the example flow, the action is to send an email after the trigger occurs.\n\nImportant Limitations to Consider:\n\nAdding Dataverse to a flow may prevent sending emails or uploading files to OneDrive. Email triggers or conditions in a flow can also block email sending or file uploads. If you're using a Business Process Flow and a file is uploaded to the OneDrive Documents directory, no email will be sent automatically. These limitations can affect how your flow behaves and should be considered during design.\n\nChoose action: Once the trigger is activated, you need to define the action the flow should take, such as sending an email notification.\n\nWhy others are wrong:\n\nAdd Dataverse: Not necessary for this scenario, as you are working with OneDrive and email notifications, not Dataverse. Add a condition: Adding conditions is optional and only needed if you want to filter based on specific criteria, such as file type or folder location. Create Business Process Flow: Business Process Flows are used for structured workflows in Dataverse applications and not required for a Power Automate flow triggered by OneDrive.",
+  "explanation": "Power Automate Flow Basics: Every flow begins with a trigger (e.g., receiving an email in your inbox). After the trigger, you define one or more actions (e.g., sending an approval request or email). In the example flow, the action is to send an email after the trigger occurs.\n\nChoose action: Once the trigger is activated, you need to define the action the flow should take, such as sending an email notification.\n\nWhy others are wrong:\n\nAdd Dataverse: Not necessary for this scenario, as you are working with OneDrive and email notifications, not Dataverse. Add a condition: Adding conditions is optional and only needed if you want to filter based on specific criteria, such as file type or folder location. Create Business Process Flow: Business Process Flows are used for structured workflows in Dataverse applications and not required for a Power Automate flow triggered by OneDrive.",
   "testSet": 2
  },
  {
@@ -16132,12 +16163,12 @@
    {
     "id": "a",
     "text": "A) Use the “Run History” tab to manually trigger the flow",
-    "explanation": "Using the “Run History” tab to manually trigger the flow is a valid way to test a cloud flow in Power Automate. This allows you to see the flow execution and any potential errors that may occur during the process."
+    "explanation": "This option is incorrect. Run history is a log of past runs, with step-by-step details and the data at each step, but it does not start a new test run."
    },
    {
     "id": "b",
     "text": "B) Select “Test” from the flow editor and choose a trigger option",
-    "explanation": "Only by creating a simple auotmate flow, you can udnerstand the user interface options in the application and anser questions correctly in the PL900 exam. Selecting “Test” from the flow editor and choosing a trigger option is the correct way to test a cloud flow in Power Automate. This feature allows you to simulate the flow execution and verify its functionality before deploying it in a live environment."
+    "explanation": "Selecting “Test” from the flow editor and choosing a trigger option is the correct way to test a cloud flow in Power Automate. This feature allows you to simulate the flow execution and verify its functionality before deploying it in a live environment."
    },
    {
     "id": "c",
@@ -17377,29 +17408,33 @@
   "id": "q552",
   "type": "single",
   "section": "Describe the business value of Microsoft Power Platform",
-  "text": "What does the term \"fusion development\" refer to in the context of Power Platform?",
+  "text": "A distribution company wants to modernize shipment tracking, but the project team is not sure which apps, flows, and tables it needs. They want to describe the business problem in plain language and get a proposed Power Platform solution.<br><br>Which capability should they use?",
   "options": [
    {
     "id": "a",
-    "text": "Combining two separate Dataverse environments into one"
+    "text": "Plan designer",
+    "explanation": "Correct. Plan designer is an AI-powered workspace within Power Apps that turns a description of a business problem into an end-to-end Power Platform solution plan."
    },
    {
     "id": "b",
-    "text": "Professional developers and citizen developers collaborating on the same solution, each contributing according to their skills"
+    "text": "Power Automate desktop flows",
+    "explanation": "This is incorrect. A desktop flow automates tasks on a computer; it does not turn a business problem into a solution plan."
    },
    {
     "id": "c",
-    "text": "Merging Power Apps and Power BI into a single license"
+    "text": "Data policies",
+    "explanation": "This is incorrect. Data policies control how data can flow between connectors; they do not design a solution."
    },
    {
     "id": "d",
-    "text": "A method for encrypting data at rest"
+    "text": "A Power BI report",
+    "explanation": "This is incorrect. A Power BI report visualizes data; it does not propose the apps, flows, and tables a solution needs."
    }
   ],
   "correct": [
-   "b"
+   "a"
   ],
-  "explanation": "Fusion development (or a 'fusion team') describes professional developers and citizen developers working together on the same solution: a citizen developer might build the core app quickly using Power Apps, while a professional developer extends it with custom connectors, Azure Functions, or more advanced logic where needed. This blended approach lets organizations move fast without sacrificing the technical depth that complex requirements sometimes need.",
+  "explanation": "Plan designer is an AI-powered workspace within Power Apps. You describe the business problem in plain language, and AI agents analyze the requirements and propose a solution blueprint, including processes, a Dataverse data model, and user experiences. It can then generate components such as canvas and model-driven apps, Power Automate flows, and Copilot Studio agents. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/9-describe-value-plan-designer\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of Plan Designer - Training | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -18741,7 +18776,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "As organizations adopt more AI agents across different teams and use cases, keeping track of who owns each agent, what data it can access, and whether it is being used safely becomes harder to manage informally. A centralized agent management capability aims to solve this by giving admins one place to see and govern all the agents in use, similar to how centralized device or identity management works for other IT assets. This is a newer capability, so it's worth double-checking this explanation against the latest Microsoft documentation, since details may evolve.",
+  "explanation": "As organizations adopt more AI agents across different teams and use cases, keeping track of who owns each agent, what data it can access, and whether it is being used safely becomes harder to manage informally. Microsoft Agent 365 addresses this by giving IT, security and business teams one view of the agents in the organization, including an agent registry in the Microsoft 365 admin center, with management, governance, security and business-value capabilities, similar to how centralized device or identity management works for other IT assets.",
   "testSet": 2
  },
  {
