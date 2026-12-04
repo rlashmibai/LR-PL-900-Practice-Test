@@ -216,7 +216,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "The built-in content filters review both user input and generated responses. Makers can add their own guardrails, such as declining off-topic requests, but cannot remove the filters. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q7.png\" alt=\"Reference diagram\">",
+  "explanation": "The built-in content filters review both user input and generated responses. Makers can add their own guardrails, such as declining off-topic requests, but cannot remove the filters. Makers can adjust the content moderation level, but cannot switch moderation off. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q7.png\" alt=\"Reference diagram\">",
   "testSet": 7
  },
  {
@@ -4522,7 +4522,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "The tool use method confirms orchestration behaviour: whether the intended tool or topic was called. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q145.png\" alt=\"Reference diagram\">",
+  "explanation": "The tool use method confirms orchestration behaviour: whether the intended tool or topic was called. In the product, this method is called Capability use. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q145.png\" alt=\"Reference diagram\">",
   "testSet": 12
  },
  {
@@ -4829,33 +4829,33 @@
   "id": "q156",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "Sales representatives at Contoso want quick answers about product specifications and pricing while they are talking with customers.<br><br>Which agent solution fits this need?",
+  "text": "A compliance officer asks which service powers the built-in responsible AI content filters in Copilot Studio.<br><br>What should you answer?",
   "options": [
    {
     "id": "a",
-    "text": "An autonomous agent that runs once a night",
-    "explanation": "This is incorrect. The representatives need answers when they ask, not a scheduled job."
+    "text": "Customer Lockbox",
+    "explanation": "This is incorrect. Customer Lockbox controls Microsoft support access to your data."
    },
    {
     "id": "b",
-    "text": "A desktop flow that types into a spreadsheet",
-    "explanation": "This is incorrect. A desktop flow automates computer tasks; it does not answer questions."
+    "text": "A DLP policy",
+    "explanation": "This is incorrect. A DLP policy controls which connectors can be used."
    },
    {
     "id": "c",
-    "text": "A conversational agent for sales support",
-    "explanation": "Correct. Sales support is a common conversational agent use case."
+    "text": "Azure AI Content Safety",
+    "explanation": "Correct. This service powers the filters that check user input and AI responses."
    },
    {
     "id": "d",
-    "text": "A scheduled flow that emails every price list",
-    "explanation": "This is incorrect. Emailing lists does not answer a specific question during a call."
+    "text": "Power Platform pipelines",
+    "explanation": "This is incorrect. Pipelines deploy solutions between environments."
    }
   ],
   "correct": [
    "c"
   ],
-  "explanation": "Conversational agents for sales support give representatives instant access to product specifications, pricing information, competitive analysis and contract templates. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-use-cases-agents\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for agents - Training | Microsoft Learn</a><img src=\"images/kp-q156.png\" alt=\"Reference diagram\">",
+  "explanation": "Copilot Studio's built-in content filters are powered by Azure AI Content Safety. They review both what users type and what the agent generates. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q156.png\" alt=\"Reference diagram\">",
   "testSet": 1
  },
  {
@@ -5021,17 +5021,17 @@
   "id": "q162",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "An agent must read and update records in SAP in real time by using a pre-built integration.<br><br>Which type of tool should the maker add?",
+  "text": "An agent must read and update records in Salesforce in real time by using a pre-built integration.<br><br>Which type of tool should the maker add?",
   "options": [
    {
     "id": "a",
     "text": "An uploaded file",
-    "explanation": "This is incorrect. An uploaded file is knowledge; it cannot update SAP."
+    "explanation": "This is incorrect. An uploaded file is knowledge; it cannot update Salesforce."
    },
    {
     "id": "b",
     "text": "A Power Platform connector",
-    "explanation": "Correct. Connectors are pre-built integrations that let agents read from and write to systems such as SAP."
+    "explanation": "Correct. Connectors are pre-built integrations that let agents read from and write to systems such as Salesforce."
    },
    {
     "id": "c",
@@ -7783,7 +7783,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Evaluation grading methods include quality, similarity, text match and tool use. Similarity measures how closely the meaning matches. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q246.png\" alt=\"Reference diagram\">",
+  "explanation": "Evaluation grading methods include quality, similarity, text match and tool use. Similarity measures how closely the meaning matches. In the product, this method is called Compare meaning. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q246.png\" alt=\"Reference diagram\">",
   "testSet": 11
  },
  {
@@ -7844,7 +7844,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Resolution rate is one of the key indicators on the analytics Overview page. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><img src=\"images/kp-q248.png\" alt=\"Reference diagram\">",
+  "explanation": "Resolution rate is one of the key indicators on the analytics Overview page. In the product, resolved is an outcome of an engaged session, one where the user actively interacted with the agent. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><img src=\"images/kp-q248.png\" alt=\"Reference diagram\">",
   "testSet": 3
  },
  {
@@ -9538,7 +9538,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "The analytics Overview page shows total sessions, engagement rate, resolution rate, escalation rate and abandonment rate. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><img src=\"images/kp-q302.png\" alt=\"Reference diagram\">",
+  "explanation": "The analytics Overview page shows total sessions, engagement rate, resolution rate, escalation rate and abandonment rate. In the product, escalated is an outcome of an engaged session, one where the user actively interacted with the agent. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><img src=\"images/kp-q302.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -10614,7 +10614,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "Text match is useful for verifying that key facts, policy references or required phrases are always included. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q335.png\" alt=\"Reference diagram\">",
+  "explanation": "Text match is useful for verifying that key facts, policy references or required phrases are always included. In the product, this method is called Keyword match. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q335.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -11524,33 +11524,33 @@
   "id": "q366",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "An agent flow submits purchase requests, but a designated person must approve each request before the flow continues.<br><br>What should the maker use?",
+  "text": "A maker wants an agent flow to branch on conditions and calculate a discount value.<br><br>Which language can the maker use for this inside the flow?",
   "options": [
    {
     "id": "a",
-    "text": "A custom prompt",
-    "explanation": "This is incorrect. A custom prompt shapes output; it does not pause a flow."
+    "text": "DAX",
+    "explanation": "This is incorrect. DAX is the formula language for calculations in Power BI."
    },
    {
     "id": "b",
-    "text": "An approval step that pauses the flow until the person responds in Outlook or Teams",
-    "explanation": "Correct. Agent flows can pause for approval before continuing."
+    "text": "Power Fx",
+    "explanation": "Correct. Agent flows support Power Fx for branching and calculated values."
    },
    {
     "id": "c",
-    "text": "A public website knowledge source",
-    "explanation": "This is incorrect. A knowledge source supplies content."
+    "text": "HTML",
+    "explanation": "This is incorrect. HTML structures web pages; it does not express flow logic."
    },
    {
     "id": "d",
-    "text": "A custom metric",
-    "explanation": "This is incorrect. A metric measures outcomes; it does not collect approval."
+    "text": "SQL",
+    "explanation": "This is incorrect. SQL is a database query language, not the formula language of agent flows."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "Approval gates support human-in-the-loop processes: the flow waits for the designated user to approve through Outlook or Teams. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-agent-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe agent flows - Training | Microsoft Learn</a><img src=\"images/kp-q366.png\" alt=\"Reference diagram\">",
+  "explanation": "Agent flows support Power Fx for conditional branching, data transformation and calculated values, so makers can build business logic without code. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-agent-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe agent flows - Training | Microsoft Learn</a><img src=\"images/kp-q366.png\" alt=\"Reference diagram\">",
   "testSet": 10
  },
  {
@@ -14241,33 +14241,33 @@
   "id": "q451",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "An organization has deployed an AI agent, and leadership wants to know how many employees are using it, which conversations are failing, and overall adoption trends.<br><br>Which capability should be used to get this?",
+  "text": "A team wants satisfaction scores for its agent and wants to review the sessions that users rated poorly.<br><br>What should the team set up?",
   "options": [
    {
     "id": "a",
-    "text": "A. Agent analytics",
-    "explanation": "Agent analytics provides insights into the usage of the AI agent, including the number of employees using it, conversation failures, and overall adoption trends. This capability allows leadership to track and analyze the performance and effectiveness of the AI agent within the organization."
+    "text": "Microsoft Entra ID authentication",
+    "explanation": "This is incorrect. Authentication is needed for active user figures, not satisfaction scores."
    },
    {
     "id": "b",
-    "text": "B. Dataverse Tables",
-    "explanation": "Dataverse Tables are used for storing and managing structured data within the Power Platform environment. While they are essential for data storage and management, they do not directly provide the specific capabilities required to track employee usage, conversation failures, and adoption trends of an AI agent."
+    "text": "A child agent",
+    "explanation": "This is incorrect. A child agent handles a specialist task; it does not collect ratings."
    },
    {
     "id": "c",
-    "text": "C. Canvas Apps",
-    "explanation": "Canvas Apps are used to create custom business applications that can interact with data from various sources. While they can be used to visualize data and create user interfaces, they do not offer the specific analytics and evaluation capabilities needed to track the usage and adoption trends of an AI agent within an organization."
+    "text": "A custom prompt",
+    "explanation": "This is incorrect. A custom prompt shapes the format of a response."
    },
    {
     "id": "d",
-    "text": "D. Power Pages",
-    "explanation": "Power Pages are used to create web pages within the Power Platform environment. While they can be used to display information and content, they do not offer the specific analytics and evaluation capabilities required to monitor employee usage, conversation failures, and overall adoption trends of an AI agent."
+    "text": "A satisfaction survey at the end of conversations",
+    "explanation": "Correct. Scores come from users who respond to the survey."
    }
   ],
   "correct": [
-   "a"
+   "d"
   ],
-  "explanation": "Agent analytics provides dashboards for leaders. These show exactly how many employees use the agent. They also find which conversations fail and track adoption trends over time. Why the other options are incorrect: Dataverse Tables: This is the underlying database used to store data, not the reporting or analytics tool. Canvas Apps: These are custom user interface screens used for data entry and basic app building. Power Pages: This tool builds external websites for customers and partners, not AI performance reports. Reference: https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage",
+  "explanation": "With a satisfaction survey at the end of conversations, the analytics show customer satisfaction (CSAT) scores and trends, and makers can review low-scoring sessions. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><img src=\"images/kp-q451.png\" alt=\"Reference diagram\">",
   "testSet": 3
  },
  {
@@ -17118,7 +17118,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "Abandonment rate shows how often users give up. Topics with high abandonment are candidates for refinement. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><img src=\"images/kp-q539.png\" alt=\"Reference diagram\">",
+  "explanation": "Abandonment rate shows how often users give up. Topics with high abandonment are candidates for refinement. In the product, abandoned is an outcome of an engaged session, one where the user actively interacted with the agent. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><img src=\"images/kp-q539.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
