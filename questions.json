@@ -504,7 +504,7 @@
    {
     "id": "b",
     "text": "A Power Pages",
-    "explanation": "Power Pages are a feature within model-driven apps that allow users to create custom pages with embedded Power BI reports, Power Virtual Agents, and other components. While Power Pages offer some customization options, they do not provide the same level of control over the user interface and design as canvas apps."
+    "explanation": "Power Pages is a separate Power Platform product for building external-facing websites. It is not a type of Power Apps app. While Power Pages offer some customization options, they do not provide the same level of control over the user interface and design as canvas apps."
    },
    {
     "id": "c",
@@ -1280,29 +1280,34 @@
  {
   "id": "q42",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "What's the default visibility setting when you create a new Power Pages site?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "Employees chat with a Copilot Studio agent that is connected to the company's internal documents.<br><br>What happens to their prompts, the agent's responses and the data from the knowledge sources?",
   "options": [
    {
     "id": "a",
-    "text": "Public and accessible to all users.",
-    "explanation": "Public and accessible to all users is not the default visibility setting for a Power Pages site. This setting would make the site available to everyone, which is not the default behavior for Power Pages."
+    "text": "They stay within the Microsoft cloud boundary and are not used to train foundation AI models",
+    "explanation": "Correct. Prompts, responses and knowledge-source data stay in the Microsoft cloud, and Microsoft does not use them to train foundation models."
    },
    {
     "id": "b",
-    "text": "Private and accessible only to internal users.",
-    "explanation": "This is question is part of the Module question from PL900 learning path. Private and accessible only to internal users is the correct default visibility setting for a Power Pages site. This ensures that the site is restricted to internal users within the organization and not accessible to external parties by default."
+    "text": "They are used to train the AI models for other organizations",
+    "explanation": "This is incorrect. Business data is never used to improve the underlying AI models or shared with other organizations."
    },
    {
     "id": "c",
-    "text": "Restricted to authenticated users only.",
-    "explanation": "Restricted to authenticated users only is not the default visibility setting for a Power Pages site. While authenticated users may have access to the site, the default setting is to make the site private and accessible only to internal users."
+    "text": "They are shared with every organization that uses the same agent template",
+    "explanation": "This is incorrect. Data connected to an agent is never shared with other organizations."
+   },
+   {
+    "id": "d",
+    "text": "They are sent to a third-party AI provider outside Microsoft",
+    "explanation": "This is incorrect. Copilot Studio is built on Azure OpenAI Service and runs within the Azure cloud."
    }
   ],
   "correct": [
-   "b"
+   "a"
   ],
-  "explanation": "This is question is part of the Module question from PL900 learning path. Private and accessible only to internal users is the correct default visibility setting for a Power Pages site. This ensures that the site is restricted to internal users within the organization and not accessible to external parties by default.",
+  "explanation": "Copilot Studio runs entirely within the Azure cloud. Prompts, responses and data from knowledge sources remain within the Microsoft cloud boundary, are used only to generate responses during the session, and are not used to train foundation AI models. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q42.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -1608,7 +1613,7 @@
    {
     "id": "d",
     "text": "Scope",
-    "explanation": "This is incorrect option. The Scope action is used to group a set of actions together and define the scope of variables within those actions. It is not specifically designed to iterate over each item in an input array and execute a block of actions for each item."
+    "explanation": "This is incorrect option. The Scope action is used to group a set of actions together for organization and error handling. It is not specifically designed to iterate over each item in an input array and execute a block of actions for each item."
    }
   ],
   "correct": [
@@ -2552,7 +2557,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "A. Microsoft Teams - Wrong. Microsoft Teams is a collaboration platform, best for internal employee access (e.g., an HR agent employees use inside Teams). It's not the right choice when the requirement is a public, customer-facing website chat.\n\nB. Website - Correct. The Website channel lets the agent be embedded directly into the company's site. Customers can chat with the agent in real time about order status without leaving the website. This matches the requirement perfectly.\n\nC. Outlook - Wrong. Outlook is an email platform. Agents cannot be accessed directly through Outlook for live chat scenarios. It's useful for email-based workflows, but not for website-based customer interactions.\n\nD. Dataverse - Wrong. Dataverse is a data storage and management solution. It is not a channel for publishing agents. While Dataverse can store order data, it does not make the agent available to customers.\n\nPL900 Tips: When the requirement is customer access directly from a public website, the correct channel is Website. Other options (Teams, Outlook, Dataverse) serve different purposes - internal collaboration, email workflows, or data storage - but they do not meet the requirement of embedding the agent into the company's site.",
+  "explanation": "A. Microsoft Teams - Wrong. Microsoft Teams is a collaboration platform, best for internal employee access (e.g., an HR agent employees use inside Teams). It's not the right choice when the requirement is a public, customer-facing website chat.\n\nB. Website - Correct. The Website channel lets the agent be embedded directly into the company's site. Customers can chat with the agent in real time about order status without leaving the website. This matches the requirement perfectly.\n\nC. Outlook - Wrong. Outlook is an email platform. Outlook is not a channel for a public website. Employees can reach an agent from Outlook only when it is published to the Microsoft 365 Copilot channel. It's useful for email-based workflows, but not for website-based customer interactions.\n\nD. Dataverse - Wrong. Dataverse is a data storage and management solution. It is not a channel for publishing agents. While Dataverse can store order data, it does not make the agent available to customers.\n\nPL900 Tips: When the requirement is customer access directly from a public website, the correct channel is Website. Other options (Teams, Outlook, Dataverse) serve different purposes - internal collaboration, email workflows, or data storage - but they do not meet the requirement of embedding the agent into the company's site.",
   "testSet": 8
  },
  {
@@ -2808,29 +2813,34 @@
  {
   "id": "q89",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "UrbanStyle Clothing's design team is customizing their Power Pages site.<br><br>What role does a theme actually play in that process?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A company keeps its support knowledge base in ServiceNow.<br><br>How can a Copilot Studio agent use that content to answer questions?",
   "options": [
    {
     "id": "a",
-    "text": "To define the site's functionality and navigation structure",
-    "explanation": "Themes in Power Pages are primarily focused on the visual design aspects of a site, such as colors, fonts, and section margins. They do not define the site's functionality or navigation structure, which are typically handled through other settings and configurations."
+    "text": "By publishing the agent to a ServiceNow channel",
+    "explanation": "This is incorrect. A channel is where a published agent talks to users; it does not give the agent new content."
    },
    {
     "id": "b",
-    "text": "To describe the design elements such as colors, fonts, and section margins of a site",
-    "explanation": "The correct role of a theme in customizing a Power Pages site is to describe the design elements like colors, fonts, and section margins. Themes help maintain consistency in the visual appearance of the site and provide a cohesive look and feel to the users."
+    "text": "By connecting ServiceNow as a knowledge source through a Power Platform connector",
+    "explanation": "Correct. Content in external systems such as ServiceNow or Salesforce can be connected as knowledge sources through connectors."
    },
    {
     "id": "c",
-    "text": "To manage user permissions and access control for the site",
-    "explanation": "Managing user permissions and access control for a site is typically handled through security roles, user groups, and permissions settings in the Power Platform environment. Themes are not directly related to managing user permissions and access control."
+    "text": "By turning the knowledge base into a satisfaction survey",
+    "explanation": "This is incorrect. A satisfaction survey collects ratings from users."
+   },
+   {
+    "id": "d",
+    "text": "It is not possible, because agents can only use SharePoint",
+    "explanation": "This is incorrect. Agents can use several kinds of knowledge sources, including external systems through connectors."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "Design elements are correct because themes control the look and feel of the site (colors, fonts, margins). Functionality and navigation structure is wrong because that’s handled by pages and site architecture. User permissions is wrong because permissions are managed through security settings, not themes. Keep in mind: Design and build web pages in the Pages workspace, organize site navigation, and add content in a low-code environment. Create modern look and feel, apply corporate branding, and manage global site styles in the Styling workspace. Model, visualize, and manage business data in the Data workspace. Configure key aspects of your Power Pages site including authentication and permissions in the Set up workspace. Monitor, protect, and manage the security features of Power Pages sites in the Security workspace. <a href=\"https://learn.microsoft.com/en-us/training/modules/create-microsoft-power-pages-site/3-explore-power-pages-design-studio\" target=\"_blank\" rel=\"noopener noreferrer\">Create and modify Power Pages sites using design studio - Training | Microsoft Learn</a>",
+  "explanation": "Knowledge sources give an agent content to search when answering questions. Besides SharePoint, public websites, uploaded files and Dataverse, organizations with content in external systems such as ServiceNow or Salesforce can connect them as knowledge sources through Power Platform connectors. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-knowledge-tools\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how knowledge, tools, and MCP servers extend agent capabilities - Training | Microsoft Learn</a><img src=\"images/kp-q89.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -3282,34 +3292,34 @@
  {
   "id": "q104",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Automate",
-  "text": "Charlotte wants to trigger a child flow from a Power Automate cloud flow but can't find that option in the actions menu.<br><br>What's likely causing this?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "Which request is better handled by generative orchestration with a knowledge source than by an agent flow?",
   "options": [
    {
     "id": "a",
-    "text": "The flow has not been created in a solution",
-    "explanation": "In order to trigger a child flow from a Power Automate cloud flow, the child flow must be created within a solution. If the child flow is not part of a solution, it will not appear in the actions menu of the parent flow."
+    "text": "Calculating a sales commission from a fixed rate table",
+    "explanation": "This is incorrect. Fixed business rules that must apply the same way every time suit an agent flow."
    },
    {
     "id": "b",
-    "text": "Child flows are only part of Power Automate Desktop",
-    "explanation": "Child flows are not exclusive to Power Automate Desktop; they can also be used in Power Automate cloud flows. Therefore, the issue is not related to the child flows being limited to a specific platform."
+    "text": "Submitting a leave request to an HR system",
+    "explanation": "This is incorrect. A request that needs exact data entry and confirmation suits an agent flow."
    },
    {
     "id": "c",
-    "text": "The correct security role has not been allocated",
-    "explanation": "The ability to trigger a child flow from a Power Automate cloud flow is not dependent on the security role allocated to the user. While security roles may impact access to certain features, they do not affect the availability of triggering child flows."
+    "text": "Answering an open-ended question about a company policy",
+    "explanation": "Correct. A flexible, generated answer from a knowledge source suits generative orchestration."
    },
    {
     "id": "d",
-    "text": "The correct license hasn‘t been applied",
-    "explanation": "Triggering a child flow from a Power Automate cloud flow does not require a specific license to be applied. As long as the user has the necessary permissions and the child flow is created within a solution, the option should be available in the actions menu."
+    "text": "Checking inventory and reordering when stock is below a threshold",
+    "explanation": "This is incorrect. A rule-based, system-driven action that must follow a fixed process suits an agent flow."
    }
   ],
   "correct": [
-   "a"
+   "c"
   ],
-  "explanation": "<strong>Why Charlotte Cannot Trigger a Child Flow:</strong> Child flows in Power Automate can only be triggered if both the parent and child flows are created inside a solution. If Charlotte cannot find the option to trigger a child flow, it is likely because the flow exists outside of a solution.\n\n<strong>What is a Solution in Power Platform:</strong> A solution is a container used to package, manage, and distribute components such as apps, flows, tables, and more. It helps streamline development and deployment across different environments. * Unmanaged Solutions - Used during development; components can be freely edited. * Managed Solutions - Used for deployment; components are locked to prevent changes.\n\n<strong>Moving Existing Apps or Flows into a Solution:</strong> Existing apps or flows can be imported or manually added into a solution using the Power Platform interface.\n\n<strong>Why Child Flows Require Solutions:</strong> Child flows depend on the solution context to be triggered securely and correctly from parent flows. Without being inside a solution, the trigger option will not appear.\n\n<strong>Exporting Solutions:</strong> * Unmanaged exports - Editable in the new environment. * Managed exports - Locked and typically used for production deployment.\n\n<strong>Solutions and Application Lifecycle Management (ALM):</strong> Solutions support version control. They make deployment easier and allow rollback options. Enable working across development, testing, and production environments.\n\n<strong>Licensing and Security Roles:</strong> Solutions themselves do not directly affect licensing or security roles. However, some components inside solutions (like Dataverse tables or premium flows) may require specific licenses or roles.\n\n<strong>Solutions and Power Automate Desktop:</strong> Solutions apply only to cloud flows. Power Automate Desktop flows are separate and do not support solution packaging.\n\nExam Tips: * Understand the difference between managed and unmanaged solutions. * Know why child flows require solutions. * Remember that solutions are key for ALM, deployment, and compliance in Power Platform.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/data-platform/solutions-overview\" target=\"_blank\" rel=\"noopener noreferrer\">Solutions in Power Apps - Power Apps | Microsoft Learn</a>",
+  "explanation": "Agent flows are deterministic: they follow an explicitly defined sequence of steps, which suits fixed business rules and exact system interactions. Generative orchestration suits flexible, open-ended tasks, such as answering a question about a company policy from a knowledge source or summarizing a document. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-agent-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe agent flows - Training | Microsoft Learn</a><img src=\"images/kp-q104.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -4577,29 +4587,34 @@
  {
   "id": "q146",
   "type": "single",
-  "section": "Manage the Microsoft Power Platform environment",
-  "text": "You're assigning roles and permissions in a system, and need one where users can configure things but don't get full access to all environment data unless it's explicitly granted.<br><br>Which role is this?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "Copilot Studio includes built-in responsible AI content filters.<br><br>What can makers do with them?",
   "options": [
    {
     "id": "a",
-    "text": "Environment Maker",
-    "explanation": "This option is incorrect. Environment Maker typically has the ability to create and manage environments within the database management system. However, this role does not specifically mention the restriction of configuring without full access to all data unless explicitly granted, so it may not be the correct choice for the unique restriction mentioned in the question."
+    "text": "Turn them off when the agent is only used by employees",
+    "explanation": "This is incorrect. Content moderation runs automatically and cannot be disabled by makers."
    },
    {
     "id": "b",
-    "text": "System Administrator",
-    "explanation": "This option is incorrect. System Administrator usually has full access and control over the entire system, including data and configurations. This role does not align with the restriction of configuring without full access to all data unless explicitly granted, making it an incorrect choice for the scenario described."
+    "text": "Add custom instructions and guardrails on top of them, such as declining topics outside the agent's scope",
+    "explanation": "Correct. Makers cannot disable the filters, but they can supplement them with custom instructions and safety guardrails."
    },
    {
     "id": "c",
-    "text": "System Customizer",
-    "explanation": "System Customizer is the correct choice because it allows users to configure various aspects of the system without providing full access to all data within the environment unless explicitly granted. This role aligns with the unique restriction mentioned in the question. For PL-900 exam prep, remember: System Customizer = customization role. Environment Maker = resource creation role. System Administrator = governance and full control role."
+    "text": "Replace them with a Power BI report",
+    "explanation": "This is incorrect. A Power BI report shows data and does not moderate content."
+   },
+   {
+    "id": "d",
+    "text": "Apply them only to the responses, not to what users type",
+    "explanation": "This is incorrect. The filters review both user inputs and AI-generated responses."
    }
   ],
   "correct": [
-   "c"
+   "b"
   ],
-  "explanation": "<strong>System Customizer Role in Power Platform:</strong>\n\nResponsibilities: The System Customizer role is focused on customizing and configuring the behavior and appearance of Power Platform applications.\n\nTypical tasks include: * Designing forms, views, and dashboards * Creating and managing business rules * Configuring tables, columns, relationships, and app components * Customizing model-driven apps to align with business requirements\n\nPermissions: A System Customizer: * Can modify the user interface and user experience * Can customize Dataverse components within a specific environment * Can create and modify app components such as forms, views, charts, and business rules * Primarily focuses on application customization rather than environment administration\n\nData Access: * A System Customizer does not automatically have full access to all business data in Dataverse * Data access depends on the security privileges assigned to the role * Additional access may need to be explicitly granted\n\n<strong>Environment Maker Role:</strong>\n\nThe Environment Maker role is responsible for creating resources in an environment.\n\nCapabilities include: * Building apps, flows, chatbots, and connections * Creating custom connectors and gateways * Sharing apps with users or groups\n\nImportant limitation: Environment Makers do not automatically have access to Dataverse data.\n\nFocus: Resource creation and app building, not advanced customization or governance.\n\n<strong>System Administrator Role:</strong>\n\nThe System Administrator role has full administrative control over the environment.\n\nCapabilities include: * Managing users and security roles * Configuring environment settings * Managing Dataverse databases * Viewing and managing all data and resources * Setting Data Loss Prevention (DLP) policies\n\nFocus: Administration, governance, and security management.",
+  "explanation": "Copilot Studio has built-in content filters powered by Azure AI Content Safety that review both user inputs and AI-generated responses. Content moderation runs automatically and cannot be disabled by makers, but makers can add custom instructions and guardrails, for example to decline topics outside the agent's scope or hand sensitive questions to a human. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q146.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -5577,34 +5592,34 @@
  {
   "id": "q177",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Automate",
-  "text": "Microsoft has announced that the standalone Power Automate mobile app for iOS and Android is being deprecated. Which statement accurately reflects this change and what users should do instead?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A company wants its agent to work with a legacy desktop application that has no API.<br><br>What can the agent use?",
   "options": [
    {
     "id": "a",
-    "text": "A. The app is deprecated, so users should switch to the Approvals app in Microsoft Teams for approvals, and the Power Automate portal (including in a mobile browser) to view, manage, and run flows",
-    "explanation": "This matches Microsoft's official migration guidance for the deprecated app: use the Approvals app in Microsoft Teams to view, respond to, and track approvals, and use the Power Automate portal, which also works in mobile browsers, to view, manage, turn on or off, edit, or delete flows."
+    "text": "A public website as a knowledge source",
+    "explanation": "This is incorrect. A knowledge source supplies content for answers; it does not operate an application."
    },
    {
     "id": "b",
-    "text": "B. The app is deprecated, and all existing cloud flows will stop running once it's removed from app stores",
-    "explanation": "This option is incorrect. Existing automated, scheduled, and instant cloud flows are not affected by the app's removal; only the standalone mobile app itself goes away."
+    "text": "A satisfaction survey",
+    "explanation": "This is incorrect. A survey collects ratings from users."
    },
    {
     "id": "c",
-    "text": "C. The app is being merged directly into Power Apps Studio, so no action is needed",
-    "explanation": "This option is incorrect. There is no such merge. Users need to switch to the alternatives Microsoft lists, such as the Teams Approvals app and the Power Automate portal."
+    "text": "A Dataverse MCP server",
+    "explanation": "This is incorrect. An MCP server exposes operations of a system that offers them, and the legacy application has no API."
    },
    {
     "id": "d",
-    "text": "D. The deprecation only affects Android devices; iOS users can keep using the app indefinitely",
-    "explanation": "This option is incorrect. The deprecation applies to both iOS and Android."
+    "text": "A Computer Using Agent tool",
+    "explanation": "Correct. A Computer Using Agent interacts with the graphical interface of a system that has no API by simulating mouse clicks and keyboard input."
    }
   ],
   "correct": [
-   "a"
+   "d"
   ],
-  "explanation": "The standalone Power Automate mobile app for iOS and Android is reaching end of support and will be deprecated, removed from the App Store and Google Play, and will no longer receive updates. Existing automated, scheduled, and instant cloud flows are not affected and continue to run normally. Microsoft's guidance is to use the Approvals app in Microsoft Teams for approvals (view, respond, track), the Power Automate portal, which also works in mobile browsers, to view, manage, turn on or off, edit, or delete flows, and to configure a Teams or email notification action directly in a flow in place of push notifications.\n\nReference: <a href=\"https://learn.microsoft.com/en-us/power-automate/mobile/overview-mobile\" target=\"_blank\" rel=\"noopener noreferrer\">Power Automate mobile app overview - Power Automate | Microsoft Learn</a>",
+  "explanation": "Agents use tools to take action. Besides connectors, agent flows, MCP servers, custom prompts and child agents, Computer Using Agents can interact with the graphical user interface of legacy systems that have no API by simulating mouse clicks and keyboard input. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-knowledge-tools\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how knowledge, tools, and MCP servers extend agent capabilities - Training | Microsoft Learn</a><img src=\"images/kp-q177.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -5994,34 +6009,34 @@
  {
   "id": "q190",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Automate",
-  "text": "Ben is testing Power Automate and has set up an approval to run, but it doesn't seem to have actually sent the approval request.<br><br>What could explain that?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "An agent flow must pause and wait for a manager to approve a request in Outlook or Teams before it continues.<br><br>Which agent flow capability supports this?",
   "options": [
    {
     "id": "a",
-    "text": "He does not have an approval license",
-    "explanation": "Having an approval license is not a requirement for sending approvals in Power Automate. Licenses are typically needed for accessing certain features or functionalities, but not specifically for sending approvals."
+    "text": "Power Fx expressions",
+    "explanation": "This is incorrect. Power Fx handles conditional branching, data transformation and calculated values."
    },
    {
     "id": "b",
-    "text": "Approvals must be initialized on the first use of Approvals in an environment",
-    "explanation": "In Power Automate, approvals must be initialized on the first use of Approvals in an environment. This means that the first time an approval is sent in a specific environment, there may be some initial setup or configuration required before the approval can be successfully sent."
+    "text": "A schedule trigger",
+    "explanation": "This is incorrect. A schedule trigger decides when a flow starts, not whether an approver is involved."
    },
    {
     "id": "c",
-    "text": "Approvals must be turned on in the Power Platform Admin center",
-    "explanation": "While approvals are a feature of the Power Platform, they do not need to be turned on in the Power Platform Admin center specifically for each approval to be sent. The functionality of sending approvals should be available by default within Power Automate."
+    "text": "Approval gates",
+    "explanation": "Correct. Approval gates pause the flow to request approval from a designated user before it continues, which supports human-in-the-loop processes."
    },
    {
     "id": "d",
-    "text": "Approvals are only allowed to be added by an Administrator",
-    "explanation": "Approvals in Power Automate can be added and sent by any user who has the necessary permissions and access rights within the environment. They are not restricted to only being added by an Administrator."
+    "text": "Input parameters",
+    "explanation": "This is incorrect. Input parameters pass information from the agent to the flow, such as a user name or dates."
    }
   ],
   "correct": [
-   "b"
+   "c"
   ],
-  "explanation": "When Approvals are used for the first time in a Power Automate environment, they need to be initialized. This setup process creates the necessary infrastructure behind the scenes to support approval flows. If this initialization hasn’t occurred, approval requests won’t be sent or processed correctly. Why others are wrong: He does not have an approval license: Power Automate approvals are included in most standard licenses like Microsoft 365. Unless Ben is using a very restricted license, this is unlikely to be the issue. Approvals must be turned on in the Power Platform Admin center: There's no toggle to \"turn on\" approvals in the Admin center. Initialization happens automatically when approvals are first used. Approvals are only allowed to be added by an Administrator: Any user with access to Power Automate can create approval flows. Admin privileges are not required.",
+  "explanation": "Agent flows can pause execution to request approval from a designated user through Outlook or Teams before continuing. These approval gates support human-in-the-loop processes in which a person must confirm before the flow goes on. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-agent-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe agent flows - Training | Microsoft Learn</a><img src=\"images/kp-q190.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -6618,12 +6633,12 @@
    {
     "id": "a",
     "text": "Environment",
-    "explanation": "The Environment feature in Power Platform allows Wayne Enterprises to create separate environments for testing and production purposes. This segregation ensures that changes made in the test environment do not impact the production environment, providing a controlled and organized way to manage apps and data. Default Environment Automatically created for each Azure AD tenant. Shared by all users in the tenant. New Power Apps users are added to the Maker role automatically. Created in the region closest to the tenant’s default location. Exam Tip for PL-900 Environment = container for apps, data, flows, chatbots. Test vs Production separation is a key best practice. Dataverse database is optional but central to enterprise apps. Default environment is automatically available to all users."
+    "explanation": "The Environment feature in Power Platform allows Wayne Enterprises to create separate environments for testing and production purposes. This segregation ensures that changes made in the test environment do not impact the production environment, providing a controlled and organized way to manage apps and data. Default Environment Automatically created for each Microsoft Entra tenant. Shared by all users in the tenant. New Power Apps users are added to the Maker role automatically. Created in the region closest to the tenant’s default location. Exam Tip for PL-900 Environment = container for apps, data, flows, agents. Test vs Production separation is a key best practice. Dataverse database is optional but central to enterprise apps. Default environment is automatically available to all users."
    },
    {
     "id": "b",
     "text": "Connector endpoint filtering",
-    "explanation": "Connector endpoint filtering is not related to creating test and production environments in Power Platform. This feature is used to filter the available connectors based on specific criteria, such as region or capabilities, to control which connectors are accessible in the platform."
+    "explanation": "Connector endpoint filtering is not related to creating test and production environments in Power Platform. This is a data loss prevention (DLP) policy feature that controls which specific endpoints, such as particular servers or URLs, makers can connect to for connectors like HTTP and SQL Server."
    },
    {
     "id": "c",
@@ -6639,7 +6654,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "What is an environment in Power Platform? An environment is a dedicated space within Power Platform where your organization can store, manage, and share apps, data, flows, and chatbots. It acts as a container that helps separate solutions based on their purpose, security needs, or target audience.\n\nUse cases include: * Hosting all apps in a single environment * Creating separate environments for test and production * Assigning environments to specific teams or departments * Separating environments for global business branches\n\nWhat makes environments suitable for managing test and production apps? Environments can be configured independently, making them ideal for creating test and production versions of apps and databases. This allows teams to safely build and validate solutions in one environment before deploying them live in another.\n\nWhat is environment scope? Environment scope refers to the boundaries and restrictions tied to each environment. This includes: * Tenant Isolation: Each environment is created under a specific Azure AD tenant and is accessible only to users within that tenant. * Geographic Binding: The environment is tied to a geographic location (e.g., United States), and all associated resources like apps, flows, databases which are hosted in datacenters in that region. * Data Access Restriction: Apps in an environment can only connect to data sources that reside within the same environment. Example: An app in the “Test” environment can only connect to the “Test” Dataverse database, not the “Dev” database.\n\nCan environments share or move resources? Yes. While environments are isolated by default, you can move resources between them. This supports app lifecycle needs like deploying from test to production.\n\nWhat is the role of Microsoft Dataverse in environments? Each environment can have zero or one Dataverse database, which acts as the storage layer for your apps and chatbots. Whether you can create a Dataverse database depends on: * Your Power Apps license * Your permission level in the environment\n\nWhat are the types of environments? Power Platform offers several environment types, each suited to different scenarios.\n\nWhat is the default environment? The default environment is automatically created for each Azure AD tenant. It’s shared by all users within the tenant. New Power Apps users are added to the Maker role automatically. The environment is created in the region closest to the tenant’s default location.<img src=\"images/b3-image5.png\" alt=\"Reference diagram\">",
+  "explanation": "What is an environment in Power Platform? An environment is a dedicated space within Power Platform where your organization can store, manage, and share apps, data, flows, and agents. It acts as a container that helps separate solutions based on their purpose, security needs, or target audience.\n\nUse cases include: * Hosting all apps in a single environment * Creating separate environments for test and production * Assigning environments to specific teams or departments * Separating environments for global business branches\n\nWhat makes environments suitable for managing test and production apps? Environments can be configured independently, making them ideal for creating test and production versions of apps and databases. This allows teams to safely build and validate solutions in one environment before deploying them live in another.\n\nWhat is environment scope? Environment scope refers to the boundaries and restrictions tied to each environment. This includes: * Tenant Isolation: Each environment is created under a specific Microsoft Entra tenant and is accessible only to users within that tenant. * Geographic Binding: The environment is tied to a geographic location (e.g., United States), and all associated resources like apps, flows, databases which are hosted in datacenters in that region. * Data Access Restriction: Apps in an environment can only connect to data sources that reside within the same environment. Example: An app in the “Test” environment can only connect to the “Test” Dataverse database, not the “Dev” database.\n\nCan environments share or move resources? Yes. While environments are isolated by default, you can move resources between them. This supports app lifecycle needs like deploying from test to production.\n\nWhat is the role of Microsoft Dataverse in environments? Each environment can have zero or one Dataverse database, which acts as the storage layer for your apps and agents. Whether you can create a Dataverse database depends on: * Your Power Apps license * Your permission level in the environment\n\nWhat are the types of environments? Power Platform offers several environment types, each suited to different scenarios.\n\nWhat is the default environment? The default environment is automatically created for each Microsoft Entra tenant. It’s shared by all users within the tenant. New Power Apps users are added to the Maker role automatically. The environment is created in the region closest to the tenant’s default location.<img src=\"images/b3-image5.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -9485,34 +9500,34 @@
  {
   "id": "q299",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A company plans to create a Common Data Service (Dataverse) environment.<br><br>For each statement, decide Yes or No: 1) you can create a Dataverse environment from the Power Platform admin center; 2) you have to manually enable data encryption after creating the environment; 3) you can control security rules and privileges in a Dataverse environment from the Power Apps admin center.",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A Power Platform administrator blocks a connector with a DLP policy.<br><br>What happens to a Copilot Studio agent that uses that connector as a tool or knowledge source?",
   "options": [
    {
     "id": "a",
-    "text": "Yes / No / No",
-    "explanation": "You can create a Dataverse environment from the Power Platform admin center. Data encryption is automatically enabled and does not need to be manually turned on. Security rules and privileges are managed from the Power Platform admin center, not the Power Apps admin center."
+    "text": "The agent keeps using it, because DLP policies do not apply to agents",
+    "explanation": "This is incorrect. Power Platform DLP policies apply to Copilot Studio agents."
    },
    {
     "id": "b",
-    "text": "No / No / No",
-    "explanation": "This is incorrect option."
+    "text": "The agent can no longer use it",
+    "explanation": "Correct. If a connector is blocked by a DLP policy, agents cannot use it as a tool or knowledge source."
    },
    {
     "id": "c",
-    "text": "Yes / Yes / No",
-    "explanation": "This is incorrect option."
+    "text": "The agent can use it only to read data",
+    "explanation": "This is incorrect. A blocked connector cannot be used, not even for reading."
    },
    {
     "id": "d",
-    "text": "Yes / No / Yes",
-    "explanation": "This is incorrect option."
+    "text": "The connector is replaced automatically by an MCP server",
+    "explanation": "This is incorrect. Nothing replaces the blocked connector automatically."
    }
   ],
   "correct": [
-   "a"
+   "b"
   ],
-  "explanation": "You can create a Dataverse environment in the Power Platform Admin center. Answer: Yes. Explanation: You can create and manage Dataverse environments through the Power Platform Admin Center. This platform allows admins to configure environments, assign security roles, and monitor resources for Power Apps, Power Automate, and Dataverse. You must enable data encryption after you create a Dataverse environment. Answer: No Explanation: Data encryption is automatically enabled in Dataverse. Microsoft applies Azure-managed encryption for data stored within Dataverse, meaning users do not need to manually enable it after creating an environment. You can control security rules and privileges in a Dataverse environment from the Power Apps admin center. Answer: No Explanation: Security rules and privileges for Dataverse are managed in the Power Platform Admin Center, not the Power Apps Admin Center. The Power Platform Admin Center allows administrators to configure role-based security, apply field-level security, and define record-level security. Exam Tips: All about Power Apps Admin Center: You can create a Dataverse environment using the Power Platform Admin Center. The Power Platform Admin Center allows you to manage environments, assign security roles, and monitor resources for Power Apps, Power Automate, and Dataverse. Data encryption in Dataverse is automatically enabled using Azure-managed encryption. Users do not need to manually enable encryption after creating a Dataverse environment. Security rules and privileges for Dataverse are not managed in the Power Apps Admin Center. The correct place to manage Dataverse security is the Power Platform Admin Center. The Power Platform Admin Center supports role-based security configuration. It also allows for field-level security settings to protect sensitive data. Record-level security can be defined to control access to individual records. The Power Platform Admin Center is the central hub for environment configuration and governance across Power Platform services.",
+  "explanation": "Copilot Studio inherits the governance of the Power Platform environment. DLP policies apply to agents, so a connector blocked by a DLP policy cannot be used by an agent as a tool or knowledge source. MCP server connections use connectors too, so they follow the same rule. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-knowledge-tools\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how knowledge, tools, and MCP servers extend agent capabilities - Training | Microsoft Learn</a><img src=\"images/kp-q299.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -9700,34 +9715,35 @@
  },
  {
   "id": "q306",
-  "type": "ordering",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "You've built a model-driven app that's ready to share.<br><br>Put these sharing steps in the correct order: clicking Share to open sharing options; assigning a security role and confirming the changes; entering the user's email or selecting them from a list.",
+  "type": "single",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A maker wants to see aggregate satisfaction scores for an agent in Copilot Studio.<br><br>Which analytics page shows them, and what must be configured?",
   "options": [
    {
     "id": "a",
-    "text": "Open the Power Apps portal and select your model-driven app."
+    "text": "The Customer Satisfaction page, once the agent has a satisfaction survey at the end of conversations",
+    "explanation": "Correct. The Customer Satisfaction (CSAT) page shows aggregate scores and trends when the agent has a survey at the end of conversations."
    },
    {
     "id": "b",
-    "text": "Click Share to access sharing options."
+    "text": "The Topics page, once the maker has defined custom metrics",
+    "explanation": "This is incorrect. The Topics page shows which topics are triggered and where they have high abandonment or escalation."
    },
    {
     "id": "c",
-    "text": "Enter the user's email or select them from the list."
+    "text": "The Overview page, once a Power BI report is connected",
+    "explanation": "This is incorrect. The Overview page summarizes key indicators such as sessions, engagement and resolution rate; it does not need a Power BI report."
    },
    {
     "id": "d",
-    "text": "Assign a security role and confirm the changes."
+    "text": "The Agent Inventory, once the Copilot Studio Kit is installed",
+    "explanation": "This is incorrect. The Agent Inventory gives administrators a tenant-wide view of agents and is not a satisfaction page."
    }
   ],
   "correct": [
-   "a",
-   "b",
-   "c",
-   "d"
+   "a"
   ],
-  "explanation": "Correct Steps to Share a Model-Driven App:\n\nOpen the Power Apps portal and select your model-driven app = You need to first access the portal where the app is managed before taking any actions related to sharing.\n\nClick Share to access sharing options = The \"Share\" button provides the ability to add users and assign permissions to the app.\n\nEnter the user’s email or select them from the list = You must specify the users who should have access to the app before assigning roles.\n\nAssign a security role and confirm the changes = Security roles define what actions users can perform within the app, and confirming the changes ensures the right permissions are applied.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/share-model-driven-app\" target=\"_blank\" rel=\"noopener noreferrer\">Share a model-driven app</a> - This module explains how to assign security roles and share your app with users. <a href=\"https://learn.microsoft.com/en-us/training/modules/get-started-with-model-driven-apps-in-powerapps/\" target=\"_blank\" rel=\"noopener noreferrer\">Get started with model-driven apps in Power Apps</a> - Covers the basics of model-driven app design and sharing.",
+  "explanation": "Each agent has an analytics page. If the agent is configured with a satisfaction survey at the end of conversations, the Customer Satisfaction (CSAT) page displays aggregate satisfaction scores and trends, and makers can drill into low-scoring sessions to read the transcripts. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><img src=\"images/kp-q306.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -11158,7 +11174,7 @@
   "id": "q351",
   "type": "multi",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "Which FOUR capabilities does Microsoft Copilot Studio actually provide?",
+  "text": "Which FIVE capabilities does Microsoft Copilot Studio actually provide?",
   "options": [
    {
     "id": "a",
@@ -11188,16 +11204,17 @@
    {
     "id": "f",
     "text": "F. Monitor agent usage and adoption",
-    "explanation": "F. Monitor agent usage and adoption is not a capability available in Microsoft Copilot Studio. This choice is incorrect as it does not correspond to the features and capabilities of the platform."
+    "explanation": "F. Monitor agent usage and adoption is a capability in Microsoft Copilot Studio. Each agent has an analytics page with metrics such as total sessions, engagement rate, resolution rate, escalation rate and abandonment rate."
    }
   ],
   "correct": [
    "a",
    "b",
    "c",
-   "d"
+   "d",
+   "f"
   ],
-  "explanation": "<strong>Easy way to remember for PL-900:</strong> * Knowledge Sources - Gives the agent information to answer questions. * Tools - Lets the agent perform actions and connect to external systems. * Topics - Controls conversation flows and guides user interactions. * Views - Displays filtered data in Dataverse tables. * Dashboards - Visualizes data and KPIs.\n\n<strong>Memory Trick: KTT = Knowledge, Tools, Topics.</strong> These are the three main building blocks of a Copilot Studio agent: * Know - Knowledge Sources * Take action - Tools * Talk - Topics\n\nViews and Dashboards are for displaying and visualizing data, not for building or configuring agents.",
+  "explanation": "<strong>Easy way to remember for PL-900:</strong> * Knowledge Sources - Gives the agent information to answer questions. * Tools - Lets the agent perform actions and connect to external systems. * Topics - Controls conversation flows and guides user interactions. * Views - Displays filtered data in Dataverse tables. * Dashboards - Visualizes data and KPIs.\n\n<strong>Memory Trick: KTT = Knowledge, Tools, Topics.</strong> These are the three main building blocks of a Copilot Studio agent: * Know - Knowledge Sources * Take action - Tools * Talk - Topics\n\nViews and Dashboards are for displaying and visualizing data, not for building or configuring agents.\n\nMonitoring is also a Copilot Studio capability: each agent has an analytics page that shows sessions, engagement, resolution, escalation and abandonment rates.",
   "testSet": 8
  },
  {
@@ -12978,17 +12995,17 @@
   "id": "q409",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "A company wants employees to reach its agent from inside the Microsoft Copilot experience, for example while working in Word or Outlook.<br><br>Where should the agent be published?",
+  "text": "A company wants employees to reach its agent from inside the Microsoft 365 Copilot experience, for example while working in Word or Outlook.<br><br>Where should the agent be published?",
   "options": [
    {
     "id": "a",
-    "text": "To the Microsoft Copilot channel",
-    "explanation": "Correct. The agent is then surfaced within the Microsoft Copilot experience."
+    "text": "To the Microsoft 365 Copilot channel",
+    "explanation": "Correct. The agent is then surfaced within the Microsoft 365 Copilot experience."
    },
    {
     "id": "b",
     "text": "To a public website only",
-    "explanation": "This is incorrect. A website widget does not place the agent inside Microsoft Copilot."
+    "explanation": "This is incorrect. A website widget does not place the agent inside Microsoft 365 Copilot."
    },
    {
     "id": "c",
@@ -13004,7 +13021,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Microsoft Copilot is one of the channels an agent can be published to, alongside Teams, websites, SharePoint and custom channels. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q409.png\" alt=\"Reference diagram\">",
+  "explanation": "Microsoft 365 Copilot is one of the channels an agent can be published to, alongside Teams, websites, SharePoint and custom channels. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q409.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -15029,8 +15046,8 @@
    },
    {
     "id": "d",
-    "text": "D) Pipeline creation",
-    "explanation": "Pipeline creation is not a key feature of Application Lifecycle Management (ALM) in Power Platform. While pipelines are important for automating processes and workflows, they are not specifically tied to the management of application lifecycle within the Power Platform environment."
+    "text": "D) Changing an app's color theme",
+    "explanation": "This is incorrect. Changing the color theme is a design choice for an app. It is not a feature of application lifecycle management, which covers packaging and moving solutions between environments."
    }
   ],
   "correct": [
@@ -15536,36 +15553,35 @@
  },
  {
   "id": "q488",
-  "type": "multi",
-  "section": "Demonstrate the capabilities of Power Automate",
-  "text": "What exactly is Power Automate Mobile?",
+  "type": "single",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "With generative orchestration turned on, how does a Copilot Studio agent decide how to respond to a user's message?",
   "options": [
    {
     "id": "a",
-    "text": "A mobile client for Power Apps",
-    "explanation": "Power Automate Mobile is not a mobile client for Power Apps. It is a separate app designed specifically for managing and controlling flows created in Power Automate."
+    "text": "It always starts the topic that was created first",
+    "explanation": "This is incorrect. The agent does not pick the first topic by default."
    },
    {
     "id": "b",
-    "text": "An app that lets you create mobile specific workflows",
-    "explanation": "Power Automate Mobile is not an app for creating mobile-specific workflows. It is primarily used for controlling and managing flows from a mobile device."
+    "text": "It always sends the message to a human agent",
+    "explanation": "This is incorrect. Escalation happens only when it is needed."
    },
    {
     "id": "c",
-    "text": "An app that lets you control flows from your mobile",
-    "explanation": "This choice is correct because Power Automate Mobile allows users to control and manage flows directly from their mobile devices. It provides a convenient way to monitor and interact with automated workflows on the go."
+    "text": "Its AI model weighs the message, the knowledge sources and the tools, and decides at runtime whether to answer, call a tool or invoke a topic",
+    "explanation": "Correct. With generative orchestration the AI model acts as the orchestrator and chooses the best response strategy at runtime."
    },
    {
     "id": "d",
-    "text": "A mobile client for Power Automate",
-    "explanation": "This choice is correct as Power Automate Mobile is indeed a mobile client for Power Automate. It enables users to access and manage their automated workflows from their mobile devices, providing flexibility and convenience in flow management."
+    "text": "It only reacts when the message exactly matches a trigger phrase",
+    "explanation": "This is incorrect. Matching trigger phrases is topic-based orchestration, not generative orchestration."
    }
   ],
   "correct": [
-   "c",
-   "d"
+   "c"
   ],
-  "explanation": "Power Automate Mobile is the official mobile app for Microsoft Power Automate. It allows users to monitor, manage, and trigger their flows directly from a mobile device.",
+  "explanation": "Copilot Studio offers two orchestration approaches. Topic-based orchestration matches the message against configured topics. With generative orchestration, the AI model dynamically decides, based on the intent of the user, the available knowledge sources and the configured tools, whether to answer from knowledge, call a tool, invoke a topic or ask a clarifying question. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-knowledge-tools\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how knowledge, tools, and MCP servers extend agent capabilities - Training | Microsoft Learn</a><img src=\"images/kp-q488.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -16189,34 +16205,34 @@
  {
   "id": "q507",
   "type": "single",
-  "section": "Manage the Microsoft Power Platform environment",
-  "text": "Match each Common Data Model (CDM) Feature to its purpose. Features: 1. Standard schema, 2. Data integration, 3. Relational data storage, 4. Metadata management. Purposes: A. Provides consistency across apps, B. Enables data sharing, C. Stores structured data, D. Manages data definitions.",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "What does the Dataverse MCP server let a Copilot Studio agent do?",
   "options": [
    {
     "id": "a",
-    "text": "1 - A, 2 - B, 3 - C, 4 - D",
-    "explanation": "Correct. Standard schema goes with A (Provides consistency across apps); Data integration goes with B (Enables data sharing); Relational data storage goes with C (Stores structured data); Metadata management goes with D (Manages data definitions)."
+    "text": "Replace Dataverse security roles",
+    "explanation": "This is incorrect. Security still applies; the MCP server does not replace security roles."
    },
    {
     "id": "b",
-    "text": "1 - B, 2 - C, 3 - D, 4 - A",
-    "explanation": "This is incorrect. Standard schema is matched with B here, but it belongs with A (Provides consistency across apps); Data integration is matched with C here, but it belongs with B (Enables data sharing); Relational data storage is matched with D here, but it belongs with C (Stores structured data); and 1 more pair(s) are also wrong."
+    "text": "Discover tables, read data, and create or update records in Dataverse at runtime",
+    "explanation": "Correct. The Dataverse MCP server exposes operations such as listing tables, describing a table, reading data and creating or updating records."
    },
    {
     "id": "c",
-    "text": "1 - C, 2 - D, 3 - A, 4 - B",
-    "explanation": "This is incorrect. Standard schema is matched with C here, but it belongs with A (Provides consistency across apps); Data integration is matched with D here, but it belongs with B (Enables data sharing); Relational data storage is matched with A here, but it belongs with C (Stores structured data); and 1 more pair(s) are also wrong."
+    "text": "Publish the agent to a website",
+    "explanation": "This is incorrect. Publishing to a website is done with a channel."
    },
    {
     "id": "d",
-    "text": "1 - D, 2 - A, 3 - B, 4 - C",
-    "explanation": "This is incorrect. Standard schema is matched with D here, but it belongs with A (Provides consistency across apps); Data integration is matched with A here, but it belongs with B (Enables data sharing); Relational data storage is matched with B here, but it belongs with C (Stores structured data); and 1 more pair(s) are also wrong."
+    "text": "Translate the agent into other languages",
+    "explanation": "This is incorrect. The MCP server connects the agent to Dataverse data and has nothing to do with translation."
    }
   ],
   "correct": [
-   "a"
+   "b"
   ],
-  "explanation": "* A - 1 (Standard schema provides consistency across apps) * B - 2 (Data integration enables data sharing) * C - 3 (Relational data storage stores structured data) * D - 4 (Metadata management manages data definitions)<img src=\"images/b6-image19.png\" alt=\"Reference diagram\">",
+  "explanation": "Microsoft provides a first-party Dataverse MCP server. It exposes operations that the agent can use at runtime, such as listing tables, describing a table, reading data, and creating or updating records. The maker does not configure each operation: the agent decides which ones to call based on what the user asks. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-knowledge-tools\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how knowledge, tools, and MCP servers extend agent capabilities - Training | Microsoft Learn</a><img src=\"images/kp-q507.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -16854,35 +16870,39 @@
  },
  {
   "id": "q527",
-  "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Which of these shows the correct order of steps for creating a Power Pages site?",
+  "type": "ordering",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "Put the steps of the Copilot Studio data flow in the correct order, for an agent that answers from a knowledge source.",
   "options": [
    {
     "id": "a",
-    "text": "A. Add pages - Preview and refine - Access design studio - Use Copilot",
-    "explanation": "Adding pages should come after accessing the design studio and using Copilot to ensure that the design and functionality of the site are properly set up before adding content. Previewing and refining should be the final step to make any necessary adjustments before publishing the site."
+    "text": "The user sends a message"
    },
    {
     "id": "b",
-    "text": "B. Access design studio - Use Copilot - Add pages - Preview and refine",
-    "explanation": "The correct order of steps to create a Power Pages site starts with accessing the design studio to set up the overall structure and design. Using Copilot comes next to assist in creating the site efficiently. Adding pages follows to populate the site with content, and finally, previewing and refining should be done to ensure everything looks and functions as intended."
+    "text": "Orchestration evaluates the input"
    },
    {
     "id": "c",
-    "text": "C. Use Copilot - Access design studio - Preview and refine - Add pages",
-    "explanation": "Starting with Copilot before accessing the design studio may lead to inconsistencies in the site's design and functionality. It is essential to first set up the design studio to have a clear vision of the site's layout and features before using Copilot and adding pages."
+    "text": "Relevant content is retrieved from the knowledge sources"
    },
    {
     "id": "d",
-    "text": "D. Preview and refine - Add pages - Access design studio - Use Copilot",
-    "explanation": "Previewing and refining should not be the initial step in creating a Power Pages site as it is important to first establish the design and structure by accessing the design studio and using Copilot. Adding pages should follow to populate the site with content, and then previewing and refining can be done to make any necessary adjustments before publishing."
+    "text": "The AI model generates a response, and the content safety filter reviews it"
+   },
+   {
+    "id": "e",
+    "text": "The response is delivered and the conversation turn is logged"
    }
   ],
   "correct": [
-   "b"
+   "a",
+   "b",
+   "c",
+   "d",
+   "e"
   ],
-  "explanation": "Do practice the hands on exercise in the Learning path. <a href=\"https://learn.microsoft.com/en-us/training/modules/create-microsoft-power-pages-site/8-create-power-pages-site\" target=\"_blank\" rel=\"noopener noreferrer\">Exercise - Create a Power Page site - Training | Microsoft Learn</a><img src=\"images/b6-image24.png\" alt=\"Reference diagram\"><img src=\"images/b6-image25.png\" alt=\"Reference diagram\"><img src=\"images/b6-image26.png\" alt=\"Reference diagram\"><img src=\"images/b6-image27.png\" alt=\"Reference diagram\">",
+  "explanation": "The data flow starts when the user sends a message. Orchestration then decides how to respond, knowledge is retrieved when the agent needs to answer from a source, and the AI model generates a response that the content safety filter reviews before it is returned. Finally the response is delivered through the channel and the turn is logged in analytics. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q527.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -17074,34 +17094,34 @@
  {
   "id": "q534",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Automate",
-  "text": "Which of these best describes the purpose of Process Mining Insights in Power Automate?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "Which Copilot Studio analytics page tracks daily and monthly active users, and what must the agent be configured with for it to work?",
   "options": [
    {
     "id": "a",
-    "text": "A. It provides a highlevel dashboard of flow usage, errors, and execution history.",
-    "explanation": "This choice does not accurately describe the purpose of Process Mining Insights in Power Automate. It focuses more on providing a general overview of flow usage, errors, and execution history rather than pinpointing inefficiencies and optimizing performance."
+    "text": "The Customer Satisfaction page, with a satisfaction survey",
+    "explanation": "This is incorrect. The Customer Satisfaction page shows satisfaction scores, not active users."
    },
    {
     "id": "b",
-    "text": "B. It pinpoints inefficiencies in specific steps, tracks performance changes over time, and offers detailed run history for optimization.",
-    "explanation": "This choice correctly describes the purpose of Process Mining Insights in Power Automate. It is designed to identify inefficiencies in specific steps, track performance changes over time, and offer detailed run history for optimization purposes.\n\nKeep in Mind: * Builtin analytics = Monitoring tool - “How is my flow running overall?” * Process mining = Optimization tool - “Where exactly can I improve my flow’s performance?”"
+    "text": "The Overview page, with a test set",
+    "explanation": "This is incorrect. The Overview page summarizes key indicators and does not need a test set."
    },
    {
     "id": "c",
-    "text": "C. It automatically fixes misconfigured connectors and repairs flows without user input.",
-    "explanation": "This choice does not accurately describe the purpose of Process Mining Insights in Power Automate. It does not automatically fix misconfigured connectors or repair flows without user input; its main focus is on analyzing and optimizing flow performance."
+    "text": "The Active Users page, with Microsoft Entra ID authentication",
+    "explanation": "Correct. The Active Users page shows daily and monthly active users and requires the agent to use Microsoft Entra ID authentication."
    },
    {
     "id": "d",
-    "text": "D. It limits flows to only essential actions to reduce complexity.",
-    "explanation": "This choice does not accurately describe the purpose of Process Mining Insights in Power Automate. It does not limit flows to essential actions to reduce complexity; instead, it focuses on analyzing flow performance and identifying areas for optimization."
+    "text": "The Active Users page, with no authentication at all",
+    "explanation": "This is incorrect. Active user metrics require Microsoft Entra ID authentication."
    }
   ],
   "correct": [
-   "b"
+   "c"
   ],
-  "explanation": "Why B is correct: Process Mining Insights is designed to optimize flows by analyzing detailed execution data, identifying bottlenecks, and tracking performance trends over time.",
+  "explanation": "The Active Users page tracks the unique users who interacted with the agent, as daily active users and monthly active users, and its trend lines show whether adoption is growing, stable or declining. Active user metrics require the agent to be configured with Microsoft Entra ID authentication. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><img src=\"images/kp-q534.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
