@@ -148,7 +148,7 @@
    {
     "id": "b",
     "text": "B. Power Pages",
-    "explanation": "Power Pages is not a Power Platform service that is specifically designed for automating workflows or processing invoices. It is more focused on creating interactive reports and dashboards for data visualization and analysis."
+    "explanation": "Power Pages is not a Power Platform service that is specifically designed for automating workflows or processing invoices. It is used to build external-facing business websites, not to automate workflows or process invoices."
    },
    {
     "id": "c",
@@ -1252,62 +1252,67 @@
  {
   "id": "q41",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A business user with limited technical skills wants to quickly put together a prototype for a new website.<br><br>What approach should they take?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A Copilot Studio agent has a tool that creates a support ticket.<br><br>What helps the AI orchestrator know when to invoke that tool?",
   "options": [
    {
     "id": "a",
-    "text": "Use the design studio to manually build and customize the site.",
-    "explanation": "Using the design studio to manually build and customize the site may require technical expertise and time to create a prototype. This approach may not be the quickest option for a business user with limited technical skills."
+    "text": "The color theme of the chat window",
+    "explanation": "This is incorrect. The theme changes how the chat looks and does not tell the orchestrator when to use a tool."
    },
    {
     "id": "b",
-    "text": "Use the AI-powered Copilot to generate the site based on a description.",
-    "explanation": "Using the AI-powered Copilot to generate the site based on a description can quickly create a prototype without the need for extensive technical knowledge. This approach leverages artificial intelligence to assist in the website creation process, making it an efficient choice for a business user with limited technical expertise."
+    "text": "The number of knowledge sources in the agent",
+    "explanation": "This is incorrect. Knowledge sources supply content for answers; they do not describe a tool."
    },
    {
     "id": "c",
-    "text": "Combine both the design studio and Copilot for initial creation and customization",
-    "explanation": "Combining both the design studio and Copilot for initial creation and customization may introduce unnecessary complexity and may not be the most efficient approach for a business user looking to quickly create a prototype. Leveraging the AI-powered Copilot alone can streamline the website creation process for someone with limited technical skills. Keep in Mind: Q​: How can AI-powered Copilot help in website creation? A​: AI-powered Copilot can generate a website prototype based on a simple description, eliminating the need for extensive technical skills. Q​: What makes this approach efficient for business users? A​: It leverages artificial intelligence to automate the site-building process, allowing users with limited technical expertise to quickly create functional prototypes. Q​: Do users need to write code to use Copilot for site generation? A​: No, users can describe their requirements in plain language, and Copilot translates that into a working site structure without manual coding. Q​: Who benefits most from this feature? A​: Business users, entrepreneurs, and non-technical professionals who need to create websites quickly and efficiently benefit the most from this AI-assisted approach. Q​: Is the generated site customizable after creation? A​: Yes, users can refine and adjust the site layout, content, and functionality after the initial prototype is generated."
+    "text": "A clear description of the tool",
+    "explanation": "Correct. A clear tool description tells the AI orchestrator when to invoke the tool, for example when the user asks for help from the IT team."
+   },
+   {
+    "id": "d",
+    "text": "The channel the agent is published to",
+    "explanation": "This is incorrect. A channel is where users reach the agent, not a hint about when to call a tool."
    }
   ],
   "correct": [
-   "b"
+   "c"
   ],
-  "explanation": "References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-capabilities-microsoft-power-pages/5-knowledge-check\" target=\"_blank\" rel=\"noopener noreferrer\">Module assessment - Training | Microsoft Learn</a>",
+  "explanation": "When a maker adds a tool, such as a Dataverse connector that creates a support request, the maker also defines the input parameters to collect. A clear tool description ensures that the AI orchestrator knows when to invoke the tool. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q41.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
   "id": "q42",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "Employees chat with a Copilot Studio agent that is connected to the company's internal documents.<br><br>What happens to their prompts, the agent's responses and the data from the knowledge sources?",
+  "text": "Which Copilot Studio evaluation type is fast to run and well suited to testing knowledge retrieval accuracy and how common questions are handled?",
   "options": [
    {
     "id": "a",
-    "text": "They stay within the Microsoft cloud boundary and are not used to train foundation AI models",
-    "explanation": "Correct. Prompts, responses and knowledge-source data stay in the Microsoft cloud, and Microsoft does not use them to train foundation models."
+    "text": "A single response evaluation",
+    "explanation": "Correct. Each test case is one user message judged in isolation, which makes it fast to run and suits knowledge retrieval and common questions."
    },
    {
     "id": "b",
-    "text": "They are used to train the AI models for other organizations",
-    "explanation": "This is incorrect. Business data is never used to improve the underlying AI models or shared with other organizations."
+    "text": "A multi-turn conversation evaluation",
+    "explanation": "This is incorrect. Multi-turn evaluations simulate a longer dialogue and test context across several turns."
    },
    {
     "id": "c",
-    "text": "They are shared with every organization that uses the same agent template",
-    "explanation": "This is incorrect. Data connected to an agent is never shared with other organizations."
+    "text": "The Customer Satisfaction page",
+    "explanation": "This is incorrect. That page shows satisfaction scores from users."
    },
    {
     "id": "d",
-    "text": "They are sent to a third-party AI provider outside Microsoft",
-    "explanation": "This is incorrect. Copilot Studio is built on Azure OpenAI Service and runs within the Azure cloud."
+    "text": "The Agent Inventory",
+    "explanation": "This is incorrect. The inventory gives administrators a tenant-wide view of agents."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "Copilot Studio runs entirely within the Azure cloud. Prompts, responses and data from knowledge sources remain within the Microsoft cloud boundary, are used only to generate responses during the session, and are not used to train foundation AI models. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q42.png\" alt=\"Reference diagram\">",
+  "explanation": "Copilot Studio offers two evaluation types. Single response evaluations judge each test case in isolation and are fast to run, which suits testing knowledge retrieval accuracy and common question handling. Multi-turn evaluations test context across a dialogue. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q42.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -1631,7 +1636,7 @@
    {
     "id": "a",
     "text": "Compose",
-    "explanation": "Developers use the 'Compose' action in Power Automate flows to store and reuse data values that need to be entered multiple times. This action allows developers to create variables and store data for easy access throughout the flow, reducing the need to manually enter the same data repeatedly."
+    "explanation": "Developers use the 'Compose' action in Power Automate flows to store and reuse data values that need to be entered multiple times. This action evaluates a value or expression and stores the result as a named output that later actions can reuse throughout the flow, reducing the need to manually enter the same data repeatedly."
    },
    {
     "id": "b",
@@ -2502,29 +2507,34 @@
  {
   "id": "q79",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "In Power Pages security, which component is actually responsible for authenticating users?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A maker adds a SharePoint site with IT documentation as a knowledge source for an agent.<br><br>When can the agent retrieve answers from that source?",
   "options": [
    {
     "id": "a",
-    "text": "Page permissions",
-    "explanation": "Page permissions are responsible for controlling user access to specific pages within Power Pages, but they do not handle user authentication. They determine what actions users can perform on a particular page, such as view, edit, or delete."
+    "text": "Immediately, before any processing is done",
+    "explanation": "This is incorrect. The content has to be indexed first."
    },
    {
     "id": "b",
-    "text": "Web roles",
-    "explanation": "Web roles define the roles and responsibilities of users within the Power Pages environment. While they play a crucial role in assigning permissions and access levels to users, they are not directly responsible for handling user authentication."
+    "text": "After indexing is complete",
+    "explanation": "Correct. Once indexing is complete, the knowledge source is available for retrieval."
    },
    {
     "id": "c",
-    "text": "Identity providers",
-    "explanation": "Identity providers are the component responsible for handling user authentication within Power Pages security. They manage the process of verifying the identity of users and granting them access to the platform based on their credentials. This ensures that only authorized users can interact with the Power Pages environment."
+    "text": "Only after the agent is deleted and created again",
+    "explanation": "This is incorrect. The agent does not need to be recreated."
+   },
+   {
+    "id": "d",
+    "text": "Only after the SharePoint site is made public",
+    "explanation": "This is incorrect. An internal site can be used as it is; users see only what they may access."
    }
   ],
   "correct": [
-   "c"
+   "b"
   ],
-  "explanation": "Identity providers are correct because they authenticate users (e.g., Azure AD, social logins). Page permissions are wrong because they control access to content, not authentication. Web roles are wrong because they assign privileges after authentication, not perform authentication.",
+  "explanation": "After a maker adds a knowledge source, such as a SharePoint site, Copilot Studio indexes its content. When indexing is complete, the knowledge source is available for retrieval, and several knowledge sources can be combined in one agent. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q79.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -2814,33 +2824,33 @@
   "id": "q89",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "A company keeps its support knowledge base in ServiceNow.<br><br>How can a Copilot Studio agent use that content to answer questions?",
+  "text": "Customers ask an agent about order status and return requests, so that common contacts no longer reach live agents and wait times drop.<br><br>Which kind of agent is this?",
   "options": [
    {
     "id": "a",
-    "text": "By publishing the agent to a ServiceNow channel",
-    "explanation": "This is incorrect. A channel is where a published agent talks to users; it does not give the agent new content."
+    "text": "An autonomous agent",
+    "explanation": "This is incorrect. An autonomous agent acts on its own, on a schedule or trigger, without a user asking."
    },
    {
     "id": "b",
-    "text": "By connecting ServiceNow as a knowledge source through a Power Platform connector",
-    "explanation": "Correct. Content in external systems such as ServiceNow or Salesforce can be connected as knowledge sources through connectors."
+    "text": "A conversational agent",
+    "explanation": "Correct. A conversational agent answers questions and handles requests through natural language dialogue, as in customer service."
    },
    {
     "id": "c",
-    "text": "By turning the knowledge base into a satisfaction survey",
-    "explanation": "This is incorrect. A satisfaction survey collects ratings from users."
+    "text": "A child agent",
+    "explanation": "This is incorrect. A child agent is a specialist that another agent calls as a tool."
    },
    {
     "id": "d",
-    "text": "It is not possible, because agents can only use SharePoint",
-    "explanation": "This is incorrect. Agents can use several kinds of knowledge sources, including external systems through connectors."
+    "text": "A test set",
+    "explanation": "This is incorrect. A test set is a group of test cases for evaluation."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "Knowledge sources give an agent content to search when answering questions. Besides SharePoint, public websites, uploaded files and Dataverse, organizations with content in external systems such as ServiceNow or Salesforce can connect them as knowledge sources through Power Platform connectors. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-knowledge-tools\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how knowledge, tools, and MCP servers extend agent capabilities - Training | Microsoft Learn</a><img src=\"images/kp-q89.png\" alt=\"Reference diagram\">",
+  "explanation": "Conversational agents interact with users in natural language. Customer service is a typical use case: they handle frequently asked questions, order status inquiries and return requests, which deflects common contacts from live agents and reduces wait times. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-use-cases-agents\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for agents - Training | Microsoft Learn</a><img src=\"images/kp-q89.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -2917,29 +2927,34 @@
  {
   "id": "q92",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Why does it matter to use the Preview feature in Power Apps Studio before you publish an app?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A team wants to build an evaluation dataset together in a spreadsheet and then use it to test an agent.<br><br>How can they bring it into Copilot Studio?",
   "options": [
    {
     "id": "a",
-    "text": "A. It allows developers to test app functionality across different devices and orientations",
-    "explanation": "Using the Preview feature in Power Apps Studio allows developers to test the app's functionality across various devices and orientations before publishing. This helps ensure that the app works correctly and looks good on different screen sizes and orientations, providing a better user experience."
+    "text": "By publishing it as a channel",
+    "explanation": "This is incorrect. A channel is where a published agent talks to users."
    },
    {
     "id": "b",
-    "text": "B. It automatically saves and publishes the app for all users",
-    "explanation": "The statement that the Preview feature automatically saves and publishes the app for all users is incorrect. The Preview feature is specifically designed for developers to test the app's functionality and design before making it available to all users by publishing it."
+    "text": "By pasting it into the instructions of the agent",
+    "explanation": "This is incorrect. Instructions guide the behavior of the agent; they are not an evaluation dataset."
    },
    {
     "id": "c",
-    "text": "C. It restricts user access to the app during development",
-    "explanation": "The statement that the Preview feature restricts user access to the app during development is incorrect. The Preview feature is meant for developers to test the app themselves, not to restrict user access. It is a tool for developers to ensure the app works as intended before making it available to users through the publishing process."
+    "text": "By turning it into a satisfaction survey",
+    "explanation": "This is incorrect. A survey collects ratings from real users."
+   },
+   {
+    "id": "d",
+    "text": "By importing it from a CSV file",
+    "explanation": "Correct. Teams can build evaluation datasets collaboratively in a spreadsheet and import them as a test set."
    }
   ],
   "correct": [
-   "a"
+   "d"
   ],
-  "explanation": "A is correct because Preview mode lets developers simulate how the app will behave on different devices and orientations before publishing. It’s essentially a “test drive” before publishing, so makers can catch layout or functionality issues early. Think of Preview as “see before you ship.” It’s about simulation, not deployment. B is wrong because Preview does not publish; publishing is a separate step. Preview is local to the maker; publishing is organizational.\n\nC is wrong because Preview does not restrict access - it’s a testing tool. If you see “restrict access” in an option about Preview, it’s a red flag. Preview is about functionality testing, not permissions.",
+  "explanation": "Evaluations in Copilot Studio use test sets. A test set can be created manually, generated by AI from the agent's description and knowledge, or imported from a CSV file, which lets teams build the dataset together in a spreadsheet. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q92.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -4588,33 +4603,33 @@
   "id": "q146",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "Copilot Studio includes built-in responsible AI content filters.<br><br>What can makers do with them?",
+  "text": "Which security model does a Copilot Studio agent inherit?",
   "options": [
    {
     "id": "a",
-    "text": "Turn them off when the agent is only used by employees",
-    "explanation": "This is incorrect. Content moderation runs automatically and cannot be disabled by makers."
+    "text": "A separate security model that has nothing to do with environments",
+    "explanation": "This is incorrect. Copilot Studio uses the security model of the Power Platform environment."
    },
    {
     "id": "b",
-    "text": "Add custom instructions and guardrails on top of them, such as declining topics outside the agent's scope",
-    "explanation": "Correct. Makers cannot disable the filters, but they can supplement them with custom instructions and safety guardrails."
+    "text": "The security model of the Power Platform environment where it is deployed",
+    "explanation": "Correct. Copilot Studio inherits the security model of the Power Platform environment in which it is deployed."
    },
    {
     "id": "c",
-    "text": "Replace them with a Power BI report",
-    "explanation": "This is incorrect. A Power BI report shows data and does not moderate content."
+    "text": "The settings of the personal device of each user",
+    "explanation": "This is incorrect. The security model comes from the environment, not from a device."
    },
    {
     "id": "d",
-    "text": "Apply them only to the responses, not to what users type",
-    "explanation": "This is incorrect. The filters review both user inputs and AI-generated responses."
+    "text": "None, because agents have no security controls",
+    "explanation": "This is incorrect. Agents are protected by controls such as user-level access, DLP policy enforcement and Customer Lockbox."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "Copilot Studio has built-in content filters powered by Azure AI Content Safety that review both user inputs and AI-generated responses. Content moderation runs automatically and cannot be disabled by makers, but makers can add custom instructions and guardrails, for example to decline topics outside the agent's scope or hand sensitive questions to a human. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q146.png\" alt=\"Reference diagram\">",
+  "explanation": "Copilot Studio inherits the security model of the Power Platform environment in which it is deployed. Key controls include user-level data access, DLP policy enforcement and Customer Lockbox. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q146.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -4925,34 +4940,34 @@
  {
   "id": "q157",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A company wants to add a virtual assistant to its customer-support website, which is built on Power Pages.<br><br>Which statement about this is correct?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "In a Copilot Studio test set, what does one test case represent?",
   "options": [
    {
     "id": "a",
-    "text": "A. Copilot Studio agents cannot be embedded in Power Pages.",
-    "explanation": "Copilot Studio agents can indeed be embedded in Power Pages to enhance the customer support website with conversational experiences. This integration allows for a seamless interaction between users and the virtual assistant."
+    "text": "A channel where the agent is published",
+    "explanation": "This is incorrect. A channel is where users reach the agent."
    },
    {
     "id": "b",
-    "text": "B. Copilot Studio agents can be integrated with Power Pages to provide conversational experiences.",
-    "explanation": "This statement is correct. Copilot Studio agents can be integrated with Power Pages to provide conversational experiences, making it possible for the company to add a virtual assistant to its customer support website."
+    "text": "A knowledge source of the agent",
+    "explanation": "This is incorrect. A knowledge source supplies content for answers."
    },
    {
     "id": "c",
-    "text": "C. Power Pages only supports agents created in Azure AI Foundry.",
-    "explanation": "Power Pages is not limited to agents created in Azure AI Foundry. It can also support Copilot Studio agents, providing flexibility in creating conversational experiences for the virtual assistant on the customer support website."
+    "text": "A license assigned to a maker",
+    "explanation": "This is incorrect. Licenses are managed in an admin center."
    },
    {
     "id": "d",
-    "text": "D. Power Pages requires a separate chatbot product and cannot use Copilot Studio.",
-    "explanation": "Power Pages does not require a separate chatbot product to use Copilot Studio. The integration of Copilot Studio agents with Power Pages allows for the creation of a virtual assistant without the need for additional chatbot products."
+    "text": "A specific user input to evaluate, optionally with an expected response",
+    "explanation": "Correct. A test case is one user input to evaluate, and it can include an expected response for automated comparison."
    }
   ],
   "correct": [
-   "b"
+   "d"
   ],
-  "explanation": "Copilot Studio agents can be published to multiple channels, including websites built with Power Pages. This allows organizations to: Provide self-service support experiences. Answer customer questions. Automate common tasks. Reduce the need for live support agents. The integration is native and does not require a separate chatbot platform. Why the other options are incorrect A. Copilot Studio agents cannot be embedded in Power Pages. This statement is incorrect because Power Pages supports Copilot Studio integration. C. Power Pages only supports agents created in Azure AI Foundry. Power Pages supports Copilot Studio agents directly. D. Power Pages requires a separate chatbot product and cannot use Copilot Studio. No separate chatbot product is required. Resources",
+  "explanation": "A test set is a collection of test cases. Each test case represents a specific user input to evaluate, and it can include an expected response so that the actual and expected outcome can be compared automatically. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q157.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -5174,33 +5189,33 @@
   "id": "q165",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "Your organization wants a copilot to capture a user's email address and store it as text, using a feature that automatically extracts and validates common data formats from what the user types.<br><br>What should you use?",
+  "text": "Employees want to chat with an agent to get help with a password reset, a VPN problem or a software access request, and to have a support ticket created when the agent cannot solve it.<br><br>What kind of agent is this?",
   "options": [
    {
     "id": "a",
-    "text": "A) Action",
-    "explanation": "An Action in the context of Power Platform typically refers to a specific task or operation that can be performed within an app or workflow. It does not focus on extracting and validating common information formats from user responses."
+    "text": "An autonomous agent",
+    "explanation": "This is incorrect. An autonomous agent acts on its own, on a schedule or when a trigger event occurs. Here employees start the conversation."
    },
    {
     "id": "b",
-    "text": "B) Condition",
-    "explanation": "A Condition in Power Platform is used to specify a logical condition that determines whether a certain action should be taken based on the evaluation of the condition. It is not designed for automatically extracting and validating common information formats from user responses."
+    "text": "A conversational agent",
+    "explanation": "Correct. A conversational agent interacts with users through natural language dialogue, such as IT helpdesk support, where employees ask for help and the agent responds."
    },
    {
     "id": "c",
-    "text": "C) Entity",
-    "explanation": "An Entity in Power Platform represents a data structure that stores a set of attributes or properties. In this case, using an Entity can help automatically extract and validate common information formats, such as capturing and storing a user's email address as text."
+    "text": "A test set",
+    "explanation": "This is incorrect. A test set is a collection of test cases used to evaluate an agent."
    },
    {
     "id": "d",
-    "text": "D) Trigger phrase",
-    "explanation": "A Trigger phrase in Power Platform is a specific phrase or keyword that can initiate a specific action or workflow. While it can be used to trigger actions based on user responses, it does not focus on automatically extracting and validating common information formats."
+    "text": "A Power BI dashboard",
+    "explanation": "This is incorrect. A dashboard displays data and does not talk with employees."
    }
   ],
   "correct": [
-   "c"
+   "b"
   ],
-  "explanation": "Entities represent a specific type of real-world subject (like email, date, or phone number). Copilot Studio uses them to recognize, extract, and save critical information from user responses.<img src=\"images/b2-image20.png\" alt=\"Reference diagram\">",
+  "explanation": "Copilot Studio supports conversational agents and autonomous agents. A conversational agent responds to users in natural language, and IT helpdesk support is a typical use case: it helps employees troubleshoot issues such as password resets, software access requests and VPN configuration, or submits a support ticket. Other conversational use cases include employee self-service HR, customer service, sales support and knowledge management. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-use-cases-agents\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for agents - Training | Microsoft Learn</a><img src=\"images/kp-q165.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -5593,66 +5608,66 @@
   "id": "q177",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "A company wants its agent to work with a legacy desktop application that has no API.<br><br>What can the agent use?",
+  "text": "A user types a message in an agent that is embedded on a website.<br><br>How is the message sent to the Copilot Studio service?",
   "options": [
    {
     "id": "a",
-    "text": "A public website as a knowledge source",
-    "explanation": "This is incorrect. A knowledge source supplies content for answers; it does not operate an application."
+    "text": "Securely, over an encrypted HTTPS connection",
+    "explanation": "Correct. The message is transmitted securely to the Copilot Studio service over an encrypted HTTPS connection."
    },
    {
     "id": "b",
-    "text": "A satisfaction survey",
-    "explanation": "This is incorrect. A survey collects ratings from users."
+    "text": "As plain text over an unencrypted connection",
+    "explanation": "This is incorrect. Messages are encrypted in transit."
    },
    {
     "id": "c",
-    "text": "A Dataverse MCP server",
-    "explanation": "This is incorrect. An MCP server exposes operations of a system that offers them, and the legacy application has no API."
+    "text": "By email to the maker of the agent",
+    "explanation": "This is incorrect. Messages go to the service and not to the maker by email."
    },
    {
     "id": "d",
-    "text": "A Computer Using Agent tool",
-    "explanation": "Correct. A Computer Using Agent interacts with the graphical interface of a system that has no API by simulating mouse clicks and keyboard input."
+    "text": "On a printed form",
+    "explanation": "This is incorrect. Agents work in digital channels."
    }
   ],
   "correct": [
-   "d"
+   "a"
   ],
-  "explanation": "Agents use tools to take action. Besides connectors, agent flows, MCP servers, custom prompts and child agents, Computer Using Agents can interact with the graphical user interface of legacy systems that have no API by simulating mouse clicks and keyboard input. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-knowledge-tools\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how knowledge, tools, and MCP servers extend agent capabilities - Training | Microsoft Learn</a><img src=\"images/kp-q177.png\" alt=\"Reference diagram\">",
+  "explanation": "The first step of the Copilot Studio data flow is that a user types a message in a channel such as a website chat window, Teams or a SharePoint page. The message is transmitted securely to the service over an encrypted HTTPS connection. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q177.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
   "id": "q178",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Automate",
-  "text": "You already have a flow that emails someone when a form is submitted, and now want to also save the form responses to an Excel spreadsheet.<br><br>Which Copilot capability would help you expand the flow this way?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "After changing an agent, a maker wants to confirm that the change improved quality without breaking answers that worked before.<br><br>What do the evaluation results offer for this?",
   "options": [
    {
     "id": "a",
-    "text": "A. Create new flows",
-    "explanation": "Creating new flows is not necessary in this scenario as you are looking to expand the functionality of an existing flow, rather than creating a completely new one."
+    "text": "A side-by-side comparison between versions",
+    "explanation": "Correct. Results include a side-by-side version comparison that shows whether a change improved quality without introducing regressions."
    },
    {
     "id": "b",
-    "text": "B. Enhance existing flows",
-    "explanation": "Enhancing existing flows is the correct choice as it allows you to add additional actions or steps to an already established flow, such as saving form responses to an Excel spreadsheet in this case."
+    "text": "Only the daily active users",
+    "explanation": "This is incorrect. Active users show adoption, not response quality."
    },
    {
     "id": "c",
-    "text": "C. Notifications and alerts",
-    "explanation": "Notifications and alerts are not directly related to the task of saving form responses to an Excel spreadsheet. This capability focuses on sending notifications and alerts based on specific triggers or conditions."
+    "text": "The list of published channels",
+    "explanation": "This is incorrect. Channels show where the agent is available."
    },
    {
     "id": "d",
-    "text": "D. Environment switching",
-    "explanation": "Environment switching is not relevant to the task of expanding the functionality of a flow to save form responses to an Excel spreadsheet. This capability is used for managing different environments within the Power Platform."
+    "text": "A satisfaction score from real users",
+    "explanation": "This is incorrect. Evaluations run before deployment, so they do not use feedback from real users."
    }
   ],
   "correct": [
-   "b"
+   "a"
   ],
-  "explanation": "Correct Answer: B. Enhance existing flows.\n\nWhy correct: Copilot can refine or expand existing flows by adding new steps based on user intent.\n\nWhy others are wrong:\n\n<strong>A. Create new flows:</strong> Creating a new flow is unnecessary because an existing flow already handles the form submission and email. The requirement is to add another action to that existing flow.\n\n<strong>C. Notifications and alerts:</strong> This capability is focused on sending notifications or alerts when specific events or conditions occur. The requirement here is to save form responses to an Excel spreadsheet, not to send a notification.\n\n<strong>D. Environment switching:</strong> Environment switching is used to manage or move between different Power Platform environments, such as Development, Test, and Production. It does not help add an Excel action to an existing flow.",
+  "explanation": "Evaluation results show an overall pass rate, a per-case breakdown and a side-by-side version comparison. The comparison validates that a change improved quality without introducing regressions. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q178.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -6358,8 +6373,8 @@
   "options": [
    {
     "id": "a",
-    "text": "Common data service (Dataverse)",
-    "explanation": "This option is incorrect. Common Data Service (Dataverse) is a cloud-based data storage and management service provided by Microsoft. It is not specifically designed for accessing on-premises data stored in Microsoft SQL Server within an office building. Therefore, it is not the appropriate choice for data access in this scenario."
+    "text": "Microsoft Dataverse",
+    "explanation": "This option is incorrect. Microsoft Dataverse is a cloud-based data storage and management service provided by Microsoft. It is not specifically designed for accessing on-premises data stored in Microsoft SQL Server within an office building. Therefore, it is not the appropriate choice for data access in this scenario."
    },
    {
     "id": "b",
@@ -6369,7 +6384,7 @@
    {
     "id": "c",
     "text": "Data gateway",
-    "explanation": "Data gateway is the correct choice for accessing on-premises data sources, such as Microsoft SQL Server, from cloud-based applications like canvas apps. A Data Gateway acts as a bridge between your on-premises SQL Server and cloud-based applications like Power Apps. It securely transfers data between your local database and the Power Platform, ensuring seamless connectivity. Power Platform provides a Microsoft SQL Server connector, which can access both cloud-hosted and on-premises SQL Servers Key Points for PL-900 Exam Data Gateway = secure access to on-premises data. Required for SQL Server, SharePoint, and other local sources. Cloud-based sources (like Azure SQL) do not require a gateway. Focus"
+    "explanation": "Data gateway is the correct choice for accessing on-premises data sources, such as Microsoft SQL Server, from cloud-based applications like canvas apps. A Data Gateway acts as a bridge between your on-premises SQL Server and cloud-based applications like Power Apps. It securely transfers data between your local database and the Power Platform, ensuring seamless connectivity. Power Platform provides a Microsoft SQL Server connector, which can access both cloud-hosted and on-premises SQL Servers Key Points for PL-900 Exam Data Gateway = secure access to on-premises data. Required for SQL Server, SharePoint, and other local sources. Cloud-based sources (like Azure SQL) do not require a gateway."
    }
   ],
   "correct": [
@@ -6419,39 +6434,34 @@
  {
   "id": "q202",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "The maintenance department wants a Power Apps application that includes a flow for field technicians: when a technician needs a part, the mobile app should walk them through searching for and ordering it for delivery.<br><br>What type of flow fits this?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "The team building an agent is in the first stage of the development process.<br><br>Which practice does this stage recommend for measuring success later?",
   "options": [
    {
     "id": "a",
-    "text": "Automated",
-    "explanation": "This option is incorrect. An Automated flow is triggered by an event or a condition and runs without any manual intervention. In this scenario, where the technicians need to search for and order a part, an Automated flow may not be suitable as it does not involve manual interaction."
+    "text": "Wait for complaints, then decide what to measure",
+    "explanation": "This is incorrect. Success metrics are defined at the start."
    },
    {
     "id": "b",
-    "text": "Instant",
-    "explanation": "This option is incorrect. An Instant flow is triggered manually by a user and runs immediately. While this type of flow allows for manual initiation, it may not be the best choice for guiding field technicians in searching for and ordering parts as it requires manual intervention for each execution."
+    "text": "Skip metrics, because users will tell the team if the agent works",
+    "explanation": "This is incorrect. Without metrics there is nothing to compare the results with."
    },
    {
     "id": "c",
-    "text": "Schedule",
-    "explanation": "This option is incorrect. A Schedule flow is triggered at specific times or intervals. This type of flow is not ideal for the scenario described, where field technicians need immediate guidance in searching for and ordering parts."
+    "text": "Define success metrics, such as resolution rate or time savings, and establish a baseline before deployment",
+    "explanation": "Correct. The envision and design stage defines how success is measured and establishes a baseline."
    },
    {
     "id": "d",
-    "text": "Desktop",
-    "explanation": "This option is incorrect. A Desktop flow is designed to automate tasks on a desktop computer. It is not suitable for guiding field technicians on a mobile app for searching and ordering parts."
-   },
-   {
-    "id": "e",
-    "text": "Business Process Flow",
-    "explanation": "A Business Process Flow is a type of flow that guides users through a set of steps or stages to complete a specific business process. In this scenario, where field technicians need to follow a process to search for and order parts, a Business Process Flow would be the most appropriate choice to guide them through the required steps."
+    "text": "Measure only after the agent is retired",
+    "explanation": "This is incorrect. Measuring has to continue while the agent is in use."
    }
   ],
   "correct": [
-   "e"
+   "c"
   ],
-  "explanation": "The correct answer is Business Process Flow. Reason: A mobile app should take technicians through the step-by-step process of checking if the part is in stock and ordering it for delivery. This type of flow is Business process flow. A Business Process Flow (BPF) provides a structured, step-by-step guide for users to follow a predefined sequence of tasks or stages. In this scenario, where field technicians need guidance in searching for and ordering parts, a BPF ensures consistency and efficiency in the workflow. Power Automate provides five types of flows: Automated: This cloud flow type is triggered by an event, like when an email comes from your manager. Instant: This cloud flow type is triggered manually, like when you push a button. Schedule:  This cloud flow type is triggered on a schedule, like sending a report of every working data at 8 a.m. Desktop: This flow type automates processes on your desktop. Business process flow: This flow type guides users step-by-step through the business process.\n\nAdvantages of Using Business Process Flows: Guided Workflow: Business process flows provide step-by-step guidance to users, ensuring that they follow a predefined sequence of actions or tasks. Consistency: They promote consistency in how various team members or departments handle specific processes, reducing errors and variations. Efficiency: Business process flows streamline workflows, leading to faster task completion and reduced manual effort. Visibility: They offer visibility into the progress of a process, allowing managers and stakeholders to track and monitor each stage. Training and Onboarding: Business process flows can serve as training tools for new employees, helping them learn how to perform tasks correctly. Automation: They can be integrated with automation tools, triggering actions or notifications at specific points in the process. Collaboration: Business process flows often involve multiple users or departments collaborating on a task, making them useful for cross-functional processes. Exam Success Strategy: To succeed in the PL-900 exam, it's crucial to understand that it doesn't primarily measure your expertise in complex tasks like app development, workflow automation, dashboard design, or chatbot creation. Instead, the key to passing lies in your solid grasp of the fundamental concepts, functionalities, capabilities, and dos and don'ts within the Power Platform ecosystem. For the PL-900 exam, focus on: Understanding the five flow types in Power Automate. How Business Process Flows improve structured workflows. Best practices for designing business process automation. References: <a href=\"https://learn.microsoft.com/en-us/power-automate/business-process-flows-overview\" target=\"_blank\" rel=\"noopener noreferrer\">Business process flows overview - Power Automate | Microsoft Learn</a>",
+  "explanation": "The envision and design stage answers four questions, including how success will be measured. Makers define metrics that show the agent delivers value, such as resolution rate, deflection rate, user satisfaction or time savings, and establish a baseline before deployment. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q202.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -6490,39 +6500,34 @@
  {
   "id": "q204",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "During an app review at Northwind Traders, your manager stresses how important it is to understand Copilot controls, and asks: what's the correct definition of Copilot controls in Power Apps?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A company publishes its Copilot Studio agent to the Microsoft Teams channel.<br><br>How can employees reach the agent?",
   "options": [
    {
     "id": "a",
-    "text": "a) A set of image editing tools for customizing user profile photos",
-    "explanation": "Image editing tools for customizing user profile photos are not related to Copilot controls in Power Apps. Copilot controls are focused on providing intelligent assistance within the app."
+    "text": "Only through a public website",
+    "explanation": "This is incorrect. A website is a separate channel."
    },
    {
     "id": "b",
-    "text": "b) Pre-built navigation tabs for switching between screens",
-    "explanation": "Pre-built navigation tabs for switching between screens do not fall under the definition of Copilot controls in Power Apps. Copilot controls are more about providing intelligent assistants within the app."
+    "text": "As a bot in Teams, through a direct message or by adding it to team channels",
+    "explanation": "Correct. In Teams the agent appears as a bot, available through direct message or added to team channels."
    },
    {
     "id": "c",
-    "text": "c) Intelligent assistants embedded in your app that respond to user queries in daily use language",
-    "explanation": "Copilot controls in Power Apps are indeed intelligent assistants embedded in your app that respond to user queries in daily use language. They help users interact with the app more effectively and efficiently. <a href=\"https://learn.microsoft.com/en-us/training/modules/build-canvas-app/8-describe-capabilities-copilot-controls\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the capabilities of Copilot controls - Training | Microsoft Learn</a> Key Benefits of Copilot Controls Enhanced usability - Users interact naturally with apps. Boosted productivity - Reduces manual navigation by providing instant answers. Mobile-friendly - Conversational input is easier than navigating complex menus on small screens. AI-powered responses - Leverages connected data sources for intelligent output. Exam Tip for PL-900 Copilot controls = conversational AI in Power Apps. They do not handle image editing, navigation tabs, graphical templates, or data storage. Focus on how Copilot controls improve productivity and usability by enabling natural language interaction. Copilot Studio is not part of the Pl900 however the uses of copilot in power apps, power automate and power pages are key to exam."
+    "text": "Only by email",
+    "explanation": "This is incorrect. The Teams channel is a chat experience."
    },
    {
     "id": "d",
-    "text": "d) Graphical templates used to design the app layout",
-    "explanation": "Graphical templates used to design the app layout are not the same as Copilot controls in Power Apps. Copilot controls are more about providing intelligent assistance and responding to user queries."
-   },
-   {
-    "id": "e",
-    "text": "e) Controls used to store and retrieve large datasets from SQL Server",
-    "explanation": "Controls used to store and retrieve large datasets from SQL Server are not categorized as Copilot controls in Power Apps. Copilot controls are focused on providing intelligent assistance within the app, not data storage and retrieval."
+    "text": "Only from the Power Platform admin center",
+    "explanation": "This is incorrect. The admin center is for administrators and not the place where employees chat with the agent."
    }
   ],
   "correct": [
-   "c"
+   "b"
   ],
-  "explanation": "Copilot controls allow users to interact with your app using conversational input - like typing or speaking questions - and receive AI-generated responses based on connected data sources. They’re especially useful for boosting productivity and improving usability on mobile devices. Why the others are wrong: a): Image editing is unrelated to Copilot controls. b): Navigation tabs are separate UI components, not Copilot features. d): Graphical templates help design layout but don’t provide conversational AI. e): Data storage and retrieval is managed by data connectors, not Copilot controls.",
+  "explanation": "A single agent can be published to several channels at once. In the Microsoft Teams channel the agent appears as a bot, and employees reach it through a direct message or when it is added to team channels. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q204.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -6874,28 +6879,28 @@
   "id": "q216",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A colleague built a model-driven app on Dataverse to track computer hardware assets and their prices, and worries users might enter wrong values into fields, say, the wrong cost center, when creating a record.<br><br>How could that be prevented?",
+  "text": "A company wants to validate the cost centre entered in a Dataverse form and display an error message when the value does not meet predefined business conditions. The solution must not require custom code.<br><br>Which feature should the company use?",
   "options": [
    {
     "id": "a",
-    "text": "Use Power Automate to validate that the field value matches what the table is expecting.",
-    "explanation": "This option is incorrect. Using Power Automate to validate field values may help ensure that the data entered matches the expected format or criteria, but it may not specifically address the concern of preventing incorrect values, such as the wrong cost center, from being entered by users."
+    "text": "Use Power Automate to check the value after the record is saved.",
+    "explanation": "This is incorrect. A cloud flow runs after the record is saved. It is not the no-code feature that checks the value on the form and shows an error message while the user is entering data."
    },
    {
     "id": "b",
-    "text": "Use Business Rules to automatically validate the cost centre for the currently -logged-in user.",
-    "explanation": "Using Business Rules in a model-driven app allows for automatic validation of data based on predefined conditions and actions. By setting up a Business Rule to validate the cost center for the currently logged-in user, you can prevent incorrect values from being entered and ensure data accuracy."
+    "text": "Use business rules.",
+    "explanation": "Correct. Business rules apply logic and validations without writing code, and they can validate data and show an error message when a value does not meet the conditions."
    },
    {
     "id": "c",
-    "text": "Use a Canvas App instead of a Model-driven app.",
-    "explanation": "This option is incorrect. Using a Canvas App instead of a Model-driven app does not directly address the issue of preventing incorrect values from being entered into fields. While Canvas Apps offer flexibility in design and user interface, they do not provide the same level of data validation and automation features as Business Rules in a model-driven app."
+    "text": "Use a canvas app instead of a model-driven app.",
+    "explanation": "This is incorrect. Changing the app type does not by itself validate values. The validation rule still has to be defined, and business rules are the no-code feature for it."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "<strong>Business Rules and Data Validation</strong>\n\n<strong>Correct Approach</strong>\n\nThe correct answer is to use Business Rules to automatically validate the cost centre for the currently logged-in user.\n\n1​. Use Business Rules: Business rules can be used to automate tasks and enforce business logic. For example, you can create a business rule that: * Checks the Cost Centre field. * Validates whether the entered value is correct. * Prevents the record from being saved if the value is invalid.\n\n2​. Use Data Validation Rules: Data validation rules can be used to restrict the values that users can enter into a field. For example: * Allow only numbers in the Cost Centre field. * Prevent users from entering invalid data. * Ensure that the entered value follows the required format.\n\n3​. Educate Users: Users should understand how to use the application correctly. This includes explaining: * The required data format. * The validation rules in place. * The business rules that control the data. * What to do when an invalid value is entered.\n\n<strong>Additional Tips</strong>\n\n* Use clear and concise labels for all fields. * Make sure field sizes are appropriate for the data being collected. * Use a consistent format across all fields. * Consider using color coding to highlight incorrect or invalid values.\n\n<strong>PL-900 Exam Focus</strong>\n\n* Business Rules - Enforce business logic and automatically validate or control data. * Data Validation - Restrict what users can enter into fields. * User Education - Helps users understand and follow the rules correctly.",
+  "explanation": "Business rules let makers apply logic and validations to a table without writing code or creating plug-ins. By combining conditions and actions, a business rule can validate data and show an error message when the value entered does not meet the predefined conditions, so the wrong cost centre is caught as the user fills in the form. Business rules defined for a table apply to model-driven apps, and to canvas apps that use the table, although not every action is available in canvas apps. References: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-create-business-rule\" target=\"_blank\" rel=\"noopener noreferrer\">Create a business rule for a table - Power Apps | Microsoft Learn</a>",
   "testSet": 9
  },
  {
@@ -7348,36 +7353,35 @@
  },
  {
   "id": "q231",
-  "type": "multi",
-  "section": "Demonstrate the capabilities of Power Automate",
-  "text": "You need a Power Automate flow that lets managers approve or deny vacation requests.<br><br>Which TWO flow types would work for this? (Each answer is a complete solution on its own.)",
+  "type": "single",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "An agent reads submitted expense reports, checks the line items against policy rules, approves or escalates them based on thresholds and updates the accounting system. Nobody starts the work for each report.<br><br>What kind of agent is this?",
   "options": [
    {
     "id": "a",
-    "text": "Business process flow",
-    "explanation": "Business process flow is the correct choice for creating a Power Automate flow to allow managers to approve or deny vacation requests. It provides a guided user interface to lead users through a defined process, making it ideal for approval workflows like this."
+    "text": "An autonomous agent",
+    "explanation": "Correct. Autonomous agents act on their own on a schedule or trigger, such as processing expense reports without a person starting each action."
    },
    {
     "id": "b",
-    "text": "Cloud Flow",
-    "explanation": "Cloud Flow is the correct choice for creating a Power Automate flow to allow managers to approve or deny vacation requests. Cloud flows are automated workflows that can integrate with various cloud-based services, making them suitable for handling approval processes. Easy Memory Aid Think of flows as how work gets done: Cloud Flows - automation in the cloud (auto, manual, scheduled). Business Process Flows - structured stages for consistency. Desktop Flows - robotic automation for legacy apps. Templates - prebuilt examples to get started."
+    "text": "A conversational agent",
+    "explanation": "This is incorrect. A conversational agent responds when a user asks or makes a request."
    },
    {
     "id": "c",
-    "text": "Instant Flow",
-    "explanation": "This option is incorrect.  Instant Flow is not the correct choice for creating a Power Automate flow to allow managers to approve or deny vacation requests. Instant flows are triggered manually by users and are not suitable for automated approval workflows."
+    "text": "A test set",
+    "explanation": "This is incorrect. A test set is a collection of test cases used for evaluation."
    },
    {
     "id": "d",
-    "text": "Scheduled Flow",
-    "explanation": "This option is incorrect.  Scheduled Flow is not the correct choice for creating a Power Automate flow to allow managers to approve or deny vacation requests. Scheduled flows are triggered at specific times or intervals and are not designed for interactive approval processes like vacation request approvals."
+    "text": "A knowledge source",
+    "explanation": "This is incorrect. A knowledge source supplies content for answers and is not a kind of agent."
    }
   ],
   "correct": [
-   "a",
-   "b"
+   "a"
   ],
-  "explanation": "Business process flows can be used to allow managers to approve or deny vacation requests. Cloud flows can be used to allow managers to approve or deny vacation requests. Desktop flows are used for robotic process automation (RPA). Flow templates are templates, not real flows. Why these two? Business process flows ensure every request follows the same stages and prompts the manager for approval or rejection at the right step. Automated (cloud) flows can watch for new or updated vacation-request records and send out approval cards (via email or Teams) automatically, then update the request based on the manager’s response. Exam Tip: For any approval scenario, pair a business process flow (to enforce the stages and UI guidance) with an automated cloud flow (to handle notifications and update records without manual intervention). References: <a href=\"https://learn.microsoft.com/power-automate/flow-types\" target=\"_blank\" rel=\"noopener noreferrer\">Overview of the types of flows in Power Automate(contains video) - Power Automate | Microsoft Learn</a>",
+  "explanation": "Autonomous agents take action proactively, without a person initiating each action. Invoice and expense processing is a typical use case: the agent reads the reports, validates the line items against policy rules, approves or escalates based on thresholds, and updates the accounting systems. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-use-cases-agents\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for agents - Training | Microsoft Learn</a><img src=\"images/kp-q231.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -9287,34 +9291,34 @@
  {
   "id": "q292",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "As an app maker at CrystalWave Media building a helpdesk-ticket app for IT, your manager Ms. Thompson asks: which of these is NOT actually a feature of Dataverse?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "Which trigger lets an agent call an agent flow on demand?",
   "options": [
    {
     "id": "a",
-    "text": "a) Rich metadata",
-    "explanation": "Rich metadata is a feature of Dataverse that allows users to define and store rich metadata for tables, columns, and other data elements within the platform. It helps in organizing and describing data effectively."
+    "text": "The \"Run a flow from Copilot\" trigger",
+    "explanation": "Correct. Agent flows are triggered on demand by the agent with the \"Run a flow from Copilot\" trigger."
    },
    {
     "id": "b",
-    "text": "b) Column-level encryption",
-    "explanation": "Column-level encryption is a feature of Dataverse that provides enhanced security by allowing users to encrypt specific columns within tables to protect sensitive data. It ensures that only authorized users can access and view encrypted data."
+    "text": "A satisfaction survey",
+    "explanation": "This is incorrect. A survey collects ratings from users."
    },
    {
     "id": "c",
-    "text": "c) Low-code development",
-    "explanation": "Low-code development is a feature of Dataverse that enables users to build custom business applications with minimal coding requirements. It allows users to create apps, automate workflows, and analyze data without extensive programming knowledge."
+    "text": "The Active Users page",
+    "explanation": "This is incorrect. An analytics page reports usage and does not start flows."
    },
    {
     "id": "d",
-    "text": "d) Automatic table creation",
-    "explanation": "Automatic table creation is NOT a feature of Dataverse. In Dataverse, users need to manually create tables to store data and define the schema based on their specific requirements. Automatic table creation is not a functionality provided by Dataverse."
+    "text": "A knowledge source",
+    "explanation": "This is incorrect. A knowledge source supplies content for answers."
    }
   ],
   "correct": [
-   "d"
+   "a"
   ],
-  "explanation": "Understanding the features of Dataverse in terms of Data Storage, Security, Development is very important for PL900 exam.",
+  "explanation": "Agent flows are triggered on demand by the agent using the \"Run a flow from Copilot\" trigger. They can also be started by Power Platform events, by manual invocation, or on a schedule. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-agent-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe agent flows - Training | Microsoft Learn</a><img src=\"images/kp-q292.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -9501,33 +9505,33 @@
   "id": "q299",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "A Power Platform administrator blocks a connector with a DLP policy.<br><br>What happens to a Copilot Studio agent that uses that connector as a tool or knowledge source?",
+  "text": "An administrator blocks a connector that an MCP server used by an agent relies on.<br><br>What happens?",
   "options": [
    {
     "id": "a",
-    "text": "The agent keeps using it, because DLP policies do not apply to agents",
-    "explanation": "This is incorrect. Power Platform DLP policies apply to Copilot Studio agents."
+    "text": "The agent keeps using the MCP server, because MCP servers are exempt from DLP",
+    "explanation": "This is incorrect. MCP connections use connectors, so DLP policies apply to them."
    },
    {
     "id": "b",
-    "text": "The agent can no longer use it",
-    "explanation": "Correct. If a connector is blocked by a DLP policy, agents cannot use it as a tool or knowledge source."
+    "text": "The MCP server switches to another connector on its own",
+    "explanation": "This is incorrect. Nothing replaces the blocked connector automatically."
    },
    {
     "id": "c",
-    "text": "The agent can use it only to read data",
-    "explanation": "This is incorrect. A blocked connector cannot be used, not even for reading."
+    "text": "The agent can use the MCP server only to read data",
+    "explanation": "This is incorrect. A blocked connector cannot be used at all."
    },
    {
     "id": "d",
-    "text": "The connector is replaced automatically by an MCP server",
-    "explanation": "This is incorrect. Nothing replaces the blocked connector automatically."
+    "text": "The agent cannot use the tools of that MCP server",
+    "explanation": "Correct. If an administrator blocks a connector that an MCP server relies on, the agent cannot use that server's tools."
    }
   ],
   "correct": [
-   "b"
+   "d"
   ],
-  "explanation": "Copilot Studio inherits the governance of the Power Platform environment. DLP policies apply to agents, so a connector blocked by a DLP policy cannot be used by an agent as a tool or knowledge source. MCP server connections use connectors too, so they follow the same rule. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-knowledge-tools\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how knowledge, tools, and MCP servers extend agent capabilities - Training | Microsoft Learn</a><img src=\"images/kp-q299.png\" alt=\"Reference diagram\">",
+  "explanation": "MCP server connections use Power Platform connectors for their underlying connectivity, so they are subject to DLP policies. If an administrator blocks a connector that an MCP server relies on, the agent cannot use the tools of that server. This keeps MCP-connected agents within the same governance boundaries as other integrations. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-knowledge-tools\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how knowledge, tools, and MCP servers extend agent capabilities - Training | Microsoft Learn</a><img src=\"images/kp-q299.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -12475,7 +12479,7 @@
    {
     "id": "d",
     "text": "Controls",
-    "explanation": "Controls in Power Automate refer to various actions, triggers, and connectors used to build the flow. While controls are essential components of a flow, they do not specifically handle the scenario where human approval is needed before progressing further."
+    "explanation": "Controls in Power Automate are actions that manage the flow's logic and execution path, such as Condition, Switch, Apply to each and Do until. While controls are essential components of a flow, they do not specifically handle the scenario where human approval is needed before progressing further."
    }
   ],
   "correct": [
@@ -12717,34 +12721,34 @@
  {
   "id": "q400",
   "type": "single",
-  "section": "Manage the Microsoft Power Platform environment",
-  "text": "Azman needs to check the capacity usage of a Dataverse environment and free up storage space if possible.<br><br>Where in the Power Platform admin center would he do this?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "An agent monitors inventory levels, tracks supplier delivery confirmations, identifies shortfalls and starts a reorder workflow before stock runs out.<br><br>What kind of agent is this?",
   "options": [
    {
     "id": "a",
-    "text": "Database Capacity",
-    "explanation": "This is incorrect option. The option \"Database Capacity\" does not directly refer to the capacity of the Dataverse environment in the Power Platform Admin Center. It may provide information about database-related metrics but does not specifically address the storage capacity of the environment."
+    "text": "A conversational agent",
+    "explanation": "This is incorrect. A conversational agent responds when a user asks something."
    },
    {
     "id": "b",
-    "text": "Resources - Capacity",
-    "explanation": "This is incorrect option. The option \"Resources - Capacity\" does not directly lead to the capacity check or storage space management of the Dataverse environment in the Power Platform Admin Center. It may provide information about various resources and their capacities but does not specifically address the Dataverse environment's storage capacity."
+    "text": "An autonomous agent",
+    "explanation": "Correct. Supply chain monitoring is a typical autonomous use case: the agent watches the data and acts without a person starting each step."
    },
    {
     "id": "c",
-    "text": "Select Environment - Resources - Capacity",
-    "explanation": "Selecting \"Environment - Resources - Capacity\" in the Power Platform Admin Center allows Azman to check the capacity of the Dataverse environment and manage storage space. This option provides direct access to the necessary tools and information to monitor and optimize storage usage within the environment."
+    "text": "A test set",
+    "explanation": "This is incorrect. A test set is a collection of test cases used for evaluation."
    },
    {
     "id": "d",
-    "text": "Dataverse Storage",
-    "explanation": "This is incorrect option. The option \"Dataverse Storage\" may seem relevant to checking the capacity of the Dataverse environment and freeing up storage space, but it does not provide a direct path to access these features in the Power Platform Admin Center. It may offer insights into storage-related metrics but does not offer specific tools for capacity management."
+    "text": "A knowledge source",
+    "explanation": "This is incorrect. A knowledge source supplies content for answers."
    }
   ],
   "correct": [
-   "c"
+   "b"
   ],
-  "explanation": "To check and manage storage capacity in Dataverse, follow these steps in the Power Platform Admin Center: Go to the Power Platform Admin Center. Select the Environment you want to review. In the lefthand menu, choose Resources. Click on Capacity. Free up space by identifying unused tables, removing unnecessary records, or optimizing data storage settings. Why others are wrong: Database Capacity = Database storage is just one part of capacity management. The full breakdown is found under \"Resources - Capacity.\" Resources - Capacity = While this is close, selecting the Environment first ensures you're viewing the correct details. Dataverse Storage = No direct section named \"Dataverse Storage\" exists in the Admin Center; instead, storage details are shown under Capacity.",
+  "explanation": "Autonomous agents act proactively. In supply chain monitoring they monitor inventory levels, track supplier delivery confirmations, identify shortfalls and trigger reorder workflows before stock runs out. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-use-cases-agents\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for agents - Training | Microsoft Learn</a><img src=\"images/kp-q400.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -13099,7 +13103,7 @@
    {
     "id": "a",
     "text": "A. Power Apps, Microsoft Copilot Studio, and Dataverse",
-    "explanation": "Power Apps can create the public portal, and Dataverse can securely store the service requests, but Microsoft Copilot Studio - while a real, valid Power Platform tool for building conversational AI agents - doesn't provide workflow automation. This combination is missing a tool for triggering the location-based assignment workflow."
+    "explanation": "Power Apps is better suited to internal apps than to a public portal, and Dataverse can securely store the service requests, but Microsoft Copilot Studio - while a real, valid Power Platform tool for building conversational AI agents - doesn't provide workflow automation. This combination is missing a tool for triggering the location-based assignment workflow."
    },
    {
     "id": "b",
@@ -13828,29 +13832,34 @@
  {
   "id": "q434",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A field technician using a canvas app built in Power Apps needs to quickly check a service request's status while on site, without digging through multiple screens.<br><br>Instead, they simply type \"What is the status of the current service request?\" and get a real-time answer straight from the app's connected data source.<br><br>Which Power Apps capability does this demonstrate?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "Where are Copilot Studio agent data and conversation logs stored by default?",
   "options": [
    {
     "id": "a",
-    "text": "A. Power Automate workflows",
-    "explanation": "Power Automate workflows are used to automate repetitive tasks and integrate different applications and services. While they can be used to trigger actions based on specific events, they are not directly related to providing real-time updates within a canvas app in response to user input."
+    "text": "In the geographic region of the environment where the agent was created",
+    "explanation": "Correct. Copilot Studio follows the Power Platform geographic data residency model, so data is stored in the region of the environment by default."
    },
    {
     "id": "b",
-    "text": "B. Copilot controls in Power Apps",
-    "explanation": "Copilot controls in Power Apps are designed to provide intelligent suggestions and guidance to users as they build apps. In this scenario, Copilot controls can interpret the user's input and fetch real-time data from the connected data source to quickly provide the status of the current service request without the need for manual navigation."
+    "text": "In a shared global datacenter chosen at random",
+    "explanation": "This is incorrect. Data is associated with the region of the environment."
    },
    {
     "id": "c",
-    "text": "C. System views in modeldriven apps",
-    "explanation": "System views in model-driven apps are used to display filtered lists of records based on predefined criteria. While they can help organize and present data within the app, they do not offer the real-time interaction and immediate updates that are required in this situation."
+    "text": "On the maker's own computer",
+    "explanation": "This is incorrect. Copilot Studio is a cloud service and stores data in the cloud."
+   },
+   {
+    "id": "d",
+    "text": "In the Microsoft 365 admin center",
+    "explanation": "This is incorrect. The admin center is a management portal and not where agent data is stored."
    }
   ],
   "correct": [
-   "b"
+   "a"
   ],
-  "explanation": "Copilot controls in Power Apps bring AI-powered capabilities directly into canvas apps, enabling users to interact with app data through natural language inputs. These controls are designed to enhance productivity by simplifying data exploration and automating responses to user queries. In this learning unit, you explore how Copilot controls work, their practical applications, and how they can be customized to fit your app’s needs. What are Copilot controls? Think of Copilot controls act as intelligent assistants embedded within your app. They allow users to ask questions or perform actions using conversational language, making it easier to access insights and interact with data without needing complex navigation or manual input. Boost productivity: Copilot controls streamline workflows by providing AI-generated answers to questions about app data. For example, a user might ask, \"What are the top-selling products this month?\" and receive an immediate response based on the app’s connected data source. Optimize for mobile users: These controls are valuable for mobile users who need quick access to information. Instead of navigating through multiple screens, users can type or speak their query and get instant results. Example: A field technician using a mobile app could ask, \"What is the status of the current service request?\" and receive real-time updates without searching manually. <a href=\"https://learn.microsoft.com/en-us/training/modules/build-canvas-app/8-describe-capabilities-copilot-controls\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the capabilities of Copilot controls - Training | Microsoft Learn</a>",
+  "explanation": "Copilot Studio follows the Power Platform geographic data residency model. An environment is associated with a specific geographic region, and agent data and conversation logs are stored within that region by default. Some AI features that need extra compute may require data movement, and administrators can control this in the Power Platform admin center. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q434.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -14693,34 +14702,34 @@
  {
   "id": "q461",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "In a Power Apps canvas app, which menu lets you add new components, text boxes, input fields, media controls, to the app screen?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A maker wants one agent to answer questions from both the internal IT policies on a SharePoint site and a public Microsoft troubleshooting website.<br><br>What can the maker do?",
   "options": [
    {
     "id": "a",
-    "text": "Home Menu",
-    "explanation": "This option is incorrect. The Home Menu in Canvas Apps typically contains options related to the overall layout and design of the app, such as themes, backgrounds, and app settings. It does not provide options for adding new components like text, input, or media controls."
+    "text": "Create two separate agents and ask users to choose",
+    "explanation": "This is incorrect. One agent can use more than one knowledge source."
    },
    {
     "id": "b",
-    "text": "Insert Menu",
-    "explanation": "The Insert Menu in Canvas Apps is where you can find options to add new components such as text, input, and media controls to your app. This menu is specifically designed for inserting new elements into the app canvas, making it the correct choice for adding new components."
+    "text": "Use only one knowledge source, because an agent cannot have several",
+    "explanation": "This is incorrect. Several knowledge sources can be combined in the same agent."
    },
    {
     "id": "c",
-    "text": "View Menu",
-    "explanation": "This option is incorrect. The View Menu in Canvas Apps usually contains options related to the display and navigation of the app, such as zoom settings, gridlines, and rulers. It does not offer options for adding new components like text, input, or media controls."
+    "text": "Turn the website into a channel",
+    "explanation": "This is incorrect. A channel is where users reach a published agent, not a source of content."
    },
    {
     "id": "d",
-    "text": "Action Menu",
-    "explanation": "This option is incorrect. The Action Menu in Canvas Apps typically contains options related to app functionality, such as adding actions, workflows, or automation. It does not provide options for adding new visual components like text, input, or media controls to the app canvas."
+    "text": "Add both as knowledge sources of the same agent",
+    "explanation": "Correct. Multiple knowledge sources, such as an internal SharePoint site and a public URL, can be combined."
    }
   ],
   "correct": [
-   "b"
+   "d"
   ],
-  "explanation": "Exam Tips: Know each menu's purposeFocus on what each menu (Insert, Home, View, Action) is primarily used for, this is frequently tested. Associate tasks with menusMemorize what tasks go with what menus: adding controls (Insert), formatting (Home), etc.<img src=\"images/b6-image6.png\" alt=\"Reference diagram\">",
+  "explanation": "An agent can search several knowledge sources at the same time. For example, a maker can combine an internal SharePoint site for IT policies with a public Microsoft documentation URL for common troubleshooting guides. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-knowledge-tools\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how knowledge, tools, and MCP servers extend agent capabilities - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q461.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -15243,7 +15252,7 @@
   "id": "q479",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "Your company has enabled Managed Environments to improve governance, and IT wants to restrict consumer connectors like Twitter or Gmail so organizational data can't flow into them.<br><br>In this context, what do Data policies in Managed Environments actually define?",
+  "text": "Your company has enabled Managed Environments to improve governance, and IT wants to restrict consumer connectors like X or Gmail so organizational data can't flow into them.<br><br>In this context, what do Data policies in Managed Environments actually define?",
   "options": [
    {
     "id": "a",
@@ -16089,23 +16098,23 @@
   "id": "q503",
   "type": "truefalse",
   "section": "Describe the business value of Microsoft Power Platform",
-  "text": "True or false: managed solutions must be used to distribute a Power Platform application on AppSource.",
+  "text": "True or false: to distribute a Dataverse-based Power Platform application through the Microsoft commercial marketplace (AppSource), the application components must be packaged in a managed solution.",
   "options": [
    {
     "id": "a",
     "text": "True",
-    "explanation": "True. Managed solutions are the recommended way to package and distribute Power Platform applications on AppSource. They allow developers to bundle customizations, configurations, and components into a single package that can be easily deployed and managed across different environments. Using managed solutions ensures that the application can be easily installed, updated, and uninstalled by end-users without affecting their existing data or configurations."
+    "explanation": "True. Microsoft's guidance for publishing a Power Platform app to the Microsoft commercial marketplace is to include all of the app's components in a managed solution, exported from the environment as managed, and to submit that file."
    },
    {
     "id": "b",
     "text": "False",
-    "explanation": "False. Managed solutions are actually required to distribute a Power Platform application on AppSource. Using unmanaged solutions for distribution can lead to issues with version control, deployment, and maintenance of the application. Managed solutions provide a controlled and secure way to package and distribute Power Platform applications, making them the preferred choice for AppSource distribution."
+    "explanation": "This is incorrect. For marketplace distribution, the app components are packaged in a managed solution, not an unmanaged one. This applies to packaging a Dataverse-based app for the marketplace; it is not a rule for every kind of offer."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "When publishing to AppSource = Microsoft’s marketplace for business apps, your app has to be in a managed solution format. Why? Because AppSource installations go into external environments, and Microsoft requires apps to be packaged securely. Managed solutions ensure no unwanted edits or changes can happen after import, they’re like a sealed package ready for consumption. Key Point: For AppSource, unmanaged isn’t an option. It must be managed for controlled, professional deployment.",
+  "explanation": "To distribute a Dataverse-based Power Platform application through the Microsoft commercial marketplace (AppSource), the maker creates a managed solution that includes all of the components of the app, then exports it as managed and submits it. A managed solution is a sealed package, so the components cannot be edited after import. This requirement applies to this kind of packaging and is not a rule for every kind of marketplace offer. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/developer/marketplace/create-solution-app\" target=\"_blank\" rel=\"noopener noreferrer\">Create a solution for your app - Power Platform | Microsoft Learn</a>",
   "testSet": 9
  },
  {
@@ -16117,7 +16126,7 @@
    {
     "id": "a",
     "text": "A. To manage environments, security, governance, and resources across the Power Platform",
-    "explanation": "This is the correct choice. The primary purpose of the Power Platform admin center is to manage environments, settings, and resources across all Power Platform components, including Power BI, Power Apps, Power Automate, and Copilot Studio. It allows administrators to control access, security, and configurations for these tools."
+    "explanation": "This is the correct choice. The primary purpose of the Power Platform admin center is to manage environments, settings, and resources across all Power Platform components, including Power Apps, Power Automate, and Copilot Studio. It allows administrators to control access, security, and configurations for these tools."
    },
    {
     "id": "b",
@@ -16127,13 +16136,13 @@
    {
     "id": "c",
     "text": "C. To create and manage Dataverse tables, relationships, and business rules",
-    "explanation": "The Power Platform admin center is not specifically designed for developing applications using Microsoft Dataverse. While Dataverse is a key component of the Power Platform, the admin center's main function is administrative tasks rather than development. D. To configure connectors and establish connections to external data sources"
+    "explanation": "The Power Platform admin center is not specifically designed for developing applications using Microsoft Dataverse. While Dataverse is a key component of the Power Platform, the admin center's main function is administrative tasks rather than development."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "The Power Platform admin center is the main tool for managing all Power Platform components, including Power BI, Power Apps, Power Automate, and Copilot Studio. Administrators use it to create and manage environments for development, testing, and production. It allows control over settings, such as data policies, user roles, and permissions. It helps manage resources, including licenses, capacity, and connectors. It supports security and access control, ensuring users have the right permissions and data protection is in place.\n\nLet's check why the other options are incorrect:\n\nB. To monitor application performance and usage analytics for individual apps - while administrators can view analytics in various places, monitoring app performance is not the primary purpose of the Power Platform admin center.\n\nC. To create and manage Dataverse tables, relationships, and business rules - Dataverse tables and business rules are typically managed within Power Apps and Dataverse tools, not the admin center's primary function.\n\nD. To configure connectors and establish connections to external data sources - connectors are configured when building apps and flows. The admin center may provide governance controls, but creating connections is not its primary purpose.\n\nThese distractors are useful for PL-900 because all four options sound Power-Platform-related and require understanding the distinction between administration, development, data modeling, and connectivity.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-power-platform-administration-governance/7-knowledge-check\" target=\"_blank\" rel=\"noopener noreferrer\">Module assessment - Training | Microsoft Learn</a>",
+  "explanation": "The Power Platform admin center is the main tool for managing Power Platform components, including Power Apps, Power Automate, and Copilot Studio. Administrators use it to create and manage environments for development, testing, and production. It allows control over settings, such as data policies, user roles, and permissions. It helps manage resources, including licenses, capacity, and connectors. It supports security and access control, ensuring users have the right permissions and data protection is in place.\n\nLet's check why the other options are incorrect:\n\nB. To monitor application performance and usage analytics for individual apps - while administrators can view analytics in various places, monitoring app performance is not the primary purpose of the Power Platform admin center.\n\nC. To create and manage Dataverse tables, relationships, and business rules - Dataverse tables and business rules are typically managed within Power Apps and Dataverse tools, not the admin center's primary function.\n\n\n\nThese distractors are useful for PL-900 because all four options sound Power-Platform-related and require understanding the distinction between administration, development, data modeling, and connectivity.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-power-platform-administration-governance/7-knowledge-check\" target=\"_blank\" rel=\"noopener noreferrer\">Module assessment - Training | Microsoft Learn</a>",
   "testSet": 9
  },
  {
@@ -16206,33 +16215,33 @@
   "id": "q507",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "What does the Dataverse MCP server let a Copilot Studio agent do?",
+  "text": "With topic-based orchestration, how does a Copilot Studio agent decide which topic to follow?",
   "options": [
    {
     "id": "a",
-    "text": "Replace Dataverse security roles",
-    "explanation": "This is incorrect. Security still applies; the MCP server does not replace security roles."
+    "text": "It always runs the topic that was created first",
+    "explanation": "This is incorrect. The agent matches the message to a topic."
    },
    {
     "id": "b",
-    "text": "Discover tables, read data, and create or update records in Dataverse at runtime",
-    "explanation": "Correct. The Dataverse MCP server exposes operations such as listing tables, describing a table, reading data and creating or updating records."
+    "text": "It asks a human agent to choose",
+    "explanation": "This is incorrect. The choice is made automatically."
    },
    {
     "id": "c",
-    "text": "Publish the agent to a website",
-    "explanation": "This is incorrect. Publishing to a website is done with a channel."
+    "text": "It matches the message against the trigger phrases of the configured topics with an intent recognition model",
+    "explanation": "Correct. If a match is found, the agent follows the conversation path defined for that topic."
    },
    {
     "id": "d",
-    "text": "Translate the agent into other languages",
-    "explanation": "This is incorrect. The MCP server connects the agent to Dataverse data and has nothing to do with translation."
+    "text": "It lets the AI model choose freely between knowledge, tools and topics",
+    "explanation": "This is incorrect. That describes generative orchestration."
    }
   ],
   "correct": [
-   "b"
+   "c"
   ],
-  "explanation": "Microsoft provides a first-party Dataverse MCP server. It exposes operations that the agent can use at runtime, such as listing tables, describing a table, reading data, and creating or updating records. The maker does not configure each operation: the agent decides which ones to call based on what the user asks. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-knowledge-tools\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how knowledge, tools, and MCP servers extend agent capabilities - Training | Microsoft Learn</a><img src=\"images/kp-q507.png\" alt=\"Reference diagram\">",
+  "explanation": "Copilot Studio has two orchestration approaches. With topic-based orchestration the agent matches the message against the trigger phrases of the configured topics using an intent recognition model, and follows the path of the matching topic. With generative orchestration the AI model decides at runtime. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q507.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
@@ -16382,7 +16391,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "To correctly format the date in Power Automate notifications, an Expression should be used within the flow. The formatDateTime() function allows users to define the preferred date format before sending the notification. Why others are wrong? Use a Condition = Conditions are used to evaluate logical statements but do not modify date formatting. Use the Date Time Connector = No specific \"Date Time Connector\" exists; instead, expressions within Power Automate handle date formatting. Format the date in Excel = Formatting in Excel does not guarantee the correct format when the data is retrieved in Power Automate, as it may still appear in the default system format. References: <a href=\"https://learn.microsoft.com/en-us/power-automate/date-time-values\" target=\"_blank\" rel=\"noopener noreferrer\">Customize or format date and time values in a flow - Power Automate | Microsoft Learn</a>",
+  "explanation": "To correctly format the date in Power Automate notifications, an Expression should be used within the flow. The formatDateTime() function allows users to define the preferred date format before sending the notification. Why others are wrong? Use a Condition = Conditions are used to evaluate logical statements but do not modify date formatting. Use the Date Time Connector = Power Automate provides built-in Date Time operations and expression functions to retrieve, calculate, convert and format date and time values without requiring an external service connection. The option is not the best answer here because the question asks what to use in the flow to fix the format of a date coming from Excel, and the standard approach is the formatDateTime() expression. Format the date in Excel = Formatting in Excel does not guarantee the correct format when the data is retrieved in Power Automate, as it may still appear in the default system format. References: <a href=\"https://learn.microsoft.com/en-us/power-automate/date-time-values\" target=\"_blank\" rel=\"noopener noreferrer\">Customize or format date and time values in a flow - Power Automate | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-automate/expression-cookbook\" target=\"_blank\" rel=\"noopener noreferrer\">Expression cookbook - Power Automate | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-automate/convert-time-zone\" target=\"_blank\" rel=\"noopener noreferrer\">Convert a time zone - Power Automate | Microsoft Learn</a>",
   "testSet": 9
  },
  {
@@ -16704,36 +16713,35 @@
  },
  {
   "id": "q522",
-  "type": "multi",
-  "section": "Demonstrate the capabilities of Power Automate",
-  "text": "Employees at a company use Power Automate for personal productivity, and often overwrite their flows while editing definitions, with no way to undo changes after saving.<br><br>Which TWO options would let them preserve or revert a flow to its current state?",
+  "type": "single",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "An agent flow must write data to an external system such as Salesforce.<br><br>What can the flow use to do this?",
   "options": [
    {
     "id": "a",
-    "text": "a) Export",
-    "explanation": "Exporting a flow allows users to save a copy of the current state of the flow. This copy can be used to revert back to the original state if any changes are made or to preserve the flow for future use."
+    "text": "Only Dataverse tables",
+    "explanation": "This is incorrect. Flows are not limited to Dataverse."
    },
    {
     "id": "b",
-    "text": "b) Rename",
-    "explanation": "Renaming a flow does not directly allow users to preserve or revert a flow to its current state. It simply changes the name of the flow but does not create a backup or version history."
+    "text": "Only SharePoint lists",
+    "explanation": "This is incorrect. Flows are not limited to SharePoint."
    },
    {
     "id": "c",
-    "text": "c) Save As",
-    "explanation": "Saving a flow as a new version using the \"Save As\" option creates a duplicate of the current flow, preserving the original state. This allows users to make changes to the duplicate without affecting the original flow and provides a way to revert back if needed."
+    "text": "Power Platform connectors",
+    "explanation": "Correct. Agent flows can call Power Platform connectors to read from or write to external systems."
    },
    {
     "id": "d",
-    "text": "d) Share",
-    "explanation": "Sharing a flow with others does not inherently provide a way to preserve or revert a flow to its current state. Sharing allows collaboration and access control but does not offer a versioning or backup mechanism for reverting changes."
+    "text": "Manual copying by a person",
+    "explanation": "This is incorrect. The flow automates the step; no manual copying is needed."
    }
   ],
   "correct": [
-   "a",
    "c"
   ],
-  "explanation": "The two correct options are:\n\n<strong>a) Export:</strong> Exporting a flow creates a package (.zip) that can be imported later. This acts as a backup, so users can restore the flow to its previous state if needed.\n\n<strong>c) Save As:</strong> Creates a copy of the existing flow under a new name. This allows users to keep the original intact while experimenting with changes in the duplicate.\n\nWhy Not the Others:\n\n<strong>b) Rename:</strong> Only changes the name of the flow; does not preserve or revert its state.\n\n<strong>d) Share:</strong> Grants access to other users but does not create a backup or version to revert to.",
+  "explanation": "Agent flows can call any of the Power Platform connectors, more than 1,800 of them, to read from or write to external systems. A flow can also use Power Fx expressions and approval gates. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-agent-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe agent flows - Training | Microsoft Learn</a><img src=\"images/kp-q522.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -16799,7 +16807,7 @@
   "correct": [
    "d"
   ],
-  "explanation": "Dynamics 365 admin center (a) - Deprecated; Dynamics 365 management is now handled through the Power Platform admin center, but not for user creation or license assignment. Power Apps admin center (b) - Also retired; replaced by the Power Platform admin center. Power Platform admin center (c) - Used for managing environments, data policies, analytics, and resources but not for creating users or assigning licenses. Microsoft 365 admin center (d) - The correct place to create new users and assign licenses (including Power Platform, Dynamics 365, and Microsoft 365 licenses).",
+  "explanation": "The Microsoft 365 admin center allows administrators to create user accounts and assign Microsoft Power Platform licenses. The Power Platform admin center is used to manage environments, security, governance, capacity and other platform settings. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/create-users\" target=\"_blank\" rel=\"noopener noreferrer\">Create users - Power Platform | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/admin-documentation\" target=\"_blank\" rel=\"noopener noreferrer\">Power Platform admin center - Power Platform | Microsoft Learn</a>",
   "testSet": 9
  },
  {
@@ -16991,48 +16999,35 @@
  },
  {
   "id": "q531",
-  "type": "multi",
-  "section": "Demonstrate the capabilities of Power Automate",
-  "text": "Which of these are recommended best practices when using Record with Copilot to build desktop flows? (Select all that apply)",
+  "type": "single",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "An agent has been deployed.<br><br>Which practice helps users start using it?",
   "options": [
    {
     "id": "a",
-    "text": "A. Plan your process by outlining the steps before recording",
-    "explanation": "Planning your process by outlining the steps before recording helps ensure that you have a clear understanding of the workflow you want to automate. This can prevent unnecessary mistakes and streamline the recording process with Copilot."
+    "text": "Tell users what the agent can help with and how to access it",
+    "explanation": "Correct. Communicating what the agent can do and how to reach it is a recommended deployment practice."
    },
    {
     "id": "b",
-    "text": "B. Be precise and avoid skipping steps while narrating",
-    "explanation": "Being precise and avoiding skipping steps while narrating the desktop flow recording is crucial for accurately capturing the workflow. Skipping steps can lead to errors in the automation process and may result in an incomplete or inefficient desktop flow."
+    "text": "Keep the agent a secret until users find it",
+    "explanation": "This is incorrect. Users cannot use an agent they do not know about."
    },
    {
     "id": "c",
-    "text": "C. Test and refine the flow after generation in the designer",
-    "explanation": "Testing and refining the flow after generation in the designer allows you to review and optimize the recorded desktop flow. This step is essential for identifying any errors or inefficiencies in the automation and ensuring that the flow functions correctly."
+    "text": "Publish it only to channels that nobody uses",
+    "explanation": "This is incorrect. Agents should be published to the channels where the target users spend their time."
    },
    {
     "id": "d",
-    "text": "D. Handle sensitive data carefully and ensure no confidential information is visible",
-    "explanation": "Handling sensitive data carefully and ensuring that no confidential information is visible during the recording process is essential for maintaining data security and compliance. It is important to protect sensitive information and avoid exposing it in the recorded desktop flow."
-   },
-   {
-    "id": "e",
-    "text": "E. Skip planning and rely on Copilot to infer missing steps",
-    "explanation": "Skipping planning and relying on Copilot to infer missing steps can lead to inaccuracies and inefficiencies in the automation process. It is recommended to plan the workflow beforehand to ensure that all necessary steps are included in the recorded desktop flow."
-   },
-   {
-    "id": "f",
-    "text": "F. Record quickly without narration to save time",
-    "explanation": "Recording quickly without narration to save time may result in a rushed and incomplete desktop flow. It is important to take the time to narrate the steps accurately and ensure that all necessary actions are recorded for a successful automation process."
+    "text": "Turn off analytics to avoid confusion",
+    "explanation": "This is incorrect. Analytics are used to monitor adoption and improve the agent."
    }
   ],
   "correct": [
-   "a",
-   "b",
-   "c",
-   "d"
+   "a"
   ],
-  "explanation": "When recording with Record with Copilot, your narration and actions are critical for accurate automation. For that reason, it's recommended that you follow these guidelines: * Speak clearly and describe each step as if teaching someone. * Perform actions slowly and wait for screens to load fully. * Use both mouse and keyboard interactions to ensure all steps are captured.\n\nAdditionally, to maximize the effectiveness of Record with Copilot, consider the following best practices: * Plan your process: Outline the steps you want to automate before starting the recording. * Be precise: Provide detailed explanations and avoid skipping steps. * Test and refine: After generating the flow, test it thoroughly and make necessary adjustments in the flow designer. * Handle sensitive data carefully: Ensure no confidential information is displayed during recording.\n\nBy following these steps and tips, you can create efficient and accurate desktop flows using Record with Copilot.\n\nReference: <a href=\"https://learn.microsoft.com/en-us/training/modules/build-microsoft-power-automate-flow/9-build-basic-desktop-flow-use-record-copilot\" target=\"_blank\" rel=\"noopener noreferrer\">Build a basic desktop flow by using Record with Copilot - Training | Microsoft Learn</a>",
+  "explanation": "In the deploy stage, best practices include starting with a pilot group, publishing to the channels where target users spend their time, and communicating to users what the agent can help with and how to access it. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q531.png\" alt=\"Reference diagram\">",
   "testSet": 9
  },
  {
@@ -17095,33 +17090,33 @@
   "id": "q534",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "Which Copilot Studio analytics page tracks daily and monthly active users, and what must the agent be configured with for it to work?",
+  "text": "An agent periodically scans records for policy violations, generates compliance reports and alerts administrators to items that need human review.<br><br>What kind of agent is this?",
   "options": [
    {
     "id": "a",
-    "text": "The Customer Satisfaction page, with a satisfaction survey",
-    "explanation": "This is incorrect. The Customer Satisfaction page shows satisfaction scores, not active users."
+    "text": "A conversational agent",
+    "explanation": "This is incorrect. A conversational agent responds when a user asks something."
    },
    {
     "id": "b",
-    "text": "The Overview page, with a test set",
-    "explanation": "This is incorrect. The Overview page summarizes key indicators and does not need a test set."
+    "text": "A child agent",
+    "explanation": "This is incorrect. A child agent is a specialist that another agent calls as a tool."
    },
    {
     "id": "c",
-    "text": "The Active Users page, with Microsoft Entra ID authentication",
-    "explanation": "Correct. The Active Users page shows daily and monthly active users and requires the agent to use Microsoft Entra ID authentication."
+    "text": "A custom prompt",
+    "explanation": "This is incorrect. A custom prompt is a template that structures output."
    },
    {
     "id": "d",
-    "text": "The Active Users page, with no authentication at all",
-    "explanation": "This is incorrect. Active user metrics require Microsoft Entra ID authentication."
+    "text": "An autonomous agent",
+    "explanation": "Correct. Autonomous agents work proactively, here by scanning on a schedule, without a person starting each action."
    }
   ],
   "correct": [
-   "c"
+   "d"
   ],
-  "explanation": "The Active Users page tracks the unique users who interacted with the agent, as daily active users and monthly active users, and its trend lines show whether adoption is growing, stable or declining. Active user metrics require the agent to be configured with Microsoft Entra ID authentication. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><img src=\"images/kp-q534.png\" alt=\"Reference diagram\">",
+  "explanation": "Autonomous agents take action proactively on a schedule, in response to a trigger or as part of a multi-step process. Compliance and audit support is a typical use case: the agent scans records periodically, produces reports and alerts administrators to items for human review. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-use-cases-agents\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for agents - Training | Microsoft Learn</a><img src=\"images/kp-q534.png\" alt=\"Reference diagram\">",
   "testSet": 8
  },
  {
