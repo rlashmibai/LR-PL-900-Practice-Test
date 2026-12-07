@@ -921,7 +921,7 @@
   "id": "q30",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Which of these statements is NOT true about saving your application?",
+  "text": "A maker has spent the afternoon changing an app that colleagues already use, and now wants to save the work.<br><br>Which of these statements is NOT true about saving your application?",
   "options": [
    {
     "id": "a",
@@ -2063,7 +2063,7 @@
   "id": "q65",
   "type": "fillblank",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "Complete the sentence: Power Automate can integrate with ________________ to automate tasks across Microsoft services.",
+  "text": "An office manager wants to cut down the routine tasks that staff repeat by hand every day.<br><br>Complete the sentence: Power Automate can integrate with ________________ to automate tasks across Microsoft services.",
   "clue": "Think of the suite that includes Outlook, Teams, and SharePoint.",
   "correct": [
    "Microsoft 365"
@@ -2094,14 +2094,14 @@
    },
    {
     "id": "d",
-    "text": "D) Power Automate Desktop",
-    "explanation": "Power Automate Desktop is a tool in the Power Platform that allows users to automate repetitive desktop processes, such as data entry and data extraction. It is specifically designed for automating manual tasks like the one described in the question, making it the correct choice in this scenario."
+    "text": "D) Power Automate for desktop",
+    "explanation": "Power Automate for desktop is a tool in the Power Platform that allows users to automate repetitive desktop processes, such as data entry and data extraction. It is specifically designed for automating manual tasks like the one described in the question, making it the correct choice in this scenario."
    }
   ],
   "correct": [
    "d"
   ],
-  "explanation": "To automate a repetitive process that involves checking data from a website and creating records in an on-prem database, Power Automate Desktop is the best choice. It supports Robotic Process Automation (RPA), allowing users to interact with websites, extract data, and perform database actions efficiently while reducing errors. Hence, Power Automate Desktop is the best for automating repetitive tasks involving website data extraction and database updates). Exam Tips: Power Automate Desktop is used for Robotic Process Automation (RPA), helping automate repetitive tasks on local devices. Cloud flows and desktop flows serve different purposes - Cloud Flows connect to online services, while Desktop Flows interact with local applications. The Recorder captures mouse clicks, keystrokes, and UI interactions, making automation easier. Pre-built actions allow users to open applications, copy files, send emails, and more. Conditional logic, such as \"If-Else\" statements, controls execution based on inputs. Variables help store and manipulate data within a flow for dynamic automation. Web automation features allow interaction with web pages, including data extraction and form completion. Power Automate Desktop can automate tasks in Excel and text files, eliminating the need for manual input. Attended automation requires human intervention, while unattended automation runs automatically. Power Automate Desktop is free for Windows users, but unattended automation requires additional licensing. 5 Simple use cases of Power Automate: Automate Task Updates - Change task statuses automatically in tracking tools. Extract Data from Emails - Gather important project details from incoming emails. Generate Reports - Collect data and create reports without manual effort. Organize Files- Move and rename project files based on rules. Import Data into Databases - Copy data from files to project databases. Sync Excel Sheets - Update and compare project data across spreadsheets. References: <a href=\"https://learn.microsoft.com/en-us/training/paths/pad-get-started/\" target=\"_blank\" rel=\"noopener noreferrer\">Get started with Power Automate for desktop - Training | Microsoft Learn</a>",
+  "explanation": "To automate a repetitive process that involves checking data from a website and creating records in an on-prem database, Power Automate for desktop is the best choice. It supports Robotic Process Automation (RPA), allowing users to interact with websites, extract data, and perform database actions efficiently while reducing errors. Hence, Power Automate for desktop is the best for automating repetitive tasks involving website data extraction and database updates). Exam Tips: Power Automate for desktop is used for Robotic Process Automation (RPA), helping automate repetitive tasks on local devices. Cloud flows and desktop flows serve different purposes - Cloud Flows connect to online services, while Desktop Flows interact with local applications. The Recorder captures mouse clicks, keystrokes, and UI interactions, making automation easier. Pre-built actions allow users to open applications, copy files, send emails, and more. Conditional logic, such as \"If-Else\" statements, controls execution based on inputs. Variables help store and manipulate data within a flow for dynamic automation. Web automation features allow interaction with web pages, including data extraction and form completion. Power Automate for desktop can automate tasks in Excel and text files, eliminating the need for manual input. Attended automation requires human intervention, while unattended automation runs automatically. Power Automate for desktop is free for Windows users, but unattended automation requires additional licensing. 5 Simple use cases of Power Automate: Automate Task Updates - Change task statuses automatically in tracking tools. Extract Data from Emails - Gather important project details from incoming emails. Generate Reports - Collect data and create reports without manual effort. Organize Files- Move and rename project files based on rules. Import Data into Databases - Copy data from files to project databases. Sync Excel Sheets - Update and compare project data across spreadsheets. References: <a href=\"https://learn.microsoft.com/en-us/training/paths/pad-get-started/\" target=\"_blank\" rel=\"noopener noreferrer\">Get started with Power Automate for desktop - Training | Microsoft Learn</a>",
   "testSet": 11
  },
  {
@@ -2189,7 +2189,7 @@
    {
     "id": "c",
     "text": "C. Build a scheduled flow in Power Automate",
-    "explanation": "Building a scheduled flow in Power Automate is the best way to automate the process of sending a daily email summary of new leads. Power Automate allows you to create automated workflows that can trigger based on specific conditions, such as new leads being added to the CRM system, and send email notifications accordingly."
+    "explanation": "Building a scheduled flow in Power Automate is the best way to automate the process of sending a daily email summary of new leads. A scheduled cloud flow uses the Recurrence trigger to run once a day, gather the new leads from the CRM and email the summary."
    }
   ],
   "correct": [
@@ -4321,7 +4321,7 @@
   "id": "q137",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "What do you call an app that's built directly from data stored in Dataverse?",
+  "text": "A team has already stored its business data in Dataverse and is learning the names of the different app types.<br><br>What do you call an app that's whose user interface is generated automatically from the data model in Dataverse?",
   "options": [
    {
     "id": "a",
@@ -4336,13 +4336,13 @@
    {
     "id": "c",
     "text": "Power Pages",
-    "explanation": "This option is incorrect. Power Pages are apps that are designed to provide external users with access to specific data and functionality. They are not specifically related to apps created from Dataverse data."
+    "explanation": "This option is incorrect. Power Pages is a platform for building websites that give external users access to specific data and functionality. They are not specifically related to apps created from Dataverse data."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "Model-driven Apps – Structured Apps Definition Model-driven apps are structured applications in Power Apps built using a component-focused approach. They rely on data models and business processes rather than free-form design. Unlike canvas apps, where the designer controls the layout, model-driven apps use predefined layouts determined by the components added. Dataverse (formerly Common Data Service) serves as the underlying data storage for model-driven apps. Exam Tips Expect scenario-based questions comparing canvas apps vs. model-driven apps.<img src=\"images/b2-image14.png\" alt=\"Reference diagram\">",
+  "explanation": "Model-driven Apps – Structured Apps Definition Model-driven apps are structured applications in Power Apps built using a component-focused approach. They rely on data models and business processes rather than free-form design. Unlike canvas apps, where the designer controls the layout, model-driven apps use predefined layouts determined by the components added. Dataverse (formerly Common Data Service) serves as the underlying data storage for model-driven apps. Exam Tips Expect scenario-based questions comparing canvas apps vs. model-driven apps.<img src=\"images/b2-image14-v2.png\" alt=\"Reference diagram\">",
   "testSet": 11
  },
  {
@@ -4748,7 +4748,7 @@
   "id": "q151",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "In model-driven apps, how do rows and columns in a table relate to each other?",
+  "text": "A new sales coordinator opens a model-driven app for the first time and asks how the data in it is organized.<br><br>In model-driven apps, how do rows and columns in a table relate to each other?",
   "options": [
    {
     "id": "a",
@@ -4758,17 +4758,17 @@
    {
     "id": "b",
     "text": "B. Rows store attributes, and columns represent individual records",
-    "explanation": "Rows do not store attributes in a table in model-driven apps; instead, they represent individual entities or records. Columns, on the other hand, store the attributes or properties of those entities, providing a structured way to organize and access data."
+    "explanation": "Rows do not store attributes in a table in model-driven apps; instead, they represent individual records. Columns, on the other hand, store the attributes or properties of those entities, providing a structured way to organize and access data."
    },
    {
     "id": "c",
     "text": "C. Rows and columns are used to navigate between work areas",
-    "explanation": "Rows and columns in a table in model-driven apps are not used for navigation between work areas. Instead, they are used to organize and display data within the app, with rows representing individual entities and columns storing attributes of those entities."
+    "explanation": "Rows and columns in a table in model-driven apps are not used for navigation between work areas. Instead, they are used to organize and display data within the app, with rows representing individual records and columns storing attributes of those records."
    },
    {
     "id": "d",
     "text": "D. Rows and columns are only used in the service app",
-    "explanation": "Rows and columns are not exclusively used in the service app in model-driven apps. They are fundamental components of data tables within the app, where rows represent entities and columns store attributes, regardless of the specific app or service being utilized."
+    "explanation": "Rows and columns are not exclusively used in the service app in model-driven apps. They are fundamental components of data tables within the app, where rows represent records and columns store attributes, regardless of the specific app or service being utilized."
    }
   ],
   "correct": [
@@ -4814,7 +4814,7 @@
   "id": "q153",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "What's a major benefit of using canvas apps in Power Apps?",
+  "text": "A department is deciding whether its next internal app should be a canvas app and asks what it would gain.<br><br>What's a major benefit of using canvas apps in Power Apps?",
   "options": [
    {
     "id": "a",
@@ -5965,7 +5965,7 @@
   "id": "q189",
   "type": "multi",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "A company is getting ready to deploy a new Copilot Studio agent to production.<br><br>Which THREE activities are recommended before doing so?",
+  "text": "A company is getting ready to deploy a new Copilot Studio agent to production.<br><br>Which THREE activities are recommended as part of putting it into production?",
   "options": [
    {
     "id": "a",
@@ -6514,7 +6514,7 @@
   "id": "q205",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "When configuring a Data Loss Prevention (DLP) policy in Power Platform, where do you go to manage connector classifications, like marking connectors as Business or Non-Business?",
+  "text": "An administrator at Contoso needs to stop business data from being combined with personal services in apps and flows.<br><br>When configuring a Data Loss Prevention (DLP) policy in Power Platform, where do you go to manage connector classifications, like marking connectors as Business or Non-Business?",
   "options": [
    {
     "id": "a",
@@ -6546,7 +6546,7 @@
  {
   "id": "q206",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
   "text": "Some test cases fail when a maker runs an evaluation on an agent before publishing it.<br><br>Where should the maker look for the cause of the failing cases?",
   "options": [
    {
@@ -6796,7 +6796,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "The correct answer is Power Automate. If you understand the applications of various applications, you will be able to answer the question. Power Apps: Expense Reporting App: Create a mobile app where employees can easily enter and submit their expenses, including receipts and details, streamlining the expense reporting process. Customer Feedback Form: Build a form-based app for collecting customer feedback, which can be accessed by support teams to improve services and products. Inventory Management: Develop an app to track inventory levels, automate reorder notifications, and manage stock across different locations efficiently. Power Automate: Email Notification Workflow: Set up a workflow that sends automatic email notifications to team members when a new task is assigned or when specific conditions are met. Approval Process Automation: Design an automated approval workflow for purchase requests, where managers can review and approve requests with a single click. Data Integration: Create a workflow that extracts data from one application (e.g., SharePoint) and updates it in another (e.g., CRM), ensuring data consistency. Power Copilot Studio: Customer Support Chatbot: Build a virtual agent to assist customers with common inquiries, such as tracking orders, troubleshooting issues, and accessing FAQs. HR Assistant: Create a virtual agent for employees to ask HR-related questions, such as vacation requests, benefits information, or onboarding procedures. Appointment Scheduling Bot: Develop a bot that helps users book appointments, whether for medical consultations, service appointments, or meetings with sales representatives. Power Pages: Customer Self-Service Portal: Develop a page where customers can log in, access their account information, view invoices, and submit support tickets without needing assistance. Employee Training Portal: Create a  page for employees to enrol in training courses, track their progress, and access learning resources. Community Forum: Build a community pages for users to engage in discussions, share knowledge, and collaborate on topics related to your products or services. These use cases demonstrate how each component of the Power Platform can be applied to various business scenarios, improving efficiency, automation, data analysis, and customer engagement.",
+  "explanation": "The correct answer is Power Automate. If you understand the applications of various applications, you will be able to answer the question. Power Apps: Expense Reporting App: Create a mobile app where employees can easily enter and submit their expenses, including receipts and details, streamlining the expense reporting process. Customer Feedback Form: Build a form-based app for collecting customer feedback, which can be accessed by support teams to improve services and products. Inventory Management: Develop an app to track inventory levels, automate reorder notifications, and manage stock across different locations efficiently. Power Automate: Email Notification Workflow: Set up a workflow that sends automatic email notifications to team members when a new task is assigned or when specific conditions are met. Approval Process Automation: Design an automated approval workflow for purchase requests, where managers can review and approve requests with a single click. Data Integration: Create a workflow that extracts data from one application (e.g., SharePoint) and updates it in another (e.g., CRM), ensuring data consistency. Copilot Studio: Customer Support Chatbot: Build a virtual agent to assist customers with common inquiries, such as tracking orders, troubleshooting issues, and accessing FAQs. HR Assistant: Create a virtual agent for employees to ask HR-related questions, such as vacation requests, benefits information, or onboarding procedures. Appointment Scheduling Bot: Develop a bot that helps users book appointments, whether for medical consultations, service appointments, or meetings with sales representatives. Power Pages: Customer Self-Service Portal: Develop a page where customers can log in, access their account information, view invoices, and submit support tickets without needing assistance. Employee Training Portal: Create a  page for employees to enrol in training courses, track their progress, and access learning resources. Community Forum: Build a community pages for users to engage in discussions, share knowledge, and collaborate on topics related to your products or services. These use cases demonstrate how each component of the Power Platform can be applied to various business scenarios, improving efficiency, automation, data analysis, and customer engagement.",
   "testSet": 11
  },
  {
@@ -7204,36 +7204,35 @@
  },
  {
   "id": "q227",
-  "type": "multi",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A company uses Power Platform, and you need to recommend a use case for formulas in canvas apps.<br><br>Which TWO actions would you recommend? (Each answer is a complete solution on its own.)",
+  "type": "single",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "An employee receives an answer from a company agent about the travel policy and wants to check where the information came from.<br><br>How does an agent that answers from knowledge sources help with this?",
   "options": [
    {
     "id": "a",
-    "text": "Filter a list of rows.",
-    "explanation": "Using formulas in canvas apps to filter a list of rows allows users to dynamically display only the relevant data based on specific criteria. This enhances the user experience by presenting information that is tailored to their needs and improves the app's functionality."
+    "text": "It cites the sources of the retrieved content where applicable",
+    "explanation": "Correct. The response is grounded in the retrieved content and cites sources where applicable."
    },
    {
     "id": "b",
-    "text": "Save data when a user selects a button.",
-    "explanation": "Formulas in canvas apps can be used to save data when a user selects a button, enabling users to input information and store it in the app or external data sources. This action enhances data management capabilities and allows for interactive user input within the app. Exam Tip for PL-900 FILTER = restrict rows OnSelect = button actions SubmitForm/Patch = save data Formulas ≠ sharing apps"
+    "text": "It sends the employee the training data of the AI model",
+    "explanation": "This is incorrect. The answer is based on retrieved company content, not on handing over model training data."
    },
    {
     "id": "c",
-    "text": "Change the layout of the app dynamically",
-    "explanation": "This is incorrect option. Changing the layout of the app dynamically does not directly relate to the use of formulas in canvas apps. While formulas can be used to manipulate data and control app behavior, they are not typically used for adjusting the visual layout of the app. Formulas are not used to share apps Sharing a canvas app is done through Power Apps Studio or the Power Platform admin center, not via formulas. Formulas are strictly for building and running app logic."
+    "text": "It asks the employee to find the document without any pointer",
+    "explanation": "This is incorrect. Citations point the employee to the source."
    },
    {
     "id": "d",
-    "text": "Grant or revoke access to data sources",
-    "explanation": "This is incorrect option. Granting or revoking access to data sources is typically managed through security settings and permissions within the Power Platform environment, rather than through formulas in canvas apps. Formulas are more commonly used for data manipulation and app functionality, rather than controlling data source access."
+    "text": "It publishes the policy to a public website",
+    "explanation": "This is incorrect. Answering a question does not publish company documents."
    }
   ],
   "correct": [
-   "a",
-   "b"
+   "a"
   ],
-  "explanation": "FILTER is a common formula used in canvas apps to restrict the rows from a data source or collection. The OnSelect property for a button contains the actions to perform. Formulas such as SubmitForm and Patch are used to save data to a data source. Formulas are not used to share a canvas app. Formulas can only be used when building a canvas app. There is no equivalent formula for the WEBSERVICE Excel function that retrieves XML data from an internet URL. References: <a href=\"https://learn.microsoft.com/power-apps/maker/canvas-apps/working-with-formulas\" target=\"_blank\" rel=\"noopener noreferrer\">Get started with formulas in canvas apps - Power Apps | Microsoft Learn</a> <a href=\"https://support.microsoft.com/office/webservice-function-0546a35a-ecc6-4739-aed7-c0b7ce1562c4\" target=\"_blank\" rel=\"noopener noreferrer\">WEBSERVICE function - Microsoft Support</a><img src=\"images/b3-image10.png\" alt=\"Reference diagram\">",
+  "explanation": "With retrieval-augmented generation, Copilot Studio retrieves relevant passages from the knowledge sources, gives them to the AI model together with the question, and generates a grounded response that cites sources where applicable. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q227.png\" alt=\"Reference diagram\">",
   "testSet": 11
  },
  {
@@ -7502,7 +7501,7 @@
  {
   "id": "q236",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Automate",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
   "text": "Sales representatives need instant access to product specifications, pricing information and competitive analysis while they talk to customers.<br><br>Which kind of Copilot Studio agent fits this use case?",
   "options": [
    {
@@ -9853,12 +9852,12 @@
   "id": "q311",
   "type": "multi",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "You're building a model-driven app.<br><br>Which of these table assets can you actually use to build it? (Select all that apply)",
+  "text": "A sales team needs an app to manage its accounts and contacts, which are stored in Dataverse.<br><br>You're building a model-driven app.<br><br>Which of these table assets can you actually use to build it? (Select all that apply)",
   "options": [
    {
     "id": "a",
     "text": "Forms",
-    "explanation": "Forms are essential entity assets that allow users to view and interact with data in the model-driven app. They define the layout and structure of the data displayed on the app's interface."
+    "explanation": "Forms are essential table assets that allow users to view and interact with data in the model-driven app. They define the layout and structure of the data displayed on the app's interface."
    },
    {
     "id": "b",
@@ -9878,7 +9877,7 @@
    {
     "id": "e",
     "text": "Business Process Flow",
-    "explanation": "Business Process Flows guide users through a set of predefined steps to complete a specific business process in the model-driven app. While important for process automation, they are not directly used for building the app itself."
+    "explanation": "Business Process Flows guide users through a set of predefined steps to complete a specific business process in the model-driven app. They are one of the components a maker can add when building a model-driven app."
    },
    {
     "id": "f",
@@ -10040,7 +10039,7 @@
    {
     "id": "d",
     "text": "D. Power Pages",
-    "explanation": "Power Pages is not a recognized tool within the Power Platform suite. It is likely a fictitious option and not a valid choice for automating daily inventory updates from an Excel file stored in OneDrive."
+    "explanation": "Power Pages is a Power Platform product for building external-facing websites. It is not a valid choice for automating daily inventory updates from an Excel file stored in OneDrive."
    }
   ],
   "correct": [
@@ -10129,7 +10128,7 @@
    {
     "id": "b",
     "text": "B. Power Pages",
-    "explanation": "Power Pages are not a prerequisite for defining the data structure of a model-driven app. Power Pages are used for creating interactive reports and dashboards within Power BI."
+    "explanation": "Power Pages are not a prerequisite for defining the data structure of a model-driven app. Power Pages is used for building external-facing websites."
    },
    {
     "id": "c",
@@ -10378,33 +10377,33 @@
   "id": "q327",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "At Evergreen Foods, building an app for Procurement to track supplier invoices, your manager Mr. Daniels stresses the importance of branding and asks: in Power Pages, if you want to change your site's look and feel by adjusting its theme, which option lets you do that?",
+  "text": "A food company wants its suppliers to send in invoice details on a website that carries the company brand. The company has no web developers.<br><br>What does Microsoft Power Pages offer in this situation?",
   "options": [
    {
     "id": "a",
-    "text": "A. Use the Theme workspace in the Power Pages design studio to adjust branding elements like colors and fonts.",
-    "explanation": "Using the Theme workspace in the Power Pages design studio is the correct option to adjust branding elements like colors and fonts. This workspace allows you to customize the look and feel of your site by modifying the theme settings, such as color schemes, fonts, and other visual elements."
+    "text": "A low-code way to create, host and manage the external website, starting from templates",
+    "explanation": "Correct. Power Pages is a low-code platform for external-facing business websites. Makers can begin with templates and configure pages and forms in the design studio."
    },
    {
     "id": "b",
-    "text": "B. Modify the Dataverse schema to apply a new theme across all tables and forms.",
-    "explanation": "Modifying the Dataverse schema does not directly apply a new theme to Power Pages. The Dataverse schema is used for defining and organizing data within the Power Platform, and it is not related to changing the visual appearance of a site through theme customization."
+    "text": "A desktop recorder that clicks through a website for the supplier",
+    "explanation": "This is incorrect. Recording clicks is desktop flow automation, not a way to build a website."
    },
    {
     "id": "c",
-    "text": "C. Edit the portal management app’s security roles to unlock hidden theme customization features.",
-    "explanation": "Editing the portal management app's security roles does not unlock hidden theme customization features in Power Pages. Security roles are used to control access and permissions within the portal management app, and they do not have a direct impact on modifying the site's theme."
+    "text": "A reporting tool that turns invoices into dashboards",
+    "explanation": "This is incorrect. Dashboards are a Power BI task and do not give suppliers a website."
    },
    {
     "id": "d",
-    "text": "D. Configure environment variables in Power Platform Admin Center to override the default site theme globally.",
-    "explanation": "Configuring environment variables in Power Platform Admin Center to override the default site theme globally is not the correct option for changing the look and feel of a site in Power Pages. Environment variables are used for managing configuration settings and parameters across different environments, but they do not control the visual appearance of a site through theme customization."
+    "text": "A replacement for Microsoft Dataverse",
+    "explanation": "This is incorrect. Power Pages is built on the same data platform and uses Dataverse; it does not replace it."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "As per the study guide, you need to know the below:   What is a Power Pages Theme? A theme in Power Pages controls the look and feel of your site - including colors, fonts, button styles, and overall branding. It ensures your site matches your organization’s identity and provides a consistent user experience. How to Modify a Power Pages Theme Open the Design Studio Go to your Power Pages site in the Power Pages design studio. Select the site you want to customize. Navigate to the Theme Workspace In the left-hand panel, choose Theme. This workspace allows you to adjust branding elements without writing code. Customize Branding Elements Colors: Change primary, secondary, and background colors to match your company’s palette. Fonts: Select typography styles for headings, body text, and buttons. Buttons & Links: Adjust styles for hover effects, borders, and text alignment. Layouts: Apply consistent spacing and alignment across pages. Preview Changes Use the preview mode to see how your changes look before publishing. This ensures the theme aligns with your brand guidelines. Publish the Theme Once satisfied, click Publish to apply the theme across your site. All pages will automatically reflect the updated design. Why Modify a Theme? Brand Consistency: Aligns your site with corporate branding. User Experience: Improves readability and navigation. Professional Appearance: Makes your site look polished and trustworthy. Flexibility: Allows quick changes without editing CSS or HTML manually. <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900\" target=\"_blank\" rel=\"noopener noreferrer\">Study guide for Exam PL-900: Microsoft Power Platform Fundamentals | Microsoft Learn</a><img src=\"images/b4-image20.png\" alt=\"Reference diagram\">",
+  "explanation": "Power Pages is a low-code, software as a service platform for creating, hosting and administering external-facing business websites. Instead of starting a custom web development project, makers can begin with templates and use the design studio to configure pages and forms, which reduces the time and cost of delivering a secure site. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/4-describe-value-power-pages-build-websites\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of Microsoft Power Pages to build websites - Training | Microsoft Learn</a>",
   "testSet": 11
  },
  {
@@ -10451,36 +10450,35 @@
   "id": "q329",
   "type": "multi",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "The Power Pages design studio provides several workspaces for building and managing sites.<br><br>Which of these correctly describe those workspaces? (Select all that apply)",
+  "text": "A city council is considering Power Pages for a website where residents submit applications and check their status.<br><br>Which of these are reasons Power Pages suits this need? (Select all that apply)",
   "options": [
    {
     "id": "a",
-    "text": "A. Pages workspace - used to create and edit site pages, add text, images, and forms.",
-    "explanation": "The Pages workspace in Power Pages is where users can create and edit site pages, add various elements such as text, images, and forms to design the layout and content of the site."
+    "text": "Signed-in users see only the information they are allowed to see",
+    "explanation": "Correct. Role-based permissions control what each visitor can see and do."
    },
    {
     "id": "b",
-    "text": "B. Data workspace - connects to Dataverse tables and manages data integration for the site.",
-    "explanation": "The Data workspace in Power Pages allows users to connect to Dataverse tables and manage data integration for the site. It enables users to handle data effectively and ensure seamless data flow within the site."
+    "text": "The website can read and write the same Dataverse data that the council's apps and flows use",
+    "explanation": "Correct. Power Pages is built on the same data platform as the rest of Power Platform."
    },
    {
     "id": "c",
-    "text": "C. Theme workspace - customizes branding elements such as colors, fonts, and styles.",
-    "explanation": "The Theme workspace in Power Pages is dedicated to customizing branding elements like colors, fonts, and styles. Users can create a unique and cohesive visual identity for their site by adjusting these design elements."
+    "text": "Form submissions can start Power Automate workflows",
+    "explanation": "Correct. Submissions can trigger workflows immediately, which improves response times."
    },
    {
     "id": "d",
-    "text": "D. Setup workspace - configures authentication, security, and site settings.",
-    "explanation": "The Setup workspace in Power Pages is where users can configure authentication settings, manage security measures, and adjust site settings to ensure the site operates securely and efficiently. This workspace is crucial for setting up the foundational aspects of the site."
+    "text": "It records mouse clicks in an old desktop program to type in applications",
+    "explanation": "This is incorrect. That describes a desktop flow, not a website platform."
    }
   ],
   "correct": [
    "a",
    "b",
-   "c",
-   "d"
+   "c"
   ],
-  "explanation": "Check out the detailed documentation on Power Pages: <a href=\"https://learn.microsoft.com/en-us/power-pages/configure/design-build-overview\" target=\"_blank\" rel=\"noopener noreferrer\">Overview of design and building sites | Microsoft Learn</a><img src=\"images/b4-image21.png\" alt=\"Reference diagram\">",
+  "explanation": "Power Pages gives organizations a secure way to extend business processes to people outside the organization. External users can sign in, submit requests, upload documents and track progress; permissions limit what they see; the site shares Dataverse data with apps and flows; and submissions can start Power Automate workflows. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/4-describe-value-power-pages-build-websites\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of Microsoft Power Pages to build websites - Training | Microsoft Learn</a>",
   "testSet": 11
  },
  {
@@ -11072,39 +11070,34 @@
  {
   "id": "q349",
   "type": "single",
-  "section": "Manage the Microsoft Power Platform environment",
-  "text": "A company keeps separate Development, Test, and Production environments.<br><br>Why is this approach recommended?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A bank wants its agent to refuse questions that are outside its purpose and to send sensitive questions to a person.<br><br>What can the maker do, in addition to relying on the built-in content filters?",
   "options": [
    {
     "id": "a",
-    "text": "A. To support application lifecycle management (ALM)",
-    "explanation": "Having separate Development, Test, and Production environments allows for better application lifecycle management (ALM) practices. It enables developers to work on new features and fixes in the Development environment, test them in the Test environment, and then deploy them to the Production environment, ensuring a controlled and organized process."
+    "text": "Turn off content moderation and write new filters",
+    "explanation": "This is incorrect. Built-in content moderation runs automatically and cannot be disabled by makers."
    },
    {
     "id": "b",
-    "text": "B. To reduce Dataverse storage requirements",
-    "explanation": "The separation of environments does not directly impact Dataverse storage requirements. While having separate environments may help in managing data and resources more effectively, it is not the primary reason for this approach."
+    "text": "Add custom topic-level instructions and safety guardrails",
+    "explanation": "Correct. Makers can supplement the built-in filters with topic-level instructions and guardrails, such as declining out-of-scope topics or redirecting sensitive questions to a person."
    },
    {
     "id": "c",
-    "text": "C. To eliminate security roles",
-    "explanation": "The approach of having separate Development, Test, and Production environments is not related to eliminating security roles. Security roles are typically managed within each environment to control access and permissions for users."
+    "text": "Remove all knowledge sources",
+    "explanation": "This is incorrect. Removing knowledge does not tell the agent to decline or redirect questions."
    },
    {
     "id": "d",
-    "text": "D. To improve internet speed",
-    "explanation": "The separation of environments does not directly impact internet speed. Internet speed is determined by external factors and is not influenced by the structure of Development, Test, and Production environments."
-   },
-   {
-    "id": "e",
-    "text": "Power Automate Flows",
-    "explanation": "Power Automate Flows are not directly related to the reason why having separate Development, Test, and Production environments is recommended. The approach is more about managing the software development lifecycle and ensuring proper testing and deployment processes."
+    "text": "Publish the agent to more channels",
+    "explanation": "This is incorrect. Channels decide where users reach the agent, not what it will discuss."
    }
   ],
   "correct": [
-   "a"
+   "b"
   ],
-  "explanation": "The correct answer is A. To support application lifecycle management (ALM). Separate environments are highly recommended for formal development processes. Here is why: Controlled Updates: You build and test new features without breaking the live app. Safe Testing: Devs can make mistakes in the Development environment without hurting real business data in Production. Staged Approvals: You securely move software step-by-step from Dev - Test - Production. Using separate environments helps organizations test changes before deploying them to production and supports a structured ALM process. The remaining options are unrelated. Resources",
+  "explanation": "Copilot Studio has built-in responsible AI content filters that run automatically. Makers can supplement them with custom topic-level instructions and safety guardrails, for example declining topics outside the agent's scope or redirecting sensitive questions to a person. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/how-copilot-studio-uses-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Copilot Studio uses and processes data - Training | Microsoft Learn</a><img src=\"images/kp-q349.png\" alt=\"Reference diagram\">",
   "testSet": 11
  },
  {
@@ -11596,7 +11589,7 @@
    {
     "id": "d",
     "text": "Business App",
-    "explanation": "Business Apps are a type of app in the Power Platform that combines various components like dashboards, forms, and views to provide a comprehensive solution for a specific business scenario. While Business Apps can be used to streamline processes, they may not be the ideal choice for creating apps quickly with complex business processes and relationships stored in Dataverse."
+    "explanation": "\"Business App\" is a general term, not a Power Apps app type, so it is not a tool you can choose to build this app."
    }
   ],
   "correct": [
@@ -11747,7 +11740,7 @@
   "id": "q370",
   "type": "multi",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "Which THREE capabilities fall under Power Platform administration and governance?",
+  "text": "A new Power Platform administrator is preparing a plan for how the organization will keep the platform under control.<br><br>Which THREE capabilities fall under Power Platform administration and governance?",
   "options": [
    {
     "id": "a",
@@ -12720,34 +12713,34 @@
  {
   "id": "q401",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "In Power Apps, which control groups related fields together on a form, for data entry or display?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A team is planning an agent that can look up orders and also issue refunds. Management is concerned about refunds being issued with no one checking them.<br><br>What should the team decide while it designs the agent?",
   "options": [
    {
     "id": "a",
-    "text": "Data cards",
-    "explanation": "Data cards are a group of elements commonly found in Forms in Microsoft Power Platform. They are used to display and edit data from a data source, providing a structured way to organize and present information within a form."
+    "text": "Which actions need human approval and which can be fully automated",
+    "explanation": "Correct. The envision and design stage determines which actions require human approval and which can be fully automated."
    },
    {
     "id": "b",
-    "text": "Data Inputs",
-    "explanation": "This is incorrect option. Data Inputs are individual elements used to input data in Forms, but they are not typically grouped together as a common element in Forms. They are more focused on capturing user input rather than organizing information within a form."
+    "text": "Which colour the chat window should be",
+    "explanation": "This is incorrect. Appearance does not control whether refunds are checked."
    },
    {
     "id": "c",
-    "text": "Form cards",
-    "explanation": "This is incorrect option. Form cards are not a standard term used to describe a group of elements in Forms. While forms may contain cards to organize information, the term \"Form cards\" is not commonly used in the context of Microsoft Power Platform."
+    "text": "How many daily active users the agent will have",
+    "explanation": "This is incorrect. User numbers do not decide which actions need approval."
    },
    {
     "id": "d",
-    "text": "Textboxes",
-    "explanation": "This is incorrect option. Textboxes are specific input elements used to capture text input from users in Forms. While textboxes are commonly used within Forms, they are not typically grouped together as a common element like data cards are."
+    "text": "Which test results to delete after publishing",
+    "explanation": "This is incorrect. Deleting results does not add any check on refunds."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "In Power Apps Forms, a Data Card is a container that holds individual input controls, labels, and other elements related to a single field in the form. Data Cards are automatically generated when binding a form to a data source, allowing users to input, edit, or display information efficiently.   References: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/working-with-cards\" target=\"_blank\" rel=\"noopener noreferrer\">Understand data cards in canvas apps - Power Apps | Microsoft Learn</a><img src=\"images/b5-image22.png\" alt=\"Reference diagram\">",
+  "explanation": "The first stage of the agent development process asks what actions the agent should be able to take, and defines which actions require human approval and which can be fully automated. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q401.png\" alt=\"Reference diagram\">",
   "testSet": 11
  },
  {
@@ -12903,7 +12896,7 @@
  {
   "id": "q407",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
   "text": "A maker wants to be sure that an agent's answers about company policy always include the required policy reference.<br><br>Which grading method in a Copilot Studio evaluation checks this directly?",
   "options": [
    {
@@ -13002,7 +12995,7 @@
  {
   "id": "q410",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
   "text": "Employees spend a lot of time searching internal SharePoint sites and wikis for information.<br><br>Which Copilot Studio agent use case helps them get answers in natural language?",
   "options": [
    {
@@ -13322,29 +13315,34 @@
  {
   "id": "q420",
   "type": "single",
-  "section": "Manage the Microsoft Power Platform environment",
-  "text": "An enterprise wants only finance-department users to be able to access a specific Power App that handles sensitive budget data.<br><br>What governance feature would enforce this?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A maker needs to start evaluating a new agent today but has not written any test cases yet.<br><br>Which option in Copilot Studio helps most?",
   "options": [
    {
     "id": "a",
-    "text": "A. Data loss prevention policy",
-    "explanation": "Data loss prevention policies focus on preventing the unauthorized sharing of sensitive data within an organization. While they are important for data protection, they do not directly control user access to specific Power Apps based on departmental roles."
+    "text": "Let Copilot Studio generate test cases from the agent's description, instructions, knowledge sources and topics",
+    "explanation": "Correct. Copilot Studio can generate a test set from these, which suits fast iteration."
    },
    {
     "id": "b",
-    "text": "B. Role-based security in Dataverse",
-    "explanation": "Role-based security in Dataverse allows administrators to define roles and permissions for users based on their department or job function. By assigning specific roles to users in the finance department, access to the Power App handling budget data can be restricted to only those users."
+    "text": "Wait for real users to report problems",
+    "explanation": "This is incorrect. Evaluation is meant to find gaps before users do."
    },
    {
     "id": "c",
-    "text": "C. Environment variables",
-    "explanation": "Environment variables are used to store configuration settings and credentials for Power Platform applications. While they are important for managing application settings, they do not provide the necessary access control mechanisms to restrict user access based on departmental roles."
+    "text": "Use the Active Users page as the test set",
+    "explanation": "This is incorrect. That page reports usage and holds no test cases."
+   },
+   {
+    "id": "d",
+    "text": "Publish the agent and skip evaluation",
+    "explanation": "This is incorrect. A formal evaluation before deployment is recommended."
    }
   ],
   "correct": [
-   "b"
+   "a"
   ],
-  "explanation": "Correct answer: B. Role-based security in Dataverse",
+  "explanation": "Test sets can be created manually, imported from a CSV file or generated by AI. AI-generated test sets are based on the agent's description, instructions, knowledge sources and topics. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q420.png\" alt=\"Reference diagram\">",
   "testSet": 11
  },
  {
@@ -13383,34 +13381,34 @@
  {
   "id": "q422",
   "type": "single",
-  "section": "Manage the Microsoft Power Platform environment",
-  "text": "A solution architect wants to bundle multiple apps, flows, and tables into a single deployable unit for a client.<br><br>Which Power Platform feature supports this?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A sales department is flooded with new enquiries in its CRM system. It wants an agent that, without anyone asking, researches each new lead, scores it and passes the high-priority ones to a salesperson with a short briefing.<br><br>What kind of agent does the department need?",
   "options": [
    {
     "id": "a",
-    "text": "A. Environment variables",
-    "explanation": "Environment variables in Power Platform are used to store configuration settings and sensitive information securely. They are not directly related to bundling multiple apps, flows, and tables into a single deployable unit for a client."
+    "text": "A conversational agent",
+    "explanation": "This is incorrect. A conversational agent responds when a user asks or requests something."
    },
    {
     "id": "b",
-    "text": "B. Power Platform admin center",
-    "explanation": "The Power Platform admin center is a centralized hub for managing and administering Power Platform environments, apps, and users. While it provides administrative capabilities, it does not specifically support bundling multiple apps, flows, and tables into a single deployable unit."
+    "text": "An autonomous agent",
+    "explanation": "Correct. Lead qualification is a typical autonomous use case: the agent acts on new leads without a person starting each action."
    },
    {
     "id": "c",
-    "text": "C. Solution packaging",
-    "explanation": "Solution packaging in Power Platform allows solution architects to group multiple apps, flows, tables, and other components together into a single deployable unit. This feature simplifies the deployment process and ensures that all related components are deployed together as a cohesive solution."
+    "text": "A test set",
+    "explanation": "This is incorrect. A test set is a collection of test cases for evaluation."
    },
    {
     "id": "d",
-    "text": "D. Data loss prevention policy",
-    "explanation": "Data loss prevention policies in Power Platform are used to prevent sensitive data from being shared or leaked unintentionally. While important for data security, they do not directly support bundling multiple apps, flows, and tables into a single deployable unit for a client."
+    "text": "A knowledge source",
+    "explanation": "This is incorrect. A knowledge source supplies content and does not act on its own."
    }
   ],
   "correct": [
-   "c"
+   "b"
   ],
-  "explanation": "Correct answer: C. Solution packaging Explanation: Solution packaging allows bundling of components for deployment across environments. Environment variables support configuration. The admin center manages environments but doesn’t package solutions. DLP policies govern connector usage, not deployment.",
+  "explanation": "Autonomous agents act proactively. In lead qualification they monitor incoming leads, research company and contact information, score leads against defined criteria and route high-priority leads to sales with a summarized briefing. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-use-cases-agents\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for agents - Training | Microsoft Learn</a><img src=\"images/kp-q422.png\" alt=\"Reference diagram\">",
   "testSet": 11
  },
  {
@@ -13478,7 +13476,7 @@
   "id": "q425",
   "type": "multi",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Which of these are valid ways Power Pages can be used to enable customer self-service? (Select all that apply)",
+  "text": "A utility company wants to reduce phone calls by letting customers handle more requests on their own.<br><br>Which of these are valid ways Power Pages can be used to enable customer self-service? (Select all that apply)",
   "options": [
    {
     "id": "a",
@@ -14252,14 +14250,14 @@
    {
     "id": "d",
     "text": "Copilot Studio",
-    "explanation": "This option is incorrect. Copilot Studio is designed for creating chatbots to automate customer interactions. While it may be useful for customer support or inquiries related to orders, it is not the most suitable choice for the specific operations of inputting customer orders, dispatching invoices, and relaying messages."
+    "explanation": "This option is incorrect. Copilot Studio is designed for creating agents to automate customer interactions. While it may be useful for customer support or inquiries related to orders, it is not the most suitable choice for the specific operations of inputting customer orders, dispatching invoices, and relaying messages."
    }
   ],
   "correct": [
    "a",
    "b"
   ],
-  "explanation": "The correct answer is Power Apps & Power Automate. Power Platform is a low-code option for creating business solutions. It includes major products: Power Apps, Power Automate, Power BI, Copilot Studio, Power Pages.   You need to use Power Apps to create a mobile app for salespeople. Then you add Power Automate flow to send an email to the customer, add an invoice to SharePoint, and post a message to Microsoft Teams. This flow will be triggered manually by submitting a customer order. Let me tell you in detail to help you understand how it works. Power Apps: Usage: Power Apps will be used to create a mobile app for salespeople. Reason: Power Apps is ideal for building custom applications, such as mobile apps tailored to the needs of salespeople. It provides a user-friendly interface for designing and developing apps without extensive coding. Salespeople can easily input customer orders through this app, simplifying the data entry process. Power Automate (formerly Microsoft Flow): Usage: Power Automate flow will be used to automate several tasks, including sending an email to the customer, adding an invoice to SharePoint, and posting a message to Microsoft Teams. Reason: Power Automate is designed for workflow automation and integrates seamlessly with Power Apps. It allows you to create automated workflows triggered by specific events or actions, such as submitting a customer order through the Power App. By using Power Automate, you can streamline these operations and ensure they are executed efficiently and consistently. SharePoint: Usage: SharePoint will be used to store and manage invoices. Reason: SharePoint is a robust document management and collaboration platform that integrates well with Power Platform components. It provides a secure and organized repository for storing invoices generated through the app. This ensures that invoices are easily accessible, searchable, and shareable within the organization. Microsoft Teams: Usage: Microsoft Teams will be used to facilitate team communication and notification. Reason: Microsoft Teams offers a collaborative environment for teams to communicate and collaborate in real time. When the Power Automate flow triggers, posting a message in a Teams channel ensures that relevant team members are immediately notified about new customer orders and invoices. This enhances communication, coordination, and visibility among team members.   References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-extend-business-solutions-microsoft-power-platform/2-describe-microsoft-power-platform-business-solutions-work-together\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Microsoft Power Platform business solutions work together with Microsoft 365 apps and services - Training | Microsoft Learn</a> <a href=\"https://www.microsoft.com/videoplayer/embed/RW10klk\" target=\"_blank\" rel=\"noopener noreferrer\">Create a solution in the Power platform</a><img src=\"images/b6-image1.jpeg\" alt=\"Reference diagram\"><img src=\"images/b6-image2.png\" alt=\"Reference diagram\">",
+  "explanation": "The correct answer is Power Apps & Power Automate. Power Platform is a low-code option for creating business solutions. It includes major products: Power Apps, Power Automate, Power BI, Copilot Studio, Power Pages.   You need to use Power Apps to create a mobile app for salespeople. Then you add Power Automate flow to send an email to the customer, add an invoice to SharePoint, and post a message to Microsoft Teams. This flow will be triggered manually by submitting a customer order. Let me tell you in detail to help you understand how it works. Power Apps: Usage: Power Apps will be used to create a mobile app for salespeople. Reason: Power Apps is ideal for building custom applications, such as mobile apps tailored to the needs of salespeople. It provides a user-friendly interface for designing and developing apps without extensive coding. Salespeople can easily input customer orders through this app, simplifying the data entry process. Power Automate (formerly Microsoft Flow): Usage: Power Automate flow will be used to automate several tasks, including sending an email to the customer, adding an invoice to SharePoint, and posting a message to Microsoft Teams. Reason: Power Automate is designed for workflow automation and integrates seamlessly with Power Apps. It allows you to create automated workflows triggered by specific events or actions, such as submitting a customer order through the Power App. By using Power Automate, you can streamline these operations and ensure they are executed efficiently and consistently. SharePoint: Usage: SharePoint will be used to store and manage invoices. Reason: SharePoint is a robust document management and collaboration platform that integrates well with Power Platform components. It provides a secure and organized repository for storing invoices generated through the app. This ensures that invoices are easily accessible, searchable, and shareable within the organization. Microsoft Teams: Usage: Microsoft Teams will be used to facilitate team communication and notification. Reason: Microsoft Teams offers a collaborative environment for teams to communicate and collaborate in real time. When the Power Automate flow triggers, posting a message in a Teams channel ensures that relevant team members are immediately notified about new customer orders and invoices. This enhances communication, coordination, and visibility among team members.   References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-extend-business-solutions-microsoft-power-platform/2-describe-microsoft-power-platform-business-solutions-work-together\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Microsoft Power Platform business solutions work together with Microsoft 365 apps and services - Training | Microsoft Learn</a> <a href=\"https://www.microsoft.com/videoplayer/embed/RW10klk\" target=\"_blank\" rel=\"noopener noreferrer\">Create a solution in the Power platform</a><img src=\"images/b6-image1-en.png\" alt=\"Reference diagram\"><img src=\"images/b6-image2.png\" alt=\"Reference diagram\">",
   "testSet": 11
  },
  {
@@ -14271,7 +14269,7 @@
    {
     "id": "a",
     "text": "No",
-    "explanation": "Custom connectors are not limited to instant flows only. They can also be used in scheduled flows, automated flows, and UI flows within the Power Platform. Custom connectors allow developers to connect Power Platform apps to external data sources and services, providing flexibility and customization in app development."
+    "explanation": "Custom connectors are not limited to instant flows only. They can also be used in scheduled flows and automated flows, and in Power Apps and Copilot Studio. Custom connectors allow developers to connect Power Platform apps to external data sources and services, providing flexibility and customization in app development."
    },
    {
     "id": "b",
@@ -14628,7 +14626,7 @@
   "id": "q460",
   "type": "multi",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "Which of these correctly describe how Copilot can be used in Power Platform? (Select all that apply)",
+  "text": "A team lead wants to know how Copilot could help staff who are new to Power Platform before rolling it out.<br><br>Which of these correctly describe how Copilot can be used in Power Platform? (Select all that apply)",
   "options": [
    {
     "id": "a",
@@ -14735,7 +14733,7 @@
   "id": "q463",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "Power Automate has a tool called Flow Checker available while you're building flows.<br><br>What's its main function?",
+  "text": "A new maker at Northwind Traders is building a first cloud flow and asks about the tools in the designer.<br><br>Power Automate has a tool called Flow Checker available while you're building flows.<br><br>What's its main function?",
   "options": [
    {
     "id": "a",
@@ -14814,7 +14812,7 @@
   "id": "q466",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "What can you actually administer from the Microsoft 365 admin center?",
+  "text": "A newly appointed IT administrator is sorting out which admin tasks belong in which admin center.<br><br>What can you actually administer from the Microsoft 365 admin center?",
   "options": [
    {
     "id": "a",
@@ -14828,8 +14826,8 @@
    },
    {
     "id": "c",
-    "text": "Portals",
-    "explanation": "This option is incorrect. Portals are not typically administered through the Microsoft 365 Admin Center. Portals in the Power Platform are usually managed through the Power Apps Maker Portal or the Dynamics 365 Admin Center."
+    "text": "Power Pages sites",
+    "explanation": "This option is incorrect. Power Pages sites (formerly Power Apps portals) are not administered through the Microsoft 365 Admin Center. They are managed in Power Pages and the Power Platform admin center."
    },
    {
     "id": "d",
@@ -15456,12 +15454,12 @@
   "id": "q486",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "Review the following two scenarios and answer Yes or No for each.<br><br>Scenario 1: Users report that the bot cannot properly recognize their responses to a question.<br><br>Your manager suggests adding extra keywords by using Synonyms in the Question node to improve recognition.<br><br>Should you follow this advice? Scenario 2: Your organization wants to measure customer satisfaction for a newly launched Copilot Studio bot.<br><br>Your manager suggests adding an action at the end of the conversation to run a short survey asking whether the user's question was answered.<br><br>Should you follow this advice?",
+  "text": "Review the following two scenarios and answer Yes or No for each.<br><br>Scenario 1: Users report that the agent cannot properly recognize their responses to a question.<br><br>Your manager suggests adding extra keywords by using Synonyms in the Question node to improve recognition.<br><br>Should you follow this advice? Scenario 2: Your organization wants to measure customer satisfaction for a newly launched Copilot Studio agent.<br><br>Your manager suggests adding an action at the end of the conversation to run a short survey asking whether the user's question was answered.<br><br>Should you follow this advice?",
   "options": [
    {
     "id": "a",
     "text": "A. Scenario 1: Yes; Scenario 2: Yes",
-    "explanation": "Correct. Adding synonyms helps the bot recognize different words or phrases that users may use when responding, improving understanding and response accuracy. Adding a customer satisfaction survey at the end of a conversation lets the organization collect feedback and measure whether users' questions were successfully answered."
+    "explanation": "Correct. Adding synonyms helps the agent recognize different words or phrases that users may use when responding, improving understanding and response accuracy. Adding a customer satisfaction survey at the end of a conversation lets the organization collect feedback and measure whether users' questions were successfully answered."
    },
    {
     "id": "b",
@@ -15471,18 +15469,18 @@
    {
     "id": "c",
     "text": "C. Scenario 1: No; Scenario 2: Yes",
-    "explanation": "This gets Scenario 1 wrong. Adding synonyms helps the bot recognize different words or phrases users may use, which improves understanding and response accuracy, so the answer should be Yes, not No."
+    "explanation": "This gets Scenario 1 wrong. Adding synonyms helps the agent recognize different words or phrases users may use, which improves understanding and response accuracy, so the answer should be Yes, not No."
    },
    {
     "id": "d",
     "text": "D. Scenario 1: No; Scenario 2: No",
-    "explanation": "This gets both scenarios wrong. Synonyms improve the bot's ability to recognize varied user input, and a post-conversation survey is a valid way to measure customer satisfaction - both should be Yes."
+    "explanation": "This gets both scenarios wrong. Synonyms improve the agent's ability to recognize varied user input, and a post-conversation survey is a valid way to measure customer satisfaction - both should be Yes."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "<strong>Scenario 1 - Yes:</strong> Adding synonyms helps the bot recognize different words or phrases that users may use when responding. This can improve the bot's understanding and response accuracy.\n\n<strong>Scenario 2 - Yes:</strong> Adding a customer satisfaction survey at the end of a conversation allows the organization to collect feedback and measure whether users' questions were successfully answered.\n\n<strong>PL-900 Exam Focus:</strong> * Synonyms - Improve recognition * Survey - Collect user feedback\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-virtual-agents/authoring-create-edit-topics\" target=\"_blank\" rel=\"noopener noreferrer\">Create and edit topics - Power Virtual Agents | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-virtual-agents/analytics-csat\" target=\"_blank\" rel=\"noopener noreferrer\">Customer satisfaction analytics - Power Virtual Agents | Microsoft Learn</a>",
+  "explanation": "<strong>Scenario 1 - Yes:</strong> Adding synonyms helps the agent recognize different words or phrases that users may use when responding. This can improve the agent's understanding and response accuracy.\n\n<strong>Scenario 2 - Yes:</strong> Adding a customer satisfaction survey at the end of a conversation allows the organization to collect feedback and measure whether users' questions were successfully answered.\n\n<strong>PL-900 Exam Focus:</strong> * Synonyms - Improve recognition * Survey - Collect user feedback\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-virtual-agents/authoring-create-edit-topics\" target=\"_blank\" rel=\"noopener noreferrer\">Create and edit topics - Microsoft Copilot Studio | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-virtual-agents/analytics-csat\" target=\"_blank\" rel=\"noopener noreferrer\">Customer satisfaction analytics - Microsoft Copilot Studio | Microsoft Learn</a>",
   "testSet": 11
  },
  {
@@ -16120,12 +16118,12 @@
   "id": "q505",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "Which of these correctly pairs a Power Automate flow type with its description?",
+  "text": "A trainer is helping new makers tell the Power Automate flow types apart.<br><br>Which of these correctly pairs a Power Automate flow type with its description?",
   "options": [
    {
     "id": "a",
     "text": "A. Instant flow, runs on a schedule.",
-    "explanation": "Instant flow in Power Automate is designed to run manually, triggered by a specific event or action, such as a button click or a new email arrival. It does not run on a schedule like a scheduled flow."
+    "explanation": "Instant flow in Power Automate is designed to run manually, started by a person, for example with a button click. It does not run on a schedule like a scheduled flow."
    },
    {
     "id": "b",
@@ -16217,25 +16215,35 @@
  },
  {
   "id": "q508",
-  "type": "truefalse",
+  "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "True or false: managed solutions always protect Power Platform components from being edited once they're exported to another environment.",
+  "text": "A team is building an app in its development environment and wants to keep changing the components freely until the work is ready to be moved to test.<br><br>Which kind of solution should the makers work in?",
   "options": [
    {
     "id": "a",
-    "text": "True",
-    "explanation": "This is incorrect. Managed solutions don't automatically protect every component by default - protection depends on the managed properties (like IsCustomizable) that the solution publisher explicitly sets. Microsoft's own guidance phrases this as a recommendation (\"we recommend that you set managed properties so your managed components can't be modified\"), not a guarantee that applies \"always.\""
+    "text": "A managed solution",
+    "explanation": "This is incorrect. Managed solutions are used in test and production environments to prevent unauthorized changes."
    },
    {
     "id": "b",
-    "text": "False",
-    "explanation": "This is the correct option. By default, custom solution components remain customizable even inside a managed solution. Protection from editing only happens if the solution publisher explicitly sets managed properties (such as IsCustomizable) to restrict changes - it isn't automatic just because a solution is \"managed.\""
+    "text": "An unmanaged solution",
+    "explanation": "Correct. Changes are made in an unmanaged solution in the development environment, which allows full editing."
+   },
+   {
+    "id": "c",
+    "text": "A flow package",
+    "explanation": "This is incorrect. A flow package moves a single non-solution flow and is not where an app team develops its components."
+   },
+   {
+    "id": "d",
+    "text": "No solution, because solutions are only for production",
+    "explanation": "This is incorrect. Solutions are used from development onwards to move components between environments."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "Managed solutions can lock the configuration of app components, but this protection isn't automatic just because a solution is managed - by default, custom solution components remain customizable, even once imported into another environment. Protection only kicks in if the solution publisher explicitly sets managed properties (like IsCustomizable and related settings) to restrict editing.\n\nKey Point: \"Managed\" controls how the solution itself can be uninstalled/upgraded and whether it can still be edited by the publisher - it does not, by default, guarantee that every component becomes read-only for everyone in the target environment. That level of protection has to be configured deliberately via managed properties.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/use-managed-properties\" target=\"_blank\" rel=\"noopener noreferrer\">Use managed properties to control customization - Power Platform | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/data-platform/solutions-overview\" target=\"_blank\" rel=\"noopener noreferrer\">Solutions overview - Power Apps | Microsoft Learn</a>",
+  "explanation": "In application lifecycle management, makers build in a development environment using an unmanaged solution, which allows full editing. Managed solutions are used in test and production environments to prevent unauthorized modifications to deployed components. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-power-platform-administration-governance/6-describe-application-lifecycle-management-power-platform\" target=\"_blank\" rel=\"noopener noreferrer\">Describe application lifecycle management with Power Platform pipelines - Training | Microsoft Learn</a>",
   "testSet": 11
  },
  {
@@ -16270,33 +16278,33 @@
   "id": "q510",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "Match each licensing model to its feature. Models: 1. Per-user plan, 2. Per-app plan, 3. Pay-as-you-go, 4. Free plan. Features: A. Unlimited app creation, B. Access to specific apps, C. Charges based on usage, D. No premium connectors.",
+  "text": "A maker is choosing connectors for a new project and wants to be sure about the terms.<br><br>Match each connector term to its description.<br><br>Terms: 1. Standard connector, 2. Premium connector, 3. Custom connector, 4. Trigger. Descriptions: A. Built by you for a service that has an API but no prebuilt connector, B. An event that starts a flow, C. A prebuilt connector available without a premium license, D. A prebuilt connector that needs a premium license",
   "options": [
    {
     "id": "a",
-    "text": "1 - A, 2 - B, 3 - C, 4 - D",
-    "explanation": "Correct. Per-user plan goes with A (Unlimited app creation); Per-app plan goes with B (Access to specific apps); Pay-as-you-go goes with C (Charges based on usage); Free plan goes with D (No premium connectors)."
+    "text": "1 - C, 2 - D, 3 - A, 4 - B",
+    "explanation": "Correct. Standard connectors need no premium license, premium connectors do, custom connectors are built for services without a prebuilt one, and a trigger starts a flow."
    },
    {
     "id": "b",
-    "text": "1 - B, 2 - C, 3 - D, 4 - A",
-    "explanation": "This is incorrect. Per-user plan is matched with B here, but it belongs with A (Unlimited app creation); Per-app plan is matched with C here, but it belongs with B (Access to specific apps); Pay-as-you-go is matched with D here, but it belongs with C (Charges based on usage); and 1 more pair(s) are also wrong."
+    "text": "1 - D, 2 - C, 3 - A, 4 - B",
+    "explanation": "This is incorrect. Standard and premium connectors are the wrong way round."
    },
    {
     "id": "c",
-    "text": "1 - C, 2 - D, 3 - A, 4 - B",
-    "explanation": "This is incorrect. Per-user plan is matched with C here, but it belongs with A (Unlimited app creation); Per-app plan is matched with D here, but it belongs with B (Access to specific apps); Pay-as-you-go is matched with A here, but it belongs with C (Charges based on usage); and 1 more pair(s) are also wrong."
+    "text": "1 - C, 2 - D, 3 - B, 4 - A",
+    "explanation": "This is incorrect. Custom connector and trigger are the wrong way round."
    },
    {
     "id": "d",
-    "text": "1 - D, 2 - A, 3 - B, 4 - C",
-    "explanation": "This is incorrect. Per-user plan is matched with D here, but it belongs with A (Unlimited app creation); Per-app plan is matched with A here, but it belongs with B (Access to specific apps); Pay-as-you-go is matched with B here, but it belongs with C (Charges based on usage); and 1 more pair(s) are also wrong."
+    "text": "1 - A, 2 - B, 3 - C, 4 - D",
+    "explanation": "This is incorrect. None of the terms is paired with its description."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "The Per user plan in Microsoft Power Platform allows users to create an unlimited number of apps without any restrictions. This licensing model is suitable for organizations or individuals who need the flexibility to create multiple apps tailored to their specific needs. On the other hand, the Per app plan provides access to specific apps, limiting the user's access to only the designated applications. This model is ideal for users who require access to a limited set of applications based on their roles or responsibilities. Additionally, the Pay-as-you-go model charges users based on their actual usage of the platform, making it a cost-effective option for organizations with fluctuating usage patterns. Lastly, the Free plan does not include premium connectors, limiting the user's access to advanced integration capabilities that require premium features. A - 1 (Per user plan allows unlimited app creation) B - 2 (Per app plan provides access to specific apps) C - 3 (Pay-as-you-go charges based on usage) D - 4 (Free plan does not include premium connectors)<img src=\"images/b6-image20.png\" alt=\"Reference diagram\">",
+  "explanation": "Connectors let apps and flows work with other services. Standard connectors are included without a premium license, premium connectors need premium licensing, and custom connectors can be built for any service that exposes an API. Within a connector, a trigger is an event that starts a flow and an action is a step the flow performs. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/8-describe-value-connectors-integrate-services-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of connectors - Training | Microsoft Learn</a>",
   "testSet": 11
  },
  {
@@ -16569,43 +16577,35 @@
  },
  {
   "id": "q519",
-  "type": "multi",
-  "section": "Manage the Microsoft Power Platform environment",
-  "text": "Which of these are valid options for importing and exporting data in Dataverse? (Select all that apply)",
+  "type": "single",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "Before building an HR agent, a team lists the documents and systems the agent will use. Some of the documents have not been updated for years.<br><br>What should the team confirm about the data in the design stage?",
   "options": [
    {
     "id": "a",
-    "text": "A) Use Power Query to import data from external sources",
-    "explanation": "Using Power Query to import data from external sources is a valid option for importing data into Dataverse. Power Query allows users to connect to various data sources, transform the data, and load it into Dataverse tables."
+    "text": "That it is current, accurate and accessible with appropriate permissions",
+    "explanation": "Correct. The design stage identifies the knowledge sources and confirms that the data is current, accurate and accessible with appropriate permissions."
    },
    {
     "id": "b",
-    "text": "B) Export data using Excel or CSV formats",
-    "explanation": "Exporting data using Excel or CSV formats is a valid option for exporting data from Dataverse. This allows users to easily extract data from Dataverse tables and work with it in external tools or share it with others."
+    "text": "That it is as large as possible",
+    "explanation": "This is incorrect. More content is not useful when it is out of date or wrong."
    },
    {
     "id": "c",
-    "text": "C) Import data by copying and pasting into a Word document",
-    "explanation": "Importing data by copying and pasting into a Word document is not a valid option for importing data into Dataverse. Word documents are not designed for data import functionality within Dataverse."
+    "text": "That every user can see every document",
+    "explanation": "This is incorrect. Access should follow appropriate permissions."
    },
    {
     "id": "d",
-    "text": "D) Use dataflows to automate recurring imports",
-    "explanation": "Using dataflows to automate recurring imports is a valid option for importing data into Dataverse. Dataflows can be set up to extract, transform, and load data from various sources into Dataverse tables on a scheduled basis."
-   },
-   {
-    "id": "e",
-    "text": "E) Export data using the built-in “Export to Excel” feature",
-    "explanation": "Exporting data using the built-in “Export to Excel” feature is a valid option for exporting data from Dataverse. This feature allows users to quickly export data from Dataverse tables into Excel for further analysis or sharing."
+    "text": "That it is stored on the maker's own computer",
+    "explanation": "This is incorrect. Knowledge should come from managed sources that the agent can reach."
    }
   ],
   "correct": [
-   "a",
-   "b",
-   "d",
-   "e"
+   "a"
   ],
-  "explanation": "How this Q’s is relevant for PL900 exam: It validates understanding of Dataverse fundamentals, specifically supported methods for importing and exporting data. Correct Answers: A) Use Power Query to import data from external sources B) Export data using Excel or CSV formats D) Use dataflows to automate recurring imports E) Export data using the built-in “Export to Excel” feature Why C is wrong: Dataverse does not support importing data by copying into a Word document. Data must be structured and imported through supported formats like Excel, CSV, or via Power Query and dataflows.",
+  "explanation": "The envision and design stage asks what data the agent needs: identify the knowledge sources and systems, and confirm that the data is current, accurate and accessible with appropriate permissions. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><img src=\"images/kp-q519.png\" alt=\"Reference diagram\">",
   "testSet": 11
  },
  {
@@ -16944,28 +16944,33 @@
   "id": "q530",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "A cloud flow that's supposed to update a database fails intermittently, and you suspect a configuration error in the data-input step.<br><br>How could Flow Checker help resolve this?",
+  "text": "A cloud flow that updates a SharePoint list worked for months. It started failing at that step on the day the flow owner changed their account password.<br><br>What should the maker do first?",
   "options": [
    {
     "id": "a",
-    "text": "Flow Checker provides detailed insights into configuration errors in the data input step, allowing for targeted resolution.",
-    "explanation": "Flow Checker is designed to provide detailed insights into configuration errors within a flow, including the data input step. By using Flow Checker, you can pinpoint the specific issues causing the intermittent failures and take targeted actions to resolve them."
+    "text": "Delete the flow and build it again from a template",
+    "explanation": "This is incorrect. The flow design has not changed, so rebuilding it is not needed."
    },
    {
     "id": "b",
-    "text": "Flow Checker automatically corrects configuration errors in the flow.",
-    "explanation": "Flow Checker does not automatically correct configuration errors in the flow. It is a tool that helps identify and highlight potential issues, but it is up to the user to make the necessary corrections based on the insights provided by Flow Checker."
+    "text": "Update the connection that the step uses with the new credentials",
+    "explanation": "Correct. A connection that stopped working because the account password changed can be updated with the new credentials."
    },
    {
     "id": "c",
-    "text": "Flow Checker simulates various data inputs to identify potential failures.",
-    "explanation": "Flow Checker does not simulate various data inputs to identify potential failures. Its primary function is to analyze the flow configuration and highlight any errors or issues that may be causing failures. It does not actively test different data inputs to predict failures."
+    "text": "Change the SharePoint list into a Dataverse table",
+    "explanation": "This is incorrect. Moving the data does not fix a connection with outdated credentials."
+   },
+   {
+    "id": "d",
+    "text": "Add a second trigger to the flow",
+    "explanation": "This is incorrect. A trigger starts a flow and does not repair a connection."
    }
   ],
   "correct": [
-   "a"
+   "b"
   ],
-  "explanation": "Why correct: Flow Checker highlights misconfigured connectors, missing fields, or invalid expressions so you can fix them. Why others are wrong: Automatically corrects errors - It suggests fixes but doesn’t autocorrect. Simulates inputs - Flow Checker doesn’t simulate; you must test flows manually.",
+  "explanation": "Flows use connections that hold the sign-in for each service. When the password of an account changes, a connection that uses it can stop working. Updating the connection with the new credentials fixes it, and the updated connection is used by both Power Apps and Power Automate. References: <a href=\"https://learn.microsoft.com/en-us/power-automate/add-manage-connections\" target=\"_blank\" rel=\"noopener noreferrer\">Manage connections in Power Automate | Microsoft Learn</a>",
   "testSet": 11
  },
  {
@@ -17622,7 +17627,7 @@
   "id": "q551",
   "type": "single",
   "section": "Describe the business value of Microsoft Power Platform",
-  "text": "AppSource is best described as which of the following?",
+  "text": "During a planning meeting, a colleague at Contoso suggests checking AppSource, and a new team member asks what it is.<br><br>AppSource is best described as which of the following?",
   "options": [
    {
     "id": "a",
@@ -18405,7 +18410,7 @@
  {
   "id": "q590",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
   "text": "On the Overview page of the analytics for an agent, a manager wants to know how many distinct conversations the agent handled in the selected time period.<br><br>Which measure shows this?",
   "options": [
    {
