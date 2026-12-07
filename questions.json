@@ -1888,49 +1888,30 @@
  },
  {
   "id": "q61",
-  "type": "multi",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Fabrikam Inc.'s HR team is rolling out a self-service platform and wants staff to understand its uses.<br><br>Which of these are valid use cases for an employee self-service platform?",
+  "type": "single",
+  "section": "Manage the Microsoft Power Platform environment",
+  "text": "Contoso Electronics wants to track which technicians are certified to service which product categories. A technician can be certified for multiple categories, and each category can have multiple certified technicians.<br><br>Which relationship type should be used?",
   "options": [
    {
     "id": "a",
-    "text": "A. Submitting leave requests without needing HR intervention",
-    "explanation": "Employee self-service platforms allow employees to submit leave requests directly without the need for HR intervention. This streamlines the process and empowers employees to manage their own time off."
+    "text": "One-to-many (1:N)",
+    "explanation": "This is incorrect. In a one-to-many relationship each related row points to only one parent row, so a technician or a category could not have several of the other on both sides."
    },
    {
     "id": "b",
-    "text": "B. Tracking shifts and completing compliance training in hospitality",
-    "explanation": "In industries like hospitality, tracking shifts and completing compliance training are essential tasks that can be efficiently handled through employee self-service platforms. This helps in ensuring workforce management and regulatory compliance."
+    "text": "Many-to-many (N:N)",
+    "explanation": "Correct. Each technician can have many categories and each category can have many technicians."
    },
    {
     "id": "c",
-    "text": "C. Automating backend system integrations across departments",
-    "explanation": "This is not a direct use case of self-service platforms; it refers more to IT or system-level automation. Automating backend system integrations across departments is not a typical use case for employee self-service platforms. These platforms are more focused on empowering employees with self-service capabilities rather than backend system integrations."
-   },
-   {
-    "id": "d",
-    "text": "D. Accessing HR documents and enrolling in benefits programs",
-    "explanation": "Accessing HR documents and enrolling in benefits programs are common use cases for employee self-service platforms. This allows employees to easily access important information and manage their benefits without the need for HR assistance."
-   },
-   {
-    "id": "e",
-    "text": "E. Registering for workshops and submitting expense claims in the public sector",
-    "explanation": "Registering for workshops and submitting expense claims in the public sector are valid use cases for employee self-service platforms. These platforms enable employees to take control of their professional development and expense management processes."
-   },
-   {
-    "id": "f",
-    "text": "F. Organizing course schedules and submitting professional development requests in education",
-    "explanation": "Organizing course schedules and submitting professional development requests in education are suitable tasks for employee self-service platforms. These platforms empower educators and staff to manage their training and development needs efficiently."
+    "text": "One-to-one (1:1)",
+    "explanation": "This is incorrect. It would limit each technician to a single category and each category to a single technician."
    }
   ],
   "correct": [
-   "a",
-   "b",
-   "d",
-   "e",
-   "f"
+   "b"
   ],
-  "explanation": "A. Employees can submit leave requests directly, reducing dependency on HR. B. Hospitality staff can manage shifts and complete required training independently. C. This is not a direct use case of self-service platforms; it refers more to IT or system-level automation. D. Self-service platforms give employees access to HR documents and benefits enrollment tools. E. Government employees can use these platforms to simplify administrative tasks like expense claims and workshop registration. F. Faculty and staff in education can manage schedules and professional development through self-service portals.",
+  "explanation": "This is a many-to-many (N:N) relationship, because rows in each table can be related to several rows in the other.\n\nDataverse manages it with an automatically created intersect table that stores the links between the two tables. A one-to-many relationship uses a lookup column on the related table instead.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-dataverse/3-describe-tables-columns-relationships-microsoft-dataverse\" target=\"_blank\" rel=\"noopener noreferrer\">Describe tables, columns, and relationships in Dataverse - Training | Microsoft Learn</a><img src=\"images/kp-q61.png\" alt=\"Reference diagram\">",
   "testSet": 12
  },
  {
@@ -2634,29 +2615,29 @@
  {
   "id": "q83",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "The web development team at Skyline Enterprises is configuring security for their Power Pages site.<br><br>Which design-studio workspace should they use?",
+  "section": "Manage the Microsoft Power Platform environment",
+  "text": "A maker wants to automatically display an error message when a user tries to save a service request without selecting a priority level.<br><br>Which Dataverse capability is the most appropriate choice?",
   "options": [
    {
     "id": "a",
-    "text": "Pages workspace",
-    "explanation": "The Pages workspace in the design studio is primarily used for designing and managing the layout and content of Power Pages. It is not the correct workspace for configuring security settings for the Power Pages site."
+    "text": "A Power Automate cloud flow triggered on record creation",
+    "explanation": "This is incorrect. A flow triggered by record creation runs after the record has been saved, so it cannot stop the save and show the message to the user."
    },
    {
     "id": "b",
-    "text": "Security workspace",
-    "explanation": "The Security workspace in the design studio is specifically designed for configuring security settings and permissions for Power Pages sites. This workspace allows the web development team at Skyline Enterprises to define roles, access levels, and other security measures to protect their Power Pages site. <a href=\"https://learn.microsoft.com/en-us/power-pages/getting-started/use-security-workspace\" target=\"_blank\" rel=\"noopener noreferrer\">Overview of the Security workspace | Microsoft Learn</a>"
+    "text": "A business rule that validates the Priority column and displays an error message when it is empty",
+    "explanation": "Correct. A business rule can check the column, show an error message and prevent the record from being saved, without code."
    },
    {
     "id": "c",
-    "text": "Data workspace",
-    "explanation": "The Data workspace in the design studio is focused on managing and manipulating data sources and connections for Power Platform applications. While data security is important, it is not the primary workspace for configuring security settings for the Power Pages site."
+    "text": "A rollup column that aggregates priority values across related records",
+    "explanation": "This is incorrect. A rollup column summarizes data from related records. It does not validate what a user enters."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "Security workspace is correct because it manages permissions, roles, and site security. Pages workspace is wrong because it manages page content and layout. Data workspace is wrong because it manages Dataverse tables and forms.",
+  "explanation": "Business rules are built in a visual, no-code designer. They can set values, make a column required or optional, show error messages and validate data before a record is saved.\n\nBecause the rule is defined on the table, it does not have to be repeated in each app that uses the table.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-dataverse/4-describe-options-business-logic-microsoft-dataverse\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the options for business logic in Dataverse - Training | Microsoft Learn</a><img src=\"images/kp-q83.png\" alt=\"Reference diagram\">",
   "testSet": 12
  },
  {
@@ -3169,7 +3150,7 @@
  {
   "id": "q99",
   "type": "multi",
-  "section": "Demonstrate the capabilities of Power Automate",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
   "text": "A government services agent needs to: answer questions about tax-filing policy; trigger workflows to submit tax forms; store citizen data securely; and be reachable through the official website.<br><br>Which FOUR capabilities does it need?",
   "options": [
    {
@@ -3980,34 +3961,29 @@
  {
   "id": "q126",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A business user types this prompt: \"Create an app to track employee equipment requests and approvals.\" What's the main benefit of generative AI in a scenario like this?",
+  "section": "Manage the Microsoft Power Platform environment",
+  "text": "A maker at Contoso Electronics wants to write warranty logic in Power Fx and is comparing two Dataverse options.<br><br>What distinguishes Dataverse Functions from calculated columns when implementing Power Fx logic?",
   "options": [
    {
     "id": "a",
-    "text": "A. Automatically creating an initial app and data model from natural language",
-    "explanation": "Generative AI can automatically create an initial app and data model based on natural language input, which can significantly speed up the app development process for tracking employee equipment requests and approvals."
+    "text": "Dataverse Functions accept input parameters and can be called from apps and flows; calculated columns compute a single value when a record is read",
+    "explanation": "Correct. A function is reusable logic that takes inputs and can be called from apps and flows. A calculated column produces one value for a row."
    },
    {
     "id": "b",
-    "text": "B. Automatically publishing the app to production",
-    "explanation": "Automatically publishing the app to production is not the primary benefit of generative AI in this scenario. While it can be a useful feature, the main advantage lies in creating the initial app and data model from natural language."
+    "text": "Calculated columns run on the server; Dataverse Functions run on the client",
+    "explanation": "This is incorrect. Dataverse Functions are server-side logic, stored in Dataverse."
    },
    {
     "id": "c",
-    "text": "C. Eliminating the need for testing",
-    "explanation": "Generative AI does not eliminate the need for testing in app development. Testing is a crucial step to ensure the app functions correctly and meets the requirements of tracking employee equipment requests and approvals."
-   },
-   {
-    "id": "d",
-    "text": "D. Replacing Dataverse",
-    "explanation": "Generative AI does not replace Dataverse in this scenario. Dataverse is a data platform that provides a secure and scalable database for storing and managing data, which is essential for tracking employee equipment requests and approvals."
+    "text": "Dataverse Functions are only available in canvas apps",
+    "explanation": "This is incorrect. Functions can be used from Power Apps and Power Automate, not only from canvas apps."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "A business user enters the prompt: “Create an app to track employee equipment requests and approvals.” The user is not writing code or manually designing tables. The expectation is that generative AI will interpret the natural language and produce a working starting point. A. Automatically creating an initial app and data model from natural language - Correct Generative AI in the Power Platform allows users to describe requirements in plain language. Copilot then generates: Dataverse tables with fields like “Employee Name,” “Equipment Requested,” “Approval Status.” A canvas app connected to those tables. This is the primary benefit: rapid prototyping without coding. B. Automatically publishing the app to production - Wrong Copilot does not bypass governance or deployment steps. Publishing is still a separate step that the maker performs. C. Eliminating the need for testing - Wrong Testing is always required to validate functionality, security, and compliance. Generative AI accelerates creation but does not remove testing responsibilities. D. Replacing Dataverse - Wrong Copilot relies on Dataverse to store and structure data. It does not replace Dataverse; instead, it automatically generates tables within it.",
+  "explanation": "Dataverse Functions are named, reusable Power Fx logic that runs on the server. They can accept input parameters, return a result and be called from apps and flows. A calculated column computes a single value from other columns.\n\nDataverse Functions are currently a preview feature and are not intended for production use.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/data-platform/functions-overview\" target=\"_blank\" rel=\"noopener noreferrer\">Functions in Microsoft Dataverse (preview) - Power Apps | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/data-platform/define-calculated-fields\" target=\"_blank\" rel=\"noopener noreferrer\">Automate calculations by defining calculated columns - Power Apps | Microsoft Learn</a><img src=\"images/kp-q126.png\" alt=\"Reference diagram\">",
   "testSet": 12
  },
  {
@@ -8152,29 +8128,29 @@
  {
   "id": "q258",
   "type": "single",
-  "section": "Manage the Microsoft Power Platform environment",
-  "text": "At BlueWave Consulting, developers need a safe space to test new apps without touching live data.<br><br>Which Power Platform environment type is best suited for building and testing apps without affecting production data?",
+  "section": "Demonstrate the capabilities of Power Apps",
+  "text": "A salesperson is working on an opportunity record in a model-driven app and finds that a new contact has to be added.<br><br>What type of Dataverse form would a maker use to allow users to quickly create a new contact record without leaving the current opportunity record they are working in?",
   "options": [
    {
     "id": "a",
-    "text": "Default",
-    "explanation": "The Default environment in the Power Platform is shared by all licensed users and is meant for personal productivity, and it does not provide the level of isolation needed to ensure that live production data is not affected. It is not the best choice for creating and testing apps without impacting production data."
+    "text": "Main form",
+    "explanation": "This is incorrect. The main form is the primary form for working with a record, and using it means going to the record itself."
    },
    {
     "id": "b",
-    "text": "Sandbox",
-    "explanation": "The Sandbox environment in the Power Platform is specifically designed for creating and testing apps without affecting production data. It offers a safe and isolated space where developers can experiment and make changes without the risk of impacting live data. This environment type is the best suited for ensuring the safety of production data."
+    "text": "Card form",
+    "explanation": "This is incorrect. A card form shows data in a compact layout, for example in a view. It is not for creating records."
    },
    {
     "id": "c",
-    "text": "Production",
-    "explanation": "The Production environment in the Power Platform is where live data and apps are deployed for actual use by end-users. It is not recommended for creating and testing apps without affecting production data, as any changes made in this environment can directly impact live data. It is essential to use a separate environment like Sandbox for testing purposes."
+    "text": "Quick create form",
+    "explanation": "Correct. A quick create form opens in a side panel with only the essential columns, so the user does not leave the current screen."
    }
   ],
   "correct": [
-   "b"
+   "c"
   ],
-  "explanation": "Sandbox is correct because it provides a safe environment for testing without impacting production. Default is wrong because it’s a shared environment, not ideal for testing. Production is wrong because it contains live data and should not be used for testing.   <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/environments-overview\" target=\"_blank\" rel=\"noopener noreferrer\">Power Platform environments overview - Power Platform | Microsoft Learn</a><img src=\"images/b3-image21.png\" alt=\"Reference diagram\">",
+  "explanation": "A quick create form is best for creating a new record quickly when only the essential columns are needed. It appears in a side panel, so users do not navigate away from what they are doing.\n\nOther form types include the main form, the quick view form (read-only related data) and the card form (compact display).\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/create-and-edit-forms\" target=\"_blank\" rel=\"noopener noreferrer\">Create and design model-driven app forms - Power Apps | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/create-edit-quick-create-forms\" target=\"_blank\" rel=\"noopener noreferrer\">Create or edit model-driven app quick create forms - Power Apps | Microsoft Learn</a><img src=\"images/kp-q258.png\" alt=\"Reference diagram\">",
   "testSet": 12
  },
  {
@@ -8651,7 +8627,7 @@
    "d",
    "e"
   ],
-  "explanation": "Model-driven apps excel when your solution needs: * Complex data modeling * Role-based security * Scalability and standardization across teams\n\nWhereas canvas apps shine when you need: * Creative and tailored user experiences * Pixel-perfect UI design * Integration of multiple data sources with logic crafted via Power Fx\n\n<img src=\"images/b4-image5.png\" alt=\"Reference diagram\">",
+  "explanation": "Model-driven apps excel when your solution needs: * Complex data modeling * Role-based security * Scalability and standardization across teams\n\nWhereas canvas apps shine when you need: * Creative and tailored user experiences * Pixel-perfect UI design * Integration of multiple data sources with logic crafted via Power Fx",
   "testSet": 12
  },
  {
@@ -9437,12 +9413,12 @@
   "id": "q298",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "A company evaluating Power Platform has questions about Dataverse's role in Power Apps and Power Automate.<br><br>For each statement, decide Yes or No: 1) model-driven apps require a Dataverse database; 2) by default, a single flow instance can only access one Dataverse database; 3) canvas apps require a Dataverse database.",
+  "text": "A company evaluating Power Platform has questions about Dataverse's role in Power Apps and Power Automate.<br><br>For each statement, decide Yes or No: 1) model-driven apps require a Dataverse database; 2) Dataverse includes ready-made standard tables, such as Account and Contact; 3) canvas apps require a Dataverse database.",
   "options": [
    {
     "id": "a",
     "text": "Yes / Yes / No",
-    "explanation": "Model-driven apps require a Dataverse database. By default, a single flow instance can only access one Dataverse database. Canvas apps do not require a Dataverse database - they can connect to many other data sources instead."
+    "explanation": "Model-driven apps require a Dataverse database. Dataverse includes ready-made standard tables, such as Account and Contact. Canvas apps do not require a Dataverse database - they can connect to many other data sources instead."
    },
    {
     "id": "b",
@@ -9452,7 +9428,7 @@
    {
     "id": "c",
     "text": "Yes / No / No",
-    "explanation": "This is incorrect. Statement 2 is Yes: by default, a flow works with the Dataverse database of its own environment."
+    "explanation": "This is incorrect. Statement 2 is Yes: Dataverse includes ready-made standard tables, such as Account and Contact."
    },
    {
     "id": "d",
@@ -9463,7 +9439,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Correct answers are 1 - Yes 2 - Yes, By default, a flow instance in Power Automate can only access one Microsoft Dataverse database 3 - No, when you create a app you don‘t need to have a database",
+  "explanation": "Correct answers are 1 - Yes 2 - Yes, Dataverse includes standard tables, such as Account and Contact, that are ready to use 3 - No, when you create a app you don‘t need to have a database",
   "testSet": 12
  },
  {
@@ -11512,8 +11488,8 @@
   "options": [
    {
     "id": "a",
-    "text": "Reuben can use the mobile sensors from the device to capture the Latitude and Longitude and then the Bing Maps connector to return an address if needed.",
-    "explanation": "Reuben can indeed achieve recording the location of staff members at the time they check in using Power Apps. By utilizing the mobile sensors on the device, Reuben can capture the Latitude and Longitude coordinates. Additionally, the Bing Maps connector can be used to convert these coordinates into an address if required, providing a comprehensive solution for location tracking within the app."
+    "text": "Reuben can use the mobile sensors from the device to capture the Latitude and Longitude and then a mapping service to return an address if needed.",
+    "explanation": "Reuben can indeed achieve recording the location of staff members at the time they check in using Power Apps. By utilizing the mobile sensors on the device, Reuben can capture the Latitude and Longitude coordinates. Additionally, a mapping service can be used to convert these coordinates into an address if required, providing a comprehensive solution for location tracking within the app."
    },
    {
     "id": "b",
@@ -11529,7 +11505,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Reuben can use the mobile sensors from the device to capture the Latitude and Longitude and then the Bing Maps connector to return an address if needed. Here’s how it works in Power Apps: The app can access the device's GPS location using the Location signal (Location.Latitude and Location.Longitude). Reuben can use this data to automatically capture the staff member’s location at check-in. If he wants to display a human-readable address, he can connect to services like the Bing Maps connector or other reverse geocoding APIs to convert coordinates into an address.",
+  "explanation": "Reuben can use the mobile sensors from the device to capture the Latitude and Longitude and then a mapping service to return an address if needed. Here’s how it works in Power Apps: The app can access the device's GPS location using the Location signal (Location.Latitude and Location.Longitude). Reuben can use this data to automatically capture the staff member’s location at check-in. If he wants to display a human-readable address, he can connect to a mapping service or another reverse geocoding API to convert coordinates into an address.",
   "testSet": 12
  },
  {
@@ -12773,34 +12749,29 @@
  {
   "id": "q403",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Camille wants to build a vacation-request system with minimal effort.<br><br>What should her first step be?",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "Contoso Electronics wants its Copilot Studio agent to answer questions about service records and update them during a chat.<br><br>Which Dataverse capability enables AI agents built in Copilot Studio to query and act on structured Dataverse data in a conversational way?",
   "options": [
    {
     "id": "a",
-    "text": "Create the necessary fields in a SharePoint list and then customize this with Power Apps",
-    "explanation": "While creating the necessary fields in a SharePoint list and customizing it with Power Apps is a valid approach, it may involve more time and effort than starting with a pre-built template or sample app. Checking for existing solutions can streamline the development process."
+    "text": "Dataverse Search",
+    "explanation": "This is incorrect. Dataverse Search helps find information in Dataverse tables, but it is not the capability that lets an agent act on the records."
    },
    {
     "id": "b",
-    "text": "Create a blank app and start by inserting a Date Picker.",
-    "explanation": "Beginning by inserting a Date Picker in a blank app is a good starting point, but it may not be the most efficient way to create a vacation request system with minimal effort. Exploring Microsoft's sample or template apps can provide a quicker path to achieving Camille's goal."
+    "text": "The Dataverse Model Context Protocol (MCP) server",
+    "explanation": "Correct. The MCP server gives agents access to Dataverse tables and records, so they can query them and take actions without custom API integrations."
    },
    {
     "id": "c",
-    "text": "Connect to the Company Outlook Leave Calendar.",
-    "explanation": "Connecting to the Company Outlook Leave Calendar is a specific action that may not directly lead to the creation of a vacation request system. While integrating with Outlook can be useful, exploring Microsoft's sample or template apps can offer a more straightforward solution for Camille's needs."
-   },
-   {
-    "id": "d",
-    "text": "Check for Microsoft sample or template app",
-    "explanation": "Checking for Microsoft sample or template apps is the recommended first step for Camille to build a vacation request system with minimal effort. Utilizing pre-built solutions can accelerate the development process and reduce the complexity of creating the system from scratch."
+    "text": "Business rules defined at the table level",
+    "explanation": "This is incorrect. Business rules validate and control data. They do not connect an agent to it."
    }
   ],
   "correct": [
-   "d"
+   "b"
   ],
-  "explanation": "Microsoft have a number of pre-built templates which can be used. When selected the user can make their own version and start to customize it. These are found under the Create menu of the Power Apps screen. Tips: Leave Request App = For submitting and approving vacation or leave requests Expense Approval App = Handles expense submissions and management workflows Timesheet App = Enables logging and tracking of work hours Help Desk App = Manages IT support tickets and resolutions Inventory Management App = Tracks product stock levels and reorder points Desk Reservation App = Lets users book desks or meeting rooms Visitor Management App = Logs visitors and generates entry passes Meeting Capture App = Records meeting notes, tasks, and follow-ups Asset Checkout App = Allows staff to reserve and check out equipment Shoutout App = Recognizes and shares employee appreciation posts Fundraiser App = Monitors donations and campaign progress Quiz App = Creates custom quizzes for training or engagement These templates can be found directly inside Power Apps Studio or through Microsoft’s Marketplace. <a href=\"https://learn.microsoft.com/en-us/power-apps/teams/use-sample-apps\" target=\"_blank\" rel=\"noopener noreferrer\">Use sample app templates in Teams - Power Apps | Microsoft Learn</a> <a href=\"https://www.microsoft.com/en-us/power-platform/blog/power-apps/create-and-manage-leave-requests-with-ease/?msockid=02b5a3ba949963f61354b5659561628d\" target=\"_blank\" rel=\"noopener noreferrer\">Create and manage leave requests - Microsoft Power Platform Blog</a>",
+  "explanation": "Dataverse can act as a Model Context Protocol (MCP) server. A Copilot Studio agent connected to it can work with tables and records in a conversation, for example to look up information or create a record.\n\nAn administrator enables and configures the MCP server for the environment.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp\" target=\"_blank\" rel=\"noopener noreferrer\">Connect to Dataverse with model context protocol (MCP) - Power Apps | Microsoft Learn</a><img src=\"images/kp-q403.png\" alt=\"Reference diagram\">",
   "testSet": 12
  },
  {
@@ -13833,29 +13804,29 @@
  {
   "id": "q435",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "You want to enable Copilot for your canvas app in Power Apps.<br><br>What's the correct order for these steps?<br><br>A. Save your app and refresh the browser.<br><br>B. Go to Settings in Power Apps Studio.<br><br>C. Turn on Copilot features under Upcoming/Experimental Features.<br><br>D. Open your canvas app in Power Apps Studio.",
+  "section": "Manage the Microsoft Power Platform environment",
+  "text": "A maker at a garden supplies company has a spreadsheet of supplier details to import into an existing Dataverse table. The headings in the spreadsheet do not match the column names in the table.<br><br>How can Copilot help with this task?",
   "options": [
    {
     "id": "a",
-    "text": "D - B - C - A",
-    "explanation": "The correct order of steps to enable Copilot for your canvas app in Power Apps is to first open your canvas app in Power Apps Studio (D), then navigate to Settings (B), enable Copilot features under Upcoming/Experimental Features (C), and finally save your app and refresh the browser (A)."
+    "text": "By turning the existing Dataverse table into a spreadsheet",
+    "explanation": "This is incorrect. The aim is to bring the spreadsheet data into the table, not to replace the table."
    },
    {
     "id": "b",
-    "text": "B - D - C - A",
-    "explanation": "Starting with navigating to Settings in Power Apps Studio (B) is incorrect because the first step should be to open your canvas app in Power Apps Studio (D). Enabling Copilot features under Upcoming/Experimental Features (C) should come before saving your app and refreshing the browser (A)."
+    "text": "By deleting the existing columns and replacing them with the spreadsheet headings",
+    "explanation": "This is incorrect. Copilot maps incoming data to the columns that already exist. It does not need to delete them."
    },
    {
     "id": "c",
-    "text": "D - C - B - A",
-    "explanation": "The order of steps starting with opening your canvas app in Power Apps Studio (D) and then enabling Copilot features under Upcoming/Experimental Features (C) is incorrect. The correct sequence requires navigating to Settings in Power Apps Studio (B) before enabling Copilot features and saving the app (A)."
+    "text": "By analyzing the incoming data and suggesting which existing column each spreadsheet column maps to",
+    "explanation": "Correct. This AI-assisted data mapping reduces manual work and helps prevent mapping mistakes."
    }
   ],
   "correct": [
-   "a"
+   "c"
   ],
-  "explanation": "Enable Copilot for your canvas app Once the environment is configured, you need to enable Copilot specifically for your canvas app: Open your app: Launch your canvas app in Power Apps Studio. Navigate to settings: In the top-right corner, select Settings to access the app’s configuration options. Enable Copilot features: Under the Upcoming Features or Experimental Features section, locate the Copilot-related options and toggle them on. This step activates the Copilot control for your app. Save and Refresh: Save your app and refresh the browser to ensure the changes take effect. <a href=\"https://learn.microsoft.com/en-us/training/modules/build-canvas-app/8-describe-capabilities-copilot-controls\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the capabilities of Copilot controls - Training | Microsoft Learn</a>",
+  "explanation": "When you import a spreadsheet or connect an external data source, Copilot in the Dataverse data workspace analyzes its structure and suggests column mappings to existing Dataverse columns.\n\nThe maker reviews the suggested mappings before the data is brought in.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-dataverse/5-create-modify-tables-columns-use-conversations\" target=\"_blank\" rel=\"noopener noreferrer\">Create and edit tables, columns, and relationships through conversations - Training | Microsoft Learn</a><img src=\"images/kp-q435.png\" alt=\"Reference diagram\">",
   "testSet": 12
  },
  {
@@ -14256,7 +14227,7 @@
    "a",
    "b"
   ],
-  "explanation": "The correct answer is Power Apps & Power Automate. Power Platform is a low-code option for creating business solutions. It includes major products: Power Apps, Power Automate, Power BI, Copilot Studio, Power Pages.   You need to use Power Apps to create a mobile app for salespeople. Then you add Power Automate flow to send an email to the customer, add an invoice to SharePoint, and post a message to Microsoft Teams. This flow will be triggered manually by submitting a customer order. Let me tell you in detail to help you understand how it works. Power Apps: Usage: Power Apps will be used to create a mobile app for salespeople. Reason: Power Apps is ideal for building custom applications, such as mobile apps tailored to the needs of salespeople. It provides a user-friendly interface for designing and developing apps without extensive coding. Salespeople can easily input customer orders through this app, simplifying the data entry process. Power Automate (formerly Microsoft Flow): Usage: Power Automate flow will be used to automate several tasks, including sending an email to the customer, adding an invoice to SharePoint, and posting a message to Microsoft Teams. Reason: Power Automate is designed for workflow automation and integrates seamlessly with Power Apps. It allows you to create automated workflows triggered by specific events or actions, such as submitting a customer order through the Power App. By using Power Automate, you can streamline these operations and ensure they are executed efficiently and consistently. SharePoint: Usage: SharePoint will be used to store and manage invoices. Reason: SharePoint is a robust document management and collaboration platform that integrates well with Power Platform components. It provides a secure and organized repository for storing invoices generated through the app. This ensures that invoices are easily accessible, searchable, and shareable within the organization. Microsoft Teams: Usage: Microsoft Teams will be used to facilitate team communication and notification. Reason: Microsoft Teams offers a collaborative environment for teams to communicate and collaborate in real time. When the Power Automate flow triggers, posting a message in a Teams channel ensures that relevant team members are immediately notified about new customer orders and invoices. This enhances communication, coordination, and visibility among team members.   References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-extend-business-solutions-microsoft-power-platform/2-describe-microsoft-power-platform-business-solutions-work-together\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Microsoft Power Platform business solutions work together with Microsoft 365 apps and services - Training | Microsoft Learn</a> <a href=\"https://www.microsoft.com/videoplayer/embed/RW10klk\" target=\"_blank\" rel=\"noopener noreferrer\">Create a solution in the Power platform</a><img src=\"images/b6-image1-en.png\" alt=\"Reference diagram\"><img src=\"images/b6-image2.png\" alt=\"Reference diagram\">",
+  "explanation": "The correct answer is Power Apps & Power Automate. Power Platform is a low-code option for creating business solutions. It includes major products: Power Apps, Power Automate, Power BI, Copilot Studio, Power Pages.   You need to use Power Apps to create a mobile app for salespeople. Then you add Power Automate flow to send an email to the customer, add an invoice to SharePoint, and post a message to Microsoft Teams. This flow will be triggered manually by submitting a customer order. Let me tell you in detail to help you understand how it works. Power Apps: Usage: Power Apps will be used to create a mobile app for salespeople. Reason: Power Apps is ideal for building custom applications, such as mobile apps tailored to the needs of salespeople. It provides a user-friendly interface for designing and developing apps without extensive coding. Salespeople can easily input customer orders through this app, simplifying the data entry process. Power Automate (formerly Microsoft Flow): Usage: Power Automate flow will be used to automate several tasks, including sending an email to the customer, adding an invoice to SharePoint, and posting a message to Microsoft Teams. Reason: Power Automate is designed for workflow automation and integrates seamlessly with Power Apps. It allows you to create automated workflows triggered by specific events or actions, such as submitting a customer order through the Power App. By using Power Automate, you can streamline these operations and ensure they are executed efficiently and consistently. SharePoint: Usage: SharePoint will be used to store and manage invoices. Reason: SharePoint is a robust document management and collaboration platform that integrates well with Power Platform components. It provides a secure and organized repository for storing invoices generated through the app. This ensures that invoices are easily accessible, searchable, and shareable within the organization. Microsoft Teams: Usage: Microsoft Teams will be used to facilitate team communication and notification. Reason: Microsoft Teams offers a collaborative environment for teams to communicate and collaborate in real time. When the Power Automate flow triggers, posting a message in a Teams channel ensures that relevant team members are immediately notified about new customer orders and invoices. This enhances communication, coordination, and visibility among team members.   References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-extend-business-solutions-microsoft-power-platform/2-describe-microsoft-power-platform-business-solutions-work-together\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how Microsoft Power Platform business solutions work together with Microsoft 365 apps and services - Training | Microsoft Learn</a> <a href=\"https://www.microsoft.com/videoplayer/embed/RW10klk\" target=\"_blank\" rel=\"noopener noreferrer\">Create a solution in the Power platform</a><img src=\"images/b6-image1-en.png\" alt=\"Reference diagram\"><img src=\"images/b6-image2-v2.png\" alt=\"Reference diagram\">",
   "testSet": 11
  },
  {

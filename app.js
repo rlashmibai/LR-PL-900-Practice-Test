@@ -665,7 +665,7 @@ function formatMatchingQuestionText(text) {
   working = working.replace(/;\s*/g, "\n");
   const lines = working
     .split("\n")
-    .map((s) => s.trim())
+    .map((s) => s.trim().replace(/,$/, ""))
     .filter(Boolean);
   if (lines.length < 3) return text;
   // Bold just the label — a bare "Tasks:"/"Places:" line in full, or the
@@ -705,6 +705,7 @@ function formatYesNoQuestionText(text) {
 
 function formatQuestionText(text) {
   text = text.replace(/→|➔|➡/g, "-");
+  text = text.replace(/_{3,}-\w+/g, '<span class="nowrap">$&</span>');
   // A handful of true/false stems bury "true or false" mid-sentence after a
   // narrative setup ("...the facilitator asks: true or false, after creating
   // ...") instead of leading with it — hard to scan since the actual claim
@@ -1650,7 +1651,7 @@ function renderQuestion() {
         else if (selected.includes(opt.id)) cls += " incorrect";
       }
       div.className = cls;
-      div.innerHTML = `<input type="radio" ${selected.includes(opt.id) ? "checked" : ""} disabled /> ${opt.text}`;
+      div.innerHTML = `<input type="radio" ${selected.includes(opt.id) ? "checked" : ""} tabindex="-1" /> ${opt.text}`;
       if (!locked) {
         div.addEventListener("click", () => {
           session.answers[q.id] = [opt.id];
@@ -1676,7 +1677,7 @@ function renderQuestion() {
         else if (selected.includes(opt.id)) cls += " incorrect";
       }
       div.className = cls;
-      div.innerHTML = `<input type="checkbox" ${selected.includes(opt.id) ? "checked" : ""} disabled /> ${opt.text}`;
+      div.innerHTML = `<input type="checkbox" ${selected.includes(opt.id) ? "checked" : ""} tabindex="-1" /> ${opt.text}`;
       if (!locked) {
         div.addEventListener("click", () => {
           const set = new Set(selected);
@@ -1765,7 +1766,8 @@ function renderQuestion() {
   checkArea.innerHTML = "";
   if (session.feedbackMode === "immediate") {
     if (!locked) {
-      const hasAnswer = selected.length > 0;
+      // Read afresh: an ordering question records its shown order while it renders.
+      const hasAnswer = (session.answers[q.id] || []).length > 0;
       const btn = document.createElement("button");
       btn.className = "btn";
       btn.textContent = "Check Answer";
