@@ -122,12 +122,20 @@ h3 { margin: 18px 0 8px; font-size: 1rem; }
    bullet items, so it's scoped to actual paragraph text. */
 .card p,
 .split-body p,
-.explanation-body p,
-.option-expl-text,
 .testimonial-text {
   text-align: justify;
   text-justify: inter-word;
   hyphens: none;
+}
+
+/* Questions, answers and explanations are always left aligned, never
+   justified or centred. These come after ".card p" so they win over it. */
+.question-text, .question-text p,
+.option, .option p,
+.option-expl-item, .option-expl-item p,
+.explanation-card, .explanation-card p,
+.verdict-banner, .verdict-banner p {
+  text-align: left;
 }
 
 .hero-card { background: linear-gradient(135deg, var(--accent-light), #ffffff); border-color: var(--accent); }

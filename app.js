@@ -704,6 +704,10 @@ function formatQuestionText(text) {
   // fine as the first thing in the stem) and always renders the same way:
   // capitalized, on its own line, with the claim starting fresh on the next.
   text = text.replace(/(\S)\s+true or false\s*[:,]\s*/i, "$1<br><br>True or False:<br><br>");
+  // A matching stem may open with a short situation before "Match each ...".
+  // Keep that situation as it is and format only the matching part.
+  const lead = text.match(/^([\s\S]*?<br\s*\/?>\s*<br\s*\/?>)\s*(match (?:each|the following)[\s\S]*)$/i);
+  if (lead) return lead[1] + formatMatchingQuestionText(lead[2]);
   if (/^match (each|the following)/i.test(text.trim())) return formatMatchingQuestionText(text);
   return formatYesNoQuestionText(text) || text;
 }

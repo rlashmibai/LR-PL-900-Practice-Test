@@ -16817,34 +16817,34 @@
  {
   "id": "q526",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
-  "text": "You want to create a Power Pages site as a customer self-service knowledge base, hosted at https://contoso.com.<br><br>What's the first step to make sure the site can actually be hosted there?",
+  "section": "Manage the Microsoft Power Platform environment",
+  "text": "A sales team keeps a quantity and a unit price for every order line in a Dataverse table. The team wants a total that is worked out automatically from those two values with a Power Fx formula and stays up to date.<br><br>What should the maker add to the table?",
   "options": [
    {
     "id": "a",
-    "text": "Create a DNS record for https://contoso.com.",
-    "explanation": "Creating a DNS record for https://contoso.com is essential for mapping the domain name to the hosting server's IP address. However, this step alone does not ensure that the Microsoft Power Pages site can be hosted on the specified domain."
+    "text": "A formula column",
+    "explanation": "Correct. A formula column uses a Power Fx formula to work out its value from other data, and Dataverse recalculates it, so users do not have to type the total."
    },
    {
     "id": "b",
-    "text": "Create a Microsoft Power Automate flow.",
-    "explanation": "Creating a Microsoft Power Automate flow is not directly related to hosting a Microsoft Power Pages site as a customer self-service knowledge base. Power Automate is used for automating workflows and processes, not for hosting websites."
+    "text": "A choice column",
+    "explanation": "This is incorrect. A choice column limits users to a fixed set of values. It does not calculate anything."
    },
    {
     "id": "c",
-    "text": "Create a new environment that contains a Microsoft Dataverse database.",
-    "explanation": "Creating a new environment that contains a Microsoft Dataverse database is the correct first step to ensure the site can be hosted. Microsoft Dataverse provides a secure and scalable data platform for hosting the necessary data for the Power Pages site, making it essential for hosting the site successfully."
+    "text": "A lookup column",
+    "explanation": "This is incorrect. A lookup column links a row to a row in another table. It does not multiply values."
    },
    {
     "id": "d",
-    "text": "Create a new environment that does NOT contain a Microsoft Dataverse database.",
-    "explanation": "Creating a new environment that does NOT contain a Microsoft Dataverse database would not be the correct first step to ensure the site can be hosted. Without the Dataverse database, the site may lack the necessary data storage and management capabilities required for hosting a customer self-service knowledge base on Microsoft Power Pages."
+    "text": "A text column that users fill in by hand",
+    "explanation": "This is incorrect. Typing the total by hand is not automatic and can easily become wrong when the quantity or price changes."
    }
   ],
   "correct": [
-   "c"
+   "a"
   ],
-  "explanation": "A Power Pages site is built on Microsoft Dataverse - its pages, content, and site settings are all stored as Dataverse data. So before you can create the site at all, you need an environment that contains a Dataverse database; a Power Pages site cannot be created in an environment without one. Only after the site exists in a Dataverse-enabled environment can you move on to later steps like verifying domain ownership, adding DNS records, and binding a custom domain such as https://contoso.com in the Power Platform admin center.",
+  "explanation": "Power Fx is the low-code formula language of Power Platform, and it is built into Dataverse. A formula column holds a Power Fx formula, such as quantity multiplied by unit price, and is recalculated live, so every app that uses the table shows the same up-to-date total. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-dataverse/4-describe-options-business-logic-microsoft-dataverse\" target=\"_blank\" rel=\"noopener noreferrer\">Describe options for business logic in Dataverse - Training | Microsoft Learn</a><img src=\"images/kp-q526.png\" alt=\"Reference diagram\">",
   "testSet": 1
  },
  {
