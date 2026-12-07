@@ -96,6 +96,25 @@ const DB = {
 let ALL_QUESTIONS = [];
 let session = null; // active test session
 
+// ---------- Option order ----------
+// Single and multiple choice options are shown in a mixed order, so the correct one is not
+// usually in the same place. The order depends only on the question and option ids, so it
+// stays the same on every visit, on resume and in the review screens. Questions whose
+// options or explanations depend on position are left exactly as written.
+function mixOptions(q) {
+  if ((q.type !== "single" && q.type !== "multi") || !q.options || q.options.length < 3) return q;
+  const fixedOption = /^\s*(?:[a-f][.)]\s|(?:true|false|yes|no|all|both|none|neither)\b|\d+(?:\s*(?:,|&|and)\s*\d+)*(?:\s+only)?\s*$)|\b(?:above|below)\b/i;
+  const namesPosition = /\b[Oo]ptions? [A-F1-6]\b|(?:^|\n|\s)[A-F]\)\s|(?:^|\n)\s*[A-F]\.\s|\b(?:[Ff]irst|[Ss]econd|[Tt]hird|[Ff]ourth|[Ll]ast) (?:option|choice|answer)\b/;
+  const texts = [q.explanation || "", ...q.options.map((o) => o.explanation || "")];
+  if (q.options.some((o) => fixedOption.test(o.text)) || texts.some((t) => namesPosition.test(t))) return q;
+  const rank = (s) => {
+    let h = 2166136261;
+    for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0;
+    return h;
+  };
+  return { ...q, options: [...q.options].sort((a, b) => rank(q.id + ":" + a.id) - rank(q.id + ":" + b.id)) };
+}
+
 // ---------- View switching ----------
 function show(viewId) {
   document.querySelectorAll(".view").forEach((v) => v.classList.remove("active"));
@@ -165,7 +184,7 @@ function stripHtml(html) {
 const EXPL_HEADERS = [
   "Overall explanation", "References:", "Reference:",
   "Explanation:",
-  "Exam Tips:", "Exam Tip:",
+  "Exam Tips:", "Exam Tip:", "Key points:", "Key point:",
   "Keep in Mind:", "Keep in Mind", "Study Links:", "Study links:", "Study Links", "Study links",
   "Remember,", "Remember:", "FAQ:", "Key Takeaways.", "Key Takeaway:",
   "Other Roles (Incorrect Options):", "Important Limitations to Consider:",
@@ -608,8 +627,9 @@ function splitMatchItems(raw) {
 // out as a real two-column table, one row per item, IN THE ORDER GIVEN (never
 // cross-matched to the correct answer — that would hand out the answer before
 // you've attempted the question). Only fires when there are exactly two
-// "Label:" sections and both sides have the same, matchable item count;
-// anything messier falls back to the simple line-per-item layout below, which
+// "Label:" sections with at least two items on each side. The sides may differ
+// in length (six connectors, two categories): the shorter one gets blank cells.
+// Anything messier falls back to the simple line-per-item layout below, which
 // is always safe.
 function formatMatchingTable(text) {
   const labelMatches = [...text.matchAll(/\b([A-Z][a-zA-Z]*(?:\s[a-zA-Z]+){0,2}):\s/g)];
@@ -623,16 +643,12 @@ function formatMatchingTable(text) {
 
   const leftItems = splitMatchItems(leftRaw);
   const rightItems = splitMatchItems(rightRaw);
-  if (leftItems.length < 2 || rightItems.length < 2 || leftItems.length !== rightItems.length) return null;
+  if (leftItems.length < 2 || rightItems.length < 2) return null;
 
-  const rows = leftItems
-    .map((l, i) => {
-      const r = rightItems[i];
-      const leftMark = l.marker || String.fromCharCode(65 + i);
-      const rightMark = r.marker || String(i + 1);
-      return `<tr><td><strong>${leftMark}.</strong> ${l.text}</td><td><strong>${rightMark}.</strong> ${r.text}</td></tr>`;
-    })
-    .join("");
+  const cell = (item, mark) => (item ? `<td><strong>${item.marker || mark}.</strong> ${item.text}</td>` : "<td></td>");
+  const rows = Array.from({ length: Math.max(leftItems.length, rightItems.length) }, (_, i) =>
+    `<tr>${cell(leftItems[i], String.fromCharCode(65 + i))}${cell(rightItems[i], String(i + 1))}</tr>`
+  ).join("");
 
   return `
     ${introText ? `<p class="match-intro">${introText}</p>` : ""}
@@ -735,6 +751,14 @@ function formatExplanation(raw) {
   // heading in the UI.
   raw = raw.replace(/^Explanation\s+(?=[A-Z])/, "");
 
+  // Reference tables are set aside whole, so the heading and sentence rules below
+  // never rewrite what is inside them. Each one gets a paragraph of its own.
+  const tables = [];
+  raw = raw.replace(/<table[\s\S]*?<\/table>/g, (m) => {
+    tables.push(m);
+    return `\n\n\x00TBL${tables.length - 1}\x00\n\n`;
+  });
+
   // Pull out any embedded <img> tags so they don't get mangled, restore them after.
   // The placeholder uses \x00 (a character .trim()/whitespace regexes never touch)
   // rather than plain spaces — an image sitting at the very end of a paragraph would
@@ -779,6 +803,8 @@ function formatExplanation(raw) {
   // earlier bug: every paragraph got its first letter sliced off).
   let html = paragraphs
     .map((p) => {
+      const table = p.match(/^\x00TBL(\d+)\x00$/);
+      if (table) return tables[Number(table[1])];
       if (headerNames.has(p)) return `<h4 class="expl-heading">${p}</h4>`;
       const dynamicHeading = p.match(/^\x02(.+)\x02$/);
       if (dynamicHeading) return `<h4 class="expl-heading">${dynamicHeading[1]}</h4>`;
@@ -916,7 +942,7 @@ async function boot() {
   try {
     const res = await fetch("questions.json");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    ALL_QUESTIONS = await res.json();
+    ALL_QUESTIONS = (await res.json()).map(mixOptions);
   } catch (err) {
     console.error("Failed to load questions.json:", err);
     ALL_QUESTIONS = [];
@@ -1283,7 +1309,9 @@ function isAnswerCorrect(q, given) {
     return given.length === q.correct.length && given.every((v, i) => v === q.correct[i]);
   }
   if (q.type === "fillblank") {
-    return given[0].trim().toLowerCase() === q.correct[0].trim().toLowerCase();
+    // Case, spaces and hyphens are ignored ("no-code" = "no code"). q.correct may list other accepted answers.
+    const norm = (s) => s.toLowerCase().replace(/[\s\-‐-―]+/g, "");
+    return q.correct.some((c) => norm(c) === norm(given[0]));
   }
   const a = [...given].sort();
   const b = [...q.correct].sort();

@@ -837,3 +837,28 @@ th { color: var(--text-muted); font-weight: 600; }
   .back-to-top { width: 40px; height: 40px; right: 10px; bottom: 10px; border-radius: 12px; opacity: 0.9; }
   .app-footer { padding-bottom: 64px; }
 }
+
+/* Reference tables in explanations. Each question sets its own header colour in --c.
+   Colours are fixed so the table reads the same in any theme. */
+.info-table {
+  width: 100%; border-collapse: collapse; margin: 12px 0; background: #fff; color: #222;
+  border: 1px solid var(--c); font-size: 0.92rem; line-height: 1.4; font-weight: 400;
+}
+.info-table caption { background: var(--c); color: #fff; font-weight: 700; text-align: center; padding: 10px; }
+.info-table th, .info-table td {
+  padding: 8px 10px; border: 0; border-top: 1px solid #ccc; text-align: left; vertical-align: top;
+  font-size: inherit; color: #222; overflow-wrap: break-word;
+}
+.info-table tbody th { width: 30%; font-weight: 700; border-right: 1px solid #ccc; }
+.info-table thead th { font-weight: 700; background: #eef0f3; border-bottom: 2px solid var(--c); }
+.info-table tbody tr:nth-child(even) { background: #f6f7f9; }
+.info-table td + td { border-left: 1px solid #ccc; }
+/* Three or more columns do not fit a phone, so each row stacks with its column names. */
+@media (max-width: 600px) {
+  .info-table.multi, .info-table.multi caption, .info-table.multi tbody,
+  .info-table.multi tr, .info-table.multi tbody th, .info-table.multi td { display: block; width: auto; }
+  .info-table.multi thead { display: none; }
+  .info-table.multi tbody th { background: #eef0f3; border-right: 0; border-top: 2px solid var(--c); }
+  .info-table.multi td + td { border-left: 0; }
+  .info-table.multi td::before { content: attr(data-label) ": "; font-weight: 700; }
+}
