@@ -189,7 +189,8 @@ const EXPL_HEADER_PATTERNS = [
   // isolated, orphaning the trailing "s" (the exact bug that hit
   // References/Reference earlier this project). The colon-suffixed forms
   // above stay in EXPL_HEADERS since the colon makes them distinct strings.
-  /\bExam Tips?\b/g,
+  // "Exam Tip for PL-900" is one heading, not "Exam Tip" + a stray "for PL-900".
+  /\bExam Tips?(?: for (?:the )?PL-?900(?: exam\b)?)?\b/g,
   // Same "singular vs plural" collision as Exam Tip(s) above — "Recommended
   // Youtube Video" (no colon, bare) used to sit in EXPL_HEADERS right next to
   // the plural "Recommended Youtube Videos:", and since EXPL_HEADERS applies
@@ -207,7 +208,8 @@ const EXPL_HEADER_PATTERNS = [
   // heading EXPL_HEADERS already isolated above (e.g. "Exam Tips:" leaves
   // "\n\nExam Tips\n\n   References ..." — the colon itself is gone by now).
   /(?:^|(?<=[.:]\s+)|(?<=\n\n\s*))References\b/g,
-  /Why (?:the )?Other[s]?(?: Answers?| Options?)?\s*(?:Are|Is)\s*(?:Correct|Incorrect|Wrong|Right)\b/gi,
+  // Not after "check": "Let's check why the other options..." is a sentence.
+  /(?<!\bcheck )Why (?:the )?Other[s]?(?: Answers?| Options?)?\s*(?:Are|Is)\s*(?:Correct|Incorrect|Wrong|Right)\b(?: about saving\b)?/gi,
   // Same idea, but naming specific option letters instead of saying "other"
   // ("Why D and E are incorrect", "Why C is correct") — common when this
   // aside sits mid-list, between one lettered item's body and the next.
@@ -219,7 +221,7 @@ const EXPL_HEADER_PATTERNS = [
   /Key Focus Area\b/g,
   /Common Confusion(?: to Avoid)?\b/g,
   /Why (?:It|This) Matters\b/g,
-  /Simple Example\b/g,
+  /Simple Example(?: in Power Automate\b)?/g,
 ];
 
 function linkify(text) {
@@ -448,7 +450,14 @@ function formatSentences(text) {
   const sentences = safe
     .split(/(?<!\bvs\.)(?<!\b[A-Z]\.)(?<=[a-zA-Z0-9\)"']\.)\s+(?=[A-Z])/g)
     .map((s) => s.trim())
-    .filter(Boolean);
+    .filter(Boolean)
+    // A bare list number ("1.") belongs to the sentence after it, never on a
+    // line of its own.
+    .reduce((out, s) => {
+      if (out.length && /^\d{1,2}\.$/.test(out[out.length - 1])) out[out.length - 1] += ` ${s}`;
+      else out.push(s);
+      return out;
+    }, []);
   if (sentences.length < 2) return `<p>${linkify(text)}</p>`;
 
   const restore = (s) => linkify(s.replace(/\x00A(\d+)\x00/g, (_, i2) => anchors[Number(i2)]));
@@ -839,6 +848,44 @@ function renderExplanationBreakdown(q, given) {
     </div>
   `;
 }
+
+// ---------- Image viewer ----------
+// Table and diagram images shrink to unreadable text on a phone, so a tap opens
+// the picture at a readable width that can be panned and pinch-zoomed.
+const ZOOMABLE = ".question-text img, .explanation-body img, .option-expl-text img, .review-item img";
+
+function openImageZoom(img) {
+  const overlay = document.createElement("div");
+  overlay.className = "img-zoom";
+  overlay.setAttribute("role", "dialog");
+  overlay.setAttribute("aria-label", "Enlarged image");
+  const big = document.createElement("img");
+  big.src = img.src;
+  big.alt = img.alt;
+  // Never wider than the picture itself; at least screen width, at most 800px.
+  const wanted = Math.min(img.naturalWidth || 800, 800);
+  big.style.width = `${Math.max(wanted, Math.min(window.innerWidth - 24, img.naturalWidth || wanted))}px`;
+  const close = document.createElement("button");
+  close.type = "button";
+  close.className = "img-zoom-close";
+  close.setAttribute("aria-label", "Close image");
+  close.textContent = "×";
+  const shut = () => {
+    overlay.remove();
+    document.removeEventListener("keydown", onKey);
+  };
+  const onKey = (e) => { if (e.key === "Escape") shut(); };
+  overlay.addEventListener("click", shut);
+  document.addEventListener("keydown", onKey);
+  overlay.append(close, big);
+  document.body.appendChild(overlay);
+  close.focus();
+}
+
+document.addEventListener("click", (e) => {
+  const img = e.target.closest && e.target.closest(ZOOMABLE);
+  if (img) openImageZoom(img);
+});
 
 // ---------- Boot ----------
 // Deter casual copying of question content: block the context menu, text
@@ -1572,10 +1619,9 @@ function gotoQuestion(i) {
   // Next/Skip/Prev can be pressed after scrolling down to read the previous
   // question's explanation — without this, the new question renders off the
   // top of the viewport and the page just looks blank until the user scrolls
-  // back up themselves. On mobile, the verbose question-preview list is
-  // hidden and the compact overview strip is reordered above the question
-  // (see the max-width: 900px block in style.css), so scrolling to the page
-  // top now lands right above the question instead of behind a long list.
+  // back up themselves. On narrow screens the overview grid sits below the
+  // question (see the max-width: 900px block in style.css), so the page top
+  // is right above the question.
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 

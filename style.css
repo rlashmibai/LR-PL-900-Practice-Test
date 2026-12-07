@@ -59,7 +59,8 @@ input, textarea {
   font-size: 1.25rem; font-weight: 800; opacity: 0.95; text-align: center;
   flex: 1; padding: 0 16px; letter-spacing: -0.01em;
 }
-@media (max-width: 700px) {
+/* The long middle title only fits on a wide, reasonably tall screen. */
+@media (max-width: 1100px), (max-height: 500px) {
   .app-header-title { display: none; }
 }
 
@@ -82,6 +83,14 @@ input, textarea {
 .app-header .user-chip {
   font-size: 0.85rem;
   opacity: 0.9;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Name and email would push the header off a narrow screen. */
+@media (max-width: 900px) {
+  .app-header .user-chip { display: none; }
 }
 @media (max-width: 640px) {
   .header-nav-btn { padding: 7px 12px; font-size: 0.88rem; }
@@ -743,25 +752,72 @@ th { color: var(--text-muted); font-weight: 600; }
      and would otherwise push the actual question far down the page on a
      phone — hide it and rely on the strip. Desktop keeps both panels. */
   .test-sidebar { display: none; }
-  /* Reorder so the compact overview strip renders directly under the
-     progress bar and the question comes right after it — matches the order
-     a phone screen can actually show without a long scroll. */
-  .test-status-grid { order: -1; width: 100%; }
+  /* The question comes first, straight under the progress bar, and the
+     overview grid sits below it, so the question is on screen after Next. */
+  .test-status-grid { order: 1; width: 100%; }
   .test-main { order: 0; width: 100%; }
   .test-sidebar-header { padding: 8px 16px; font-size: 0.75rem; }
   .nav-grid-legend { flex-direction: row; flex-wrap: wrap; gap: 8px 14px; padding: 6px 16px; font-size: 0.74rem; }
-  /* Fixed 10-column grid (10x10 for a 50-question test spans 5 rows) instead
-     of a horizontally-scrolling strip — the whole navigator is visible at a
-     glance with no swiping/scroll-arrows needed. */
+  /* As many 40px-or-wider buttons per row as fit: easy to tap, and the grid
+     can never run past the edge of the card. */
   .nav-grid {
-    display: grid; grid-template-columns: repeat(10, 1fr);
-    gap: 6px; padding: 10px 16px 14px;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+    gap: 6px; padding: 10px 12px 14px;
   }
+  .nav-grid button { min-width: 0; min-height: 40px; padding: 0; }
 }
 
 @media (max-width: 480px) {
   .container { padding: 14px 10px 50px; }
   .card { padding: 16px; }
   .nav-grid { gap: 4px; }
-  .nav-grid button { font-size: 0.68rem; }
+  .nav-grid button { font-size: 0.8rem; }
+}
+
+/* ---------- Small-screen and readability fixes ---------- */
+/* Long unbroken text wraps instead of being cut off. */
+.question-text, .explanation-body, .option-expl-item, .verdict-banner { overflow-wrap: break-word; }
+.option > * { min-width: 0; overflow-wrap: break-word; }
+
+/* A tall dialog scrolls inside the screen. */
+.modal-card { max-height: 100%; overflow-y: auto; }
+@media (max-height: 560px) {
+  .modal-overlay { padding: 8px; }
+}
+
+/* Compact header on phones and short (landscape) screens. */
+@media (max-width: 640px) {
+  .app-header { padding: 10px 12px; gap: 8px; }
+  .app-brand { font-size: 0.95rem; min-width: 0; line-height: 1.25; }
+  .app-header-right { gap: 6px; }
+  .header-nav-btn { padding: 7px 10px; font-size: 0.8rem; }
+}
+@media (max-width: 360px) {
+  .app-header { padding: 8px; gap: 6px; }
+  .app-brand { font-size: 0.85rem; }
+  .header-nav-btn { padding: 6px 7px; font-size: 0.72rem; }
+}
+@media (max-height: 500px) {
+  .app-header { padding-top: 8px; padding-bottom: 8px; }
+}
+
+/* Finger-sized controls on touch and narrow screens. */
+@media (max-width: 900px), (pointer: coarse) {
+  .btn.small { min-height: 40px; }
+  .order-list .order-btns { display: flex; gap: 8px; flex-shrink: 0; }
+  .order-list .order-btns button { width: 40px; height: 40px; }
+  .report-reasons { gap: 0; }
+  .report-reasons label { min-height: 40px; margin: 0; }
+}
+
+/* Tap or click a question or explanation image to see it full size. */
+.question-text img, .explanation-body img, .option-expl-text img, .review-item img { cursor: zoom-in; }
+.img-zoom {
+  position: fixed; inset: 0; z-index: 1100; overflow: auto;
+  background: rgba(20, 18, 30, 0.92); padding: 60px 12px 12px; cursor: zoom-out;
+}
+.img-zoom img { display: block; margin: 0 auto; max-width: none; height: auto; background: #fff; border-radius: 8px; }
+.img-zoom-close {
+  position: fixed; top: 10px; right: 12px; width: 44px; height: 44px; border-radius: 999px;
+  border: none; background: #fff; color: var(--text); font-size: 1.4rem; line-height: 1; cursor: pointer;
 }
