@@ -589,6 +589,10 @@ th { color: var(--text-muted); font-weight: 600; }
   margin: 10px 0;
   display: block;
 }
+/* A picture from Microsoft Learn with its credit line. Resized only, never cropped. */
+figure.learn-pic { margin: 10px 0; }
+figure.learn-pic img { max-height: 460px; width: auto; margin: 0 0 4px; }
+figure.learn-pic figcaption { font-size: 0.8rem; color: var(--text-muted); }
 
 .option {
   display: flex; align-items: flex-start; gap: 10px;

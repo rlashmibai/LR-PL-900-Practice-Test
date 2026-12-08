@@ -751,10 +751,11 @@ function formatExplanation(raw) {
   // heading in the UI.
   raw = raw.replace(/^Explanation\s+(?=[A-Z])/, "");
 
-  // Reference tables are set aside whole, so the heading and sentence rules below
-  // never rewrite what is inside them. Each one gets a paragraph of its own.
+  // Reference tables, and pictures with a credit line, are set aside whole, so the
+  // heading and sentence rules below never rewrite what is inside them. Each one
+  // gets a paragraph of its own.
   const tables = [];
-  raw = raw.replace(/<table[\s\S]*?<\/table>/g, (m) => {
+  raw = raw.replace(/<(table|figure)\b[\s\S]*?<\/\1>/g, (m) => {
     tables.push(m);
     return `\n\n\x00TBL${tables.length - 1}\x00\n\n`;
   });
