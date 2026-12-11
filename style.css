@@ -882,3 +882,22 @@ figure.learn-pic figcaption { font-size: 0.8rem; color: var(--text-muted); }
 .mode-choice-title { font-weight: 700; font-size: 1rem; color: var(--accent-dark, var(--accent)); }
 .mode-choice-text { font-size: 0.88rem; line-height: 1.45; color: var(--text-muted); }
 @media (max-width: 520px) { .mode-choices { grid-template-columns: 1fr; } }
+
+/* ---------- Phone-only readability (640px and narrower; tablets and laptops unchanged) ---------- */
+/* "Tap to enlarge" line under question and explanation pictures. Added by app.js,
+   hidden on wider screens where the pictures are already large enough to read. */
+.tap-hint { display: none; }
+@media (max-width: 640px) {
+  .tap-hint {
+    display: block; margin: -4px 0 10px; font-size: 0.875rem; font-weight: 600;
+    color: var(--accent-dark); cursor: zoom-in;
+  }
+  /* Finger-sized tap areas for the footer links and the Flag for review tick box. */
+  .footer-link-btn { min-height: 40px; padding: 0 6px; }
+  .flag-toggle-label { min-height: 40px; }
+  .flag-toggle-label input { width: 20px; height: 20px; }
+  /* Small labels raised to about 14px. */
+  .header-nav-btn, .test-tile-sub, .nav-grid button, .nav-grid-legend, .test-sidebar-header,
+  .option-expl-tag, .question-meta, figure.learn-pic figcaption, .fci-desc, .testimonial-role,
+  .copyright-note, .eyebrow, .mode-badge, .badge, .flag-toggle-label { font-size: 0.875rem; }
+}

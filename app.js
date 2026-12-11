@@ -984,9 +984,34 @@ function openImageZoom(img) {
 }
 
 document.addEventListener("click", (e) => {
+  const hint = e.target.closest && e.target.closest(".tap-hint");
+  if (hint && hint.previousElementSibling && hint.previousElementSibling.matches("img")) {
+    openImageZoom(hint.previousElementSibling);
+    return;
+  }
   const img = e.target.closest && e.target.closest(ZOOMABLE);
   if (img) openImageZoom(img);
 });
+
+// On a phone the pictures shrink to fit the screen, so each one gets a
+// "Tap to enlarge" line under it (shown on phones only, see style.css).
+function addTapHints(root) {
+  root.querySelectorAll(ZOOMABLE).forEach((img) => {
+    const next = img.nextElementSibling;
+    if (next && next.classList.contains("tap-hint")) return;
+    const hint = document.createElement("span");
+    hint.className = "tap-hint";
+    hint.textContent = "🔍 Tap the picture to enlarge";
+    img.after(hint);
+  });
+}
+new MutationObserver((records) => {
+  for (const r of records) {
+    for (const n of r.addedNodes) {
+      if (n.nodeType === 1 && (n.matches("img") || n.querySelector("img"))) addTapHints(document.body);
+    }
+  }
+}).observe(document.body, { childList: true, subtree: true });
 
 // ---------- Boot ----------
 // Deter casual copying of question content: block the context menu, text
