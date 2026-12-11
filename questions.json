@@ -6776,7 +6776,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "Power Automate has a ready-made template, \"Start approval when a new item is added\", that creates an approval process for a list: every new item sends an approval request, and the person who added the item gets an email with the outcome. Options A and C build the same thing from blank, which takes more work, so the template is the most effective choice.",
+  "explanation": "Power Automate has a ready-made template, \"Start approval when a new item is added\", that creates an approval process for a list: every new item sends an approval request, and the person who added the item gets an email with the outcome. The other two options build the same thing from blank, which takes more work, so the template is the most effective choice.",
   "testSet": 1
  },
  {
@@ -12876,33 +12876,39 @@
  },
  {
   "id": "q404",
-  "type": "single",
+  "type": "multi",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "A developer finds that no pre-made connector exists for the company's in-house system and decides to build one.<br><br>If you build a connector yourself rather than using a pre-made one, what's it called?",
+  "text": "Contoso's developers need a custom connector for the company's in-house order system, which has a REST API.<br><br>Which of these can they use to describe the API when they create the custom connector? (Select all that apply)",
   "options": [
    {
     "id": "a",
-    "text": "Custom",
-    "explanation": "When you build a connector yourself, it is referred to as a custom connector. This type of connector is specifically created by the user to integrate with external systems or services that are not natively supported by the platform."
+    "text": "An OpenAPI definition",
+    "explanation": "Correct. A custom connector can be created from an OpenAPI definition."
    },
    {
     "id": "b",
-    "text": "Independent",
-    "explanation": "The term \"Independent\" does not accurately describe a connector that is built by the user. A custom connector is not independent in the sense that it is still designed to work within the context of the platform and its capabilities."
+    "text": "A Postman collection",
+    "explanation": "Correct. A custom connector can be created from a Postman collection."
    },
    {
     "id": "c",
-    "text": "Third Party",
-    "explanation": "A third-party connector is one that is developed by a separate entity or vendor, not by the user themselves. Building a connector yourself would not classify it as a third-party connector, as it is internally developed and maintained."
+    "text": "An Excel workbook listing the API's operations",
+    "explanation": "This is incorrect. Excel is not a way to describe an API for a connector."
    },
    {
     "id": "d",
-    "text": "Customized",
-    "explanation": "While a customized connector may sound similar to a custom connector, the term \"customized\" typically refers to modifying or adapting an existing connector to fit specific requirements, rather than building a new connector from scratch."
+    "text": "A desktop flow recording of the API calls",
+    "explanation": "This is incorrect. Desktop flows automate screens; they don't define connectors."
+   },
+   {
+    "id": "e",
+    "text": "A Power BI semantic model",
+    "explanation": "This is incorrect. A semantic model is for reports, not for describing an API."
    }
   ],
   "correct": [
-   "a"
+   "a",
+   "b"
   ],
   "explanation": "When no prebuilt connector exists for a service, you can build a custom connector. A custom connector is a wrapper around a REST API that you describe with an OpenAPI definition or a Postman collection, so apps, flows and agents can use the service like any other connector. It can use authentication such as OAuth 2.0 (Microsoft Entra ID is recommended), basic authentication or an API key. Logic Apps also supports SOAP APIs.",
   "testSet": 1
@@ -19238,33 +19244,33 @@
   "id": "q612",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "A company is adopting many AI agents, and its IT leader asks what Microsoft Agent 365 is for.<br><br>What is the general purpose of Microsoft Agent 365?",
+  "text": "An HR team has built an agent in Copilot Studio. All HR staff should be able to chat with the agent, and one colleague should also help edit its topics.<br><br>How should the maker share the agent?",
   "options": [
    {
     "id": "a",
-    "text": "To manage, secure and govern AI agents across the organization",
-    "explanation": "Correct. Agent 365 is a central control point for agents."
+    "text": "Share it for chat with the HR staff's security group, and invite the colleague as a collaborator",
+    "explanation": "Correct. An agent can be shared for chat with users, security groups or the whole organization, and collaborators can also edit it."
    },
    {
     "id": "b",
-    "text": "To build new agents with topics, knowledge sources and tools",
-    "explanation": "This is incorrect. Agents are built in tools such as Copilot Studio."
+    "text": "Export the agent in a solution and send the file to HR staff",
+    "explanation": "This is incorrect. Solutions move agents between environments; they don't give people access."
    },
    {
     "id": "c",
-    "text": "To report on business data with interactive charts and dashboards",
-    "explanation": "This is incorrect. That is what Power BI does."
+    "text": "Give all HR staff the Environment Admin role",
+    "explanation": "This is incorrect. That is an administrator role and gives far more than needed."
    },
    {
     "id": "d",
-    "text": "To store the data that agents read in new Dataverse tables",
-    "explanation": "This is incorrect. Dataverse stores data."
+    "text": "Publish a Power BI report of the agent's analytics to HR staff",
+    "explanation": "This is incorrect. A report shows data; it doesn't let people chat with the agent."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "Microsoft Agent 365 is positioned as a management and governance layer for AI agents across an organization, giving admins centralized visibility, identity, security, and control over the agents in use, conceptually similar to how an endpoint management platform oversees an organization's devices.",
+  "explanation": "In Copilot Studio you can share an agent in two ways: give users, security groups or everyone in the organization permission to chat with it, or invite people to collaborate on authoring it. Collaborators can always chat with the agent as well.",
   "testSet": 1
  },
  {
