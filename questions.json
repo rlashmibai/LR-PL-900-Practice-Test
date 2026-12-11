@@ -253,7 +253,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "A solution in Power Automate is a structured container that allows you to package and organize flows, connectors, and other resources. It enables portability, so you can move and share components between environments (e.g., from development to production). Solutions provide a controlled way to manage deployment, organization, and governance of Power Automate assets. They are essential for enterprise scenarios where consistency and structured management are required.\n\nWhy the other options are incorrect:\n\nA) A flow that processes more than 7% of the time - This is vague and unrelated to the concept of solutions in Power Automate.\n\nB) A flow that's created specifically to be shared with an entire organization - This describes a sharing scenario for a flow, not the definition of a solution.\n\nD) A flow used to calculate numerical values - This describes a specific type of flow (a calculation flow), but does not define what a solution is.\n\nKey point: Solutions = portable containers for flows, connectors, and resources across environments. Flows = automation only. Sharing flows or calculation flows are not solutions.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/solution-concepts-alm\" target=\"_blank\" rel=\"noopener noreferrer\">Solution concepts - Power Platform | Microsoft Learn</a>",
+  "explanation": "A solution in Power Automate is a structured container that allows you to package and organize flows, connectors, and other resources. It enables portability, so you can move and share components between environments (e.g., from development to production). Solutions provide a controlled way to manage deployment, organization, and governance of Power Automate assets. They are essential for enterprise scenarios where consistency and structured management are required.\n\nWhy the other options are incorrect:\n\nA) A flow that processes more than 7% of the time - This is vague and unrelated to the concept of solutions in Power Automate.\n\nB) A flow that's created specifically to be shared with an entire organization - This describes a sharing scenario for a flow, not the definition of a solution.\n\nD) A flow used to calculate numerical values - This describes what one flow does, but does not define what a solution is.\n\nKey point: Solutions = portable containers for flows, connectors, and resources across environments. Flows = automation only. Sharing flows or calculation flows are not solutions.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/solution-concepts-alm\" target=\"_blank\" rel=\"noopener noreferrer\">Solution concepts - Power Platform | Microsoft Learn</a>",
   "testSet": 1
  },
  {
@@ -1149,7 +1149,7 @@
    {
     "id": "a",
     "text": "A. Canvas app + SharePoint list + Power Automate",
-    "explanation": "A Canvas app with a SharePoint list and Power Automate does not fully meet the requirements. While a Canvas app allows users to enter data through a mobile app, using a SharePoint list for data storage may not provide the level of security required for storing expense data. Additionally, SharePoint lists may not support role-based privileges for expense approval."
+    "explanation": "A Canvas app with a SharePoint list and Power Automate does not fully meet the requirements. A canvas app works well on a phone, but a SharePoint list does not use Dataverse security roles, so it cannot give the role-based approval control that a model-driven app inherits from Dataverse."
    },
    {
     "id": "b",
@@ -1164,13 +1164,13 @@
    {
     "id": "d",
     "text": "D. Model-driven app + SQL Server + Power Automate",
-    "explanation": "A Model-driven app with SQL Server and Power Automate does not fully meet the requirements. While a Model-driven app and Power Automate are suitable components, using SQL Server for data storage may not provide the same level of integration and security as Dataverse, which is specifically designed for the Microsoft Power Platform."
+    "explanation": "This is incorrect. Model-driven apps are built on Dataverse and use Dataverse as their only data source, so a model-driven app cannot store its data in SQL Server."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "A. Canvas app + SharePoint list + Power Automate – Users enter data in a canvas app, stored in SharePoint, with flows sending notifications. B. Model-driven app + Dataverse + Power Automate – Users enter data in a model-driven app, stored in Dataverse, with flows handling notifications and approvals. C. Canvas app + Dataverse + Power BI – Users enter data in a canvas app, stored in Dataverse, with Power BI dashboards showing expense trends. D. Model-driven app + SQL Server + Power Automate – Users enter data in a model-driven app, stored in SQL Server, with flows sending notifications.",
+  "explanation": "B is correct. A model-driven app runs in a browser and on phones, Dataverse stores the expense data securely in the cloud, a Power Automate flow alerts managers when an expense goes over the threshold, and Dataverse security roles make sure only managers can approve. A stores the data in a SharePoint list, which does not use Dataverse security roles. C uses Power BI, which reports on data but does not send alerts or run approvals. D is not possible: model-driven apps use Dataverse as their only data source, not SQL Server.",
   "testSet": 1
  },
  {
@@ -1408,7 +1408,7 @@
   "id": "q45",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "You're building a model-driven Power Apps app and want it usable by people with vision impairments.<br><br>For each statement, decide Yes or No: Power Apps can be built with hotkey support so they don't require a touchscreen or mouse; only model-driven apps support screen readers without needing a connector; you can run the accessibility checker on a Power Apps app to flag accessibility issues and get tips for improving usability.",
+  "text": "You're building a canvas app in Power Apps and want it usable by people with vision impairments.<br><br>For each statement, decide Yes or No: Power Apps can be built with hotkey support so they don't require a touchscreen or mouse; only model-driven apps support screen readers without needing a connector; you can run the accessibility checker on a Power Apps app to flag accessibility issues and get tips for improving usability.",
   "options": [
    {
     "id": "a",
@@ -1815,7 +1815,7 @@
    "a",
    "d"
   ],
-  "explanation": "Polling Trigger : This type of trigger continuously checks a system or service at regular intervals to detect changes. When a predefined condition is met, the flow executes. Example: Checking for new emails in Outlook every 5 minutes. Push Trigger : This type of trigger automatically activates the flow as soon as an event occurs. It does not require periodic checking, making it more efficient for real-time automation. Example: A flow triggering when a new file is uploaded to SharePoint. Invalid Trigger Types: DDL Trigger : Not a valid trigger type in Power Automate. Logon Trigger : Not used in Power Automate. DML Trigger : Not applicable in Power Automate",
+  "explanation": "Polling Trigger : This type of trigger continuously checks a system or service at regular intervals to detect changes. When a predefined condition is met, the flow executes. Example: Many SharePoint and SQL Server triggers check for new items at a set interval. Push Trigger : This type of trigger automatically activates the flow as soon as an event occurs. It does not require periodic checking, making it more efficient for real-time automation. Example: A flow that starts as soon as a row is added in Dataverse. Invalid Trigger Types: DDL Trigger : Not a valid trigger type in Power Automate. Logon Trigger : Not used in Power Automate. DML Trigger : Not applicable in Power Automate",
   "testSet": 1
  },
  {
@@ -3564,7 +3564,7 @@
    {
     "id": "a",
     "text": "1 & 2",
-    "explanation": "This option is incorrect. Data protection in Power Apps involves securing data both in transit between user devices and Microsoft data centers, as well as encrypting data within Microsoft data centers. This ensures that data is protected at all stages of transmission and storage."
+    "explanation": "This option is incorrect. Statements 1 and 2 are true, but statement 3 is also true: data in transit is protected with TLS 1.2 or higher, so the full answer is 1, 2 and 3."
    },
    {
     "id": "b",
@@ -4901,7 +4901,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "Model-driven apps are ideal for managing complex business processes, leveraging Dataverse as the data source, and providing built-in navigation for data relationships. A is incorrect because Model-driven apps are Dataverse-driven and do not use drag-and-drop controls for design. C is incorrect because personalized UI and embedding are characteristics of Canvas apps. D is incorrect because Excel-like expressions are used in Canvas apps, not Model-driven apps.",
+  "explanation": "Model-driven apps are ideal for managing complex business processes, leveraging Dataverse as the data source, and providing built-in navigation for data relationships. A is incorrect because Model-driven apps are Dataverse-driven and do not use drag-and-drop controls for design. C is incorrect because personalized UI and embedding are characteristics of Canvas apps. D is incorrect because a screen-focused app whose logic is written in Excel-like Power Fx formulas describes a canvas app.",
   "testSet": 1
  },
  {
@@ -5551,7 +5551,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Explanation Everyone must approve: Ensures unanimous agreement; one rejection stops the process. First to respond: Ends as soon as one approver acts, ideal for speed. Custom responses: Allows tailored options beyond Approve/Reject for nuanced feedback. Wait for all responses: Collects input from all approvers, outcome based on majority or predefined rules.",
+  "explanation": "Explanation Everyone must approve: Ensures unanimous agreement; one rejection stops the process. First to respond: Ends as soon as one approver acts, ideal for speed. Custom responses: Allows tailored options beyond Approve/Reject for nuanced feedback. Wait for all responses: Uses custom response options, and every approver must respond before the flow continues.",
   "testSet": 1
  },
  {
@@ -6764,8 +6764,8 @@
    },
    {
     "id": "b",
-    "text": "Generate an approval flow from the built-in SharePoint Approvals functionality on your SharePoint list.",
-    "explanation": "Generating an approval flow from the built-in SharePoint Approvals functionality on your SharePoint list is the most effective approach to implementing an approval system. This built-in functionality streamlines the process and provides a user-friendly interface for managing approvals directly within the SharePoint environment. Approval flows are very important feature to understand in Power Automate."
+    "text": "Create the flow from the \"Start approval when a new item is added\" template and point it at your SharePoint list.",
+    "explanation": "Correct. The \"Start approval when a new item is added\" template already contains the SharePoint trigger, the approval action and the emails for an approved or rejected request, so you only choose the site, the list and the approver. Starting from a template is faster than building the same flow from blank."
    },
    {
     "id": "c",
@@ -6776,14 +6776,14 @@
   "correct": [
    "b"
   ],
-  "explanation": "Why reinvent the wheel? SharePoint's built-in Approvals flows are great, and using the information in this module you can set them up quickly and easily.",
+  "explanation": "Power Automate has a ready-made template, \"Start approval when a new item is added\", that creates an approval process for a list: every new item sends an approval request, and the person who added the item gets an email with the outcome. Options A and C build the same thing from blank, which takes more work, so the template is the most effective choice.",
   "testSet": 1
  },
  {
   "id": "q212",
   "type": "multi",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "A company rolling out Power Platform wants to make sure access to apps, data, and environments stays secure.<br><br>Which of these components are actually used to manage security and control access in Power Platform?",
+  "text": "A company rolling out Power Platform wants to make sure access to apps, data, and environments stays secure.<br><br>Which of these components are actually used to manage security and control access in Power Platform? (Select all that apply)",
   "options": [
    {
     "id": "a",
@@ -6793,7 +6793,7 @@
    {
     "id": "b",
     "text": "B. Data Loss Prevention (DLP) Policies",
-    "explanation": "Data Loss Prevention (DLP) Policies are essential for managing and controlling the flow of sensitive data within the Power Platform. These policies help prevent data leakage by monitoring and restricting the sharing of sensitive information across apps, ensuring secure access to environments."
+    "explanation": "Data Loss Prevention (DLP) Policies are essential for managing and controlling the flow of sensitive data within the Power Platform. These policies group connectors as Business, Non-business or Blocked and stop apps and flows from moving data between connectors in different groups, which helps prevent business data from leaking to unapproved services."
    },
    {
     "id": "c",
@@ -8303,18 +8303,18 @@
    {
     "id": "a",
     "text": "TRUE",
-    "explanation": "TRUE. The term \"default environment\" is important when discussing Power Platform permissions. Questions about default roles typically refer to roles like Environment Maker or System Administrator. Always check whether the scenario involves the default environment or a custom setup, as permissions may vary. In a default environment, Microsoft Entra ID users are automatically assigned the Environment Maker role. This role allows users to create and manage resources such as apps, flows, and tables, without full administrative privileges. Environment Makers do not have rights to manage security roles or delete environments. Do not assume all users are Environment Admins; Environment Maker is not an admin role."
+    "explanation": "TRUE. The term \"default environment\" is important when discussing Power Platform permissions. Questions about default roles typically refer to roles like Environment Maker or System Administrator. Always check whether the scenario involves the default environment or a custom setup, as permissions may vary. In a default environment, Microsoft Entra ID users are automatically assigned the Environment Maker role. This role allows users to create and manage resources such as apps, connections, custom APIs and flows, without full administrative privileges. Environment Makers do not have rights to manage security roles or delete environments. Do not assume all users are Environment Admins; Environment Maker is not an admin role."
    },
    {
     "id": "b",
     "text": "FALSE",
-    "explanation": "This is incorrect. In a default environment, Microsoft Entra ID users ARE automatically assigned the Environment Maker role, so the statement is True, not False. Environment Maker lets users create and manage apps, flows, and tables, but it does not include full administrative privileges - creating, updating, or deleting environments and managing security roles is the job of the Environment Admin role, not Environment Maker."
+    "explanation": "This is incorrect. In a default environment, Microsoft Entra ID users ARE automatically assigned the Environment Maker role, so the statement is True, not False. Environment Maker lets users create and manage apps, connections, custom APIs and flows, but it does not include full administrative privileges - creating, updating, or deleting environments and managing security roles is the job of the Environment Admin role, not Environment Maker."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "The correct answer is True. Default Environment Roles in Dataverse: * <strong>Environment Maker Role</strong>: Assigned by default to Microsoft Entra ID users in a Dataverse environment. <strong>Grants permission to</strong>: Create and manage apps, flows, and other components. Customize solutions within the environment. Does not include full administrative privileges. Designed to allow solution development while maintaining control over the environment. * <strong>Environment Admin Role</strong>: Provides broader administrative capabilities than the Environment Maker role. <strong>Grants permission to</strong>: Manage environment settings. Configure security and governance policies. Oversee overall environment operations.   Key point: Understand Default Role Assignments in Dataverse Default role assignments are a key concept in Power Platform. In a default environment, Microsoft Entra ID users are automatically assigned the Environment Maker role. The Environment Maker role allows users to create and manage apps, flows, and tables. This role does not grant full administrative rights. Read the Question Carefully Pay close attention to the term \"default environment\" in questions. Questions about default roles often refer to Environment Maker or System Administrator. Always check whether the scenario involves a default or custom environment. Common Pitfalls to Avoid Do not assume all users are Environment Admins; Environment Maker is not an admin role. Be aware that role assignments in default environments differ from custom environments, where roles can be manually configured. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/assign-security-roles\" target=\"_blank\" rel=\"noopener noreferrer\">Assign security roles - Power Platform | Microsoft Learn</a><table class=\"info-table multi\" data-pic=\"b4-image1\" style=\"--c:#631725\"><caption>Environment Admin and Environment Maker</caption><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Environment Admin</th><th scope=\"col\">Environment Maker</th></tr></thead><tbody><tr><th scope=\"row\">Main job</th><td data-label=\"Environment Admin\">Administers the environment</td><td data-label=\"Environment Maker\">Builds resources in the environment</td></tr><tr><th scope=\"row\">Create apps, connections, flows</th><td data-label=\"Environment Admin\">Can view and manage all resources</td><td data-label=\"Environment Maker\">Yes</td></tr><tr><th scope=\"row\">Add or remove role members</th><td data-label=\"Environment Admin\">Yes</td><td data-label=\"Environment Maker\">No</td></tr><tr><th scope=\"row\">Set data loss prevention (DLP) policies</th><td data-label=\"Environment Admin\">Yes</td><td data-label=\"Environment Maker\">No</td></tr><tr><th scope=\"row\">Access to Dataverse data</th><td data-label=\"Environment Admin\">Not given automatically</td><td data-label=\"Environment Maker\">Not given automatically</td></tr><tr><th scope=\"row\">Default environment</th><td data-label=\"Environment Admin\">No users are added automatically</td><td data-label=\"Environment Maker\">Users are added automatically</td></tr></tbody></table>",
+  "explanation": "The correct answer is True. Default Environment Roles in Dataverse: * <strong>Environment Maker Role</strong>: Assigned automatically to all licensed users in the default environment. <strong>Grants permission to</strong>: Create and manage apps, flows, and other components. Customize solutions within the environment. Does not include full administrative privileges. Designed to allow solution development while maintaining control over the environment. * <strong>Environment Admin Role</strong>: Provides broader administrative capabilities than the Environment Maker role. <strong>Grants permission to</strong>: Manage environment settings. Configure security and governance policies. Oversee overall environment operations.   Key point: Understand Default Role Assignments in Dataverse Default role assignments are a key concept in Power Platform. In a default environment, Microsoft Entra ID users are automatically assigned the Environment Maker role. The Environment Maker role allows users to create and manage apps, connections, custom APIs and flows. This role does not grant full administrative rights. Read the Question Carefully Pay close attention to the term \"default environment\" in questions. Questions about default roles often refer to Environment Maker or System Administrator. Always check whether the scenario involves a default or custom environment. Common Pitfalls to Avoid Do not assume all users are Environment Admins; Environment Maker is not an admin role. Be aware that role assignments in default environments differ from custom environments, where roles can be manually configured. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/assign-security-roles\" target=\"_blank\" rel=\"noopener noreferrer\">Assign security roles - Power Platform | Microsoft Learn</a><table class=\"info-table multi\" data-pic=\"b4-image1\" style=\"--c:#631725\"><caption>Environment Admin and Environment Maker</caption><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Environment Admin</th><th scope=\"col\">Environment Maker</th></tr></thead><tbody><tr><th scope=\"row\">Main job</th><td data-label=\"Environment Admin\">Administers the environment</td><td data-label=\"Environment Maker\">Builds resources in the environment</td></tr><tr><th scope=\"row\">Create apps, connections, flows</th><td data-label=\"Environment Admin\">Can view and manage all resources</td><td data-label=\"Environment Maker\">Yes</td></tr><tr><th scope=\"row\">Add or remove role members</th><td data-label=\"Environment Admin\">Yes</td><td data-label=\"Environment Maker\">No</td></tr><tr><th scope=\"row\">Set data loss prevention (DLP) policies</th><td data-label=\"Environment Admin\">Yes</td><td data-label=\"Environment Maker\">No</td></tr><tr><th scope=\"row\">Access to Dataverse data</th><td data-label=\"Environment Admin\">Not given automatically</td><td data-label=\"Environment Maker\">Not given automatically</td></tr><tr><th scope=\"row\">Default environment</th><td data-label=\"Environment Admin\">No users are added automatically</td><td data-label=\"Environment Maker\">Users are added automatically</td></tr></tbody></table>",
   "testSet": 1
  },
  {
@@ -10013,7 +10013,7 @@
    "b",
    "d"
   ],
-  "explanation": "What are the main object types Power Platform connectors provide? Depending on the connector, Power Platform connectors can expose the following object types (not every connector offers all of them): Tables: Represent structured data sets, similar to database tables. Actions: Perform operations like sending emails, creating records, or updating data. Triggers: Initiate flows or processes when specific events occur in the connected service. Functions: Execute logic or calculations, often used in custom connectors. Parameters: Input values required to execute actions or functions. Outputs: Data returned after an action or function is executed.\n\nFAQ:\n\n2. What are triggers used for in connectors? Triggers start a flow when a defined event happens, such as receiving an email or a new record being created. 3. How do actions differ from triggers? Actions are tasks performed after a trigger fires like creating a record, sending a message, or updating a file. 4. Are these object types available in all connectors? Not necessarily. Some connectors may only offer actions and triggers, while others (like Dataverse) also provide tables. References <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections-list\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections-list</a> <a href=\"https://learn.microsoft.com/en-us/connectors/\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/connectors/</a>",
+  "explanation": "What are the main object types Power Platform connectors provide? Depending on the connector, Power Platform connectors can expose the following object types (not every connector offers all of them): Tables: Represent structured data sets, similar to database tables. Actions: Perform operations like sending emails, creating records, or updating data. Triggers: Initiate flows or processes when specific events occur in the connected service. Actions and triggers can also take input parameters and return outputs that later steps can use.\n\nFAQ:\n\n2. What are triggers used for in connectors? Triggers start a flow when a defined event happens, such as receiving an email or a new record being created. 3. How do actions differ from triggers? Actions are tasks performed after a trigger fires like creating a record, sending a message, or updating a file. 4. Are these object types available in all connectors? Not necessarily. Some connectors may only offer actions and triggers, while others (like Dataverse) also provide tables. References <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections-list\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections-list</a> <a href=\"https://learn.microsoft.com/en-us/connectors/\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/connectors/</a>",
   "testSet": 1
  },
  {
@@ -10092,7 +10092,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "9 Use Cases for Copilot Studio Agents: Troubleshooting Assistance The agent guides users through step-by-step solutions for common problems using decision trees and integrated knowledge base articles. Order Status and Tracking Customers can inquire about the status of their orders, and the agent retrieves real-time updates from connected systems. Appointment Scheduling Users can book, reschedule, or cancel appointments directly through the agent, integrated with scheduling tools like Outlook. Live Agent Escalation If the agent cannot resolve an issue, it escalates the conversation to a live agent via Microsoft Teams or Omnichannel for Customer Service. Knowledge Base Search The agent intelligently searches and surfaces relevant articles from the company’s knowledge base to help users self-serve. Multilingual Support Copilot Studio agents can be configured to support multiple languages, enabling global customer engagement. Notifications and Alerts The agent proactively notifies users about service outages, ticket updates, or new product launches. Billing and Invoice Queries Customers can ask questions about invoices, payment status, or request copies all handled by the agent. Feedback Collection After resolving an issue, the agent prompts users to rate their experience or provide feedback, feeding into analytics for service improvement.",
+  "explanation": "Copilot Studio builds AI agents that can be added to a Power Pages site to answer visitors' questions in a chat. By default, an agent added to a site answers questions from the site content, and it can be extended with an agent built in Copilot Studio and with hand-off to a live agent in Dynamics 365 Customer Service. Power Automate automates the processes behind the site, for example routing a submitted ticket, but it does not give visitors an interactive chat.",
   "testSet": 1
  },
  {
@@ -11111,7 +11111,7 @@
    {
     "id": "b",
     "text": "False",
-    "explanation": "This statement is correct. Once you create a user-owned custom table in Dataverse, you cannot change the table's ownership from user to organization-owned. User-owned tables are specific to the user who created them and cannot be modified to be organization-owned."
+    "explanation": "This statement is correct. Once you create a user-owned custom table in Dataverse, you cannot change the table's ownership from user to organization-owned. The ownership type is chosen when the table is created and cannot be changed afterwards."
    }
   ],
   "correct": [
@@ -12423,7 +12423,7 @@
    {
     "id": "a",
     "text": "Join",
-    "explanation": "Join is used to combine multiple strings into a single string, it does not store or reuse data in the workflow."
+    "explanation": "Join combines the items of an array into one string with a separator. It works only on an array, so it cannot hold the result of an expression such as a converted date."
    },
    {
     "id": "b",
@@ -12433,17 +12433,17 @@
    {
     "id": "c",
     "text": "Select",
-    "explanation": "Select is used to filter and manipulate data from an array or object, it does not store or reuse data in the workflow."
+    "explanation": "Select changes the shape of the objects in an array, for example by mapping fields to new names. It does not filter items and is not meant to hold a single calculated value."
    },
    {
     "id": "d",
     "text": "Filter array",
-    "explanation": "Filter array is used to filter data in an array based on specific criteria, it does not store or reuse data in the workflow."
+    "explanation": "Filter array keeps only the items in an array that match a condition. It does not produce a single calculated value such as a reformatted date."
    },
    {
     "id": "e",
     "text": "Create CSV Table",
-    "explanation": "Create CSV Table is used to create a CSV table from an array of data, it does not store or reuse data in the workflow."
+    "explanation": "Create CSV table turns a JSON array into a comma-separated table. It does not produce a single calculated value such as a reformatted date."
    }
   ],
   "correct": [
@@ -12904,7 +12904,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Custom API Integration Allows integration with RESTful APIs, SOAP services, or any web service with a defined endpoint. This is especially useful for proprietary systems or niche platforms. Authentication Options Supports various authentication methods: No authentication Basic authentication API key OAuth 2.0 (Entra ID) Custom authentication flows",
+  "explanation": "When no prebuilt connector exists for a service, you can build a custom connector. A custom connector is a wrapper around a REST API that you describe with an OpenAPI definition or a Postman collection, so apps, flows and agents can use the service like any other connector. It can use authentication such as OAuth 2.0 (Microsoft Entra ID is recommended), basic authentication or an API key. Logic Apps also supports SOAP APIs.",
   "testSet": 1
  },
  {
@@ -14058,7 +14058,7 @@
    },
    {
     "id": "c",
-    "text": "The Agent Inventory in the Copilot Agent Kit",
+    "text": "The Agent Inventory in the Copilot Studio Kit",
     "explanation": "This is incorrect. The inventory lists agents across the tenant; it is not for testing a change."
    },
    {
@@ -15262,12 +15262,12 @@
   "id": "q477",
   "type": "truefalse",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "A new maker is learning where to go to build in each Power Platform product.<br><br>True or false: each primary Power Platform component has its own corresponding maker portal.",
+  "text": "A new maker is learning where to go to build in each Power Platform product.<br><br>True or false: Power Apps, Power Automate and Copilot Studio each have their own maker portal where makers build in that product.",
   "options": [
    {
     "id": "a",
     "text": "True",
-    "explanation": "True. Each primary Power Platform component, including Power Apps, Power Automate and Copilot Studio agents, has a corresponding maker portal where users can create, manage, and customize their solutions using the specific tools and functionalities provided for each component."
+    "explanation": "True. Power Apps, Power Automate and Copilot Studio each have their own maker portal where makers create and manage their apps, flows and agents."
    },
    {
     "id": "b",
@@ -15278,7 +15278,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Each primary Power Platform component has a corresponding maker portal.",
+  "explanation": "Power Apps, Power Automate and Copilot Studio each have their own maker portal. Dataverse does not have a separate one: makers create and edit Dataverse tables in the Power Apps maker portal.",
   "testSet": 1
  },
  {
@@ -16124,7 +16124,7 @@
    "c",
    "d"
   ],
-  "explanation": "A. Customers accessing self-service portals and support servicesCustomers are a common audience for Power Pages. Organizations can provide self-service portals for support requests, order tracking, warranty management, and account management. B. Business partners participating in vendor or supplier processesPower Pages can be used for partner-facing scenarios such as vendor onboarding, dealer registration, supplier collaboration, and partner management. C. Employees using internal company portals and servicesOrganizations can create employee portals for HR services, benefits enrollment, policy access, training, and other internal business processes. D. Constituents and students interacting with government or educational servicesGovernment agencies and educational institutions frequently use Power Pages to provide citizen services, application forms, scheduling systems, and student information portals. E. Only Power Platform administrators with premium licensesPower Pages is not limited to administrators. It is specifically designed to provide secure access to a wide range of external and internal users. Reference: <a href=\"https://learn.microsoft.com/en-us/power-pages/capabilities\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/power-pages/capabilities</a> Key point: Think of Power Pages as a platform for creating external-facing and internal-facing websites. Common audiences include: Customers (B2C) Partners (B2B) Employees (B2E) Citizens, constituents, students, and other external stakeholders",
+  "explanation": "A. Customers accessing self-service portals and support servicesCustomers are a common audience for Power Pages. Organizations can provide self-service portals for support requests, order tracking, warranty management, and account management. B. Business partners participating in vendor or supplier processesPower Pages can be used for partner-facing scenarios such as vendor onboarding, dealer registration, supplier collaboration, and partner management. C. Employees using internal company portals and servicesOrganizations can create employee portals for HR services, benefits enrollment, policy access, training, and other internal business processes. D. Constituents and students interacting with government or educational servicesGovernment agencies and educational institutions frequently use Power Pages to provide citizen services, application forms, scheduling systems, and student information portals. E. Only Power Platform administrators with premium licensesPower Pages is not limited to administrators. It is specifically designed to provide secure access to a wide range of external and internal users. Reference: <a href=\"https://learn.microsoft.com/en-us/power-pages/capabilities\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/power-pages/capabilities</a> Key point: Power Pages is designed mainly for external-facing websites, but its security model can also give internal users, such as employees, access to a site. Common audiences include: Customers (B2C) Partners (B2B) Employees (B2E) Citizens, constituents, students, and other external stakeholders",
   "testSet": 1
  },
  {
@@ -16505,7 +16505,7 @@
   "correct": [
    "d"
   ],
-  "explanation": "You choose the ownership when you create a custom table, and it cannot be changed afterwards. Organization ownership suits reference data that everyone shares.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/data-platform/types-of-entities\" target=\"_blank\" rel=\"noopener noreferrer\">Types of tables - Power Apps | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q513\" style=\"--c:#b8490a\"><caption>Table ownership choices</caption><tbody><tr><th scope=\"row\">Organization</th><td>Rows belong to the organization, not to a person. Good for shared reference data such as country codes.</td></tr><tr><th scope=\"row\">User or team</th><td>Each row has a user or a team as its owner.</td></tr><tr><th scope=\"row\">Filtered</th><td>Access depends on the value of a column.</td></tr><tr><th scope=\"row\">When you choose</th><td>When you create the table.</td></tr><tr><th scope=\"row\">Changing it later</th><td>Not possible. The ownership type cannot be changed.</td></tr></tbody></table>",
+  "explanation": "You choose the ownership when you create a custom table, and it cannot be changed afterwards. Organization ownership suits reference data that everyone shares.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/data-platform/types-of-entities\" target=\"_blank\" rel=\"noopener noreferrer\">Types of tables - Power Apps | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q513\" style=\"--c:#b8490a\"><caption>Table ownership choices</caption><tbody><tr><th scope=\"row\">Organization</th><td>Rows belong to the organization, not to a person. Good for shared reference data such as country codes.</td></tr><tr><th scope=\"row\">User or team</th><td>Each row has a user or a team as its owner.</td></tr><tr><th scope=\"row\">Filtered</th><td>Access depends on the value of a column. This ownership type is in preview.</td></tr><tr><th scope=\"row\">When you choose</th><td>When you create the table.</td></tr><tr><th scope=\"row\">Changing it later</th><td>Not possible. The ownership type cannot be changed.</td></tr></tbody></table>",
   "testSet": 1
  },
  {
