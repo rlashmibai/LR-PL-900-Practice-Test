@@ -987,7 +987,7 @@
    {
     "id": "d",
     "text": "The default form should be set to one which all the users have access to",
-    "explanation": "Setting the default form to one that all users have access to will not achieve the goal of restricting specific forms to the Sales Team. It would make all forms accessible to all users, rather than limiting access to only the Sales Team as required."
+    "explanation": "Setting the default form to one that all users have access to will not achieve the goal of restricting specific forms to the Sales Team. The default form only decides which available form is shown first; it does not stop users outside the Sales Team from opening the other forms."
    }
   ],
   "correct": [
@@ -1446,7 +1446,7 @@
    {
     "id": "a",
     "text": "Customer portals.",
-    "explanation": "Customer portals are specifically designed to empower customers by providing them with access to track deliveries, manage returns, and engage with the retail business through a secure portal. This use case aligns perfectly with the scenario described in the question, making it the best fit for the retail business's needs. Think of portals like Meesho, Flipkart, Amazon."
+    "explanation": "Customer portals are specifically designed to empower customers by providing them with access to track deliveries, manage returns, and engage with the retail business through a secure portal. This use case aligns perfectly with the scenario described in the question, making it the best fit for the retail business's needs."
    },
    {
     "id": "b",
@@ -1462,7 +1462,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Customer portals are specifically designed to empower customers by providing them with access to track deliveries, manage returns, and engage with the retail business through a secure portal. This use case aligns perfectly with the scenario described in the question, making it the best fit for the retail business's needs. Think of portals like Meesho, Flipkart, Amazon.",
+  "explanation": "Customer portals are specifically designed to empower customers by providing them with access to track deliveries, manage returns, and engage with the retail business through a secure portal. This use case aligns perfectly with the scenario described in the question, making it the best fit for the retail business's needs.",
   "testSet": 3
  },
  {
@@ -1535,7 +1535,7 @@
   "id": "q49",
   "type": "multi",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Priya mentions Power Pages can be used to build business websites.<br><br>Arjun asks which of the following are actually valid Power Pages use cases.",
+  "text": "Priya mentions Power Pages can be used to build business websites.<br><br>Arjun asks which of the following are actually valid Power Pages use cases. (Select all that apply)",
   "options": [
    {
     "id": "a",
@@ -2914,7 +2914,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Power BI Dashboards - Only for analytics and reporting. Power Automate Flows - Used for automation, not user-facing experiences. AI Builder - Used for AI models, not user interaction solutions.",
+  "explanation": "Power Pages - Builds secure websites where external users, such as customers and partners, sign in, submit requests and track their status, with the data stored in Dataverse. Power Sites - Not a Power Platform product; the correct name is Power Pages. Power BI Dashboards - Only for analytics and reporting. Power Automate Flows - Used for automation, not user-facing experiences. AI Builder - Used for AI models, not user interaction solutions.",
   "testSet": 3
  },
  {
@@ -4126,7 +4126,7 @@
    {
     "id": "a",
     "text": "A. AI can generate an initial app from natural language.",
-    "explanation": "AI can indeed generate an initial app from natural language by using tools like Power Apps Studio, which allows users to describe the desired app functionality in plain language and then generates the app based on that description."
+    "explanation": "AI can indeed generate an initial app from natural language by using Copilot on the Power Apps home screen, where users describe the desired app in plain language; Copilot generates the tables and the app, which then opens in Power Apps Studio for refinement."
    },
    {
     "id": "b",
@@ -4565,12 +4565,12 @@
   "id": "q144",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "As a security admin for a Power Platform-using company, you need a role for users who create new resources, apps, connections, APIs, gateways, flows, but shouldn't have access to environment data.<br><br>Which role fits?",
+  "text": "As a security admin for a Power Platform-using company, you need a role for users who create new resources, apps, connections, APIs, flows, but shouldn't have access to environment data.<br><br>Which role fits?",
   "options": [
    {
     "id": "a",
     "text": "Environment Maker",
-    "explanation": "The Environment Maker role in Power Platform is specifically designed for users who need to create new resources such as: Apps Connections APIs Gateways Flows in Power Automate However, Environment Makers do not have access to the environment's data, making this role the best choice for users who need to build applications but should not view or modify stored data."
+    "explanation": "The Environment Maker role in Power Platform is specifically designed for users who need to create new resources such as: Apps Connections APIs Flows in Power Automate However, Environment Makers do not have access to the environment's data, making this role the best choice for users who need to build applications but should not view or modify stored data."
    },
    {
     "id": "b",
@@ -4591,7 +4591,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Environment Maker Role in Power Platform.\n\nWhat Environment Maker Can Do:\n\nCreate new resources within an environment: Apps (canvas and model-driven), Connections, Custom connectors, Gateways, Flows using Power Automate.\n\nShare and distribute apps they build: With individual users, With security groups, With the entire organization.\n\nLimitations:\n\nEnvironment makers do not have permission to the environment’s data. Their role is focused on building and distributing apps, not on managing or securing the environment itself. Why Other Options Are Incorrect System Administrator Role: Grants full administrative control over the environment. Can add or remove users or groups from Environment Admin or Environment Maker roles. Can provision a Dataverse database for the environment. Can view and manage all resources created within the environment. Can set data loss prevention policies. Can manage environment settings. Key point: Environment Maker = build and share apps/resources, but no direct access to environment data. System Administrator = full control, including user management, Dataverse provisioning, and environment policies. Expect scenario-based questions distinguishing between Environment Maker and System Administrator roles.   References: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/database-security\" target=\"_blank\" rel=\"noopener noreferrer\">Configure user security in an environment - Power Platform | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/privileges-required-customization\" target=\"_blank\" rel=\"noopener noreferrer\">Privileges required for customizing apps build on Dataverse - Power Apps | Microsoft Learn</a><table class=\"info-table multi\" data-pic=\"b2-image16\" style=\"--c:#265473\"><caption>Dataverse environment roles compared</caption><thead><tr><th scope=\"col\">Role</th><th scope=\"col\">What it can build or change</th><th scope=\"col\">Access to data</th></tr></thead><tbody><tr><th scope=\"row\">Environment Maker</th><td data-label=\"What it can build or change\">Creates apps, connections and flows</td><td data-label=\"Access to data\">No access to the environment's data</td></tr><tr><th scope=\"row\">System Customizer</th><td data-label=\"What it can build or change\">Customizes Dataverse, such as tables and forms</td><td data-label=\"Access to data\">Sees all custom tables; in account, contact and activity tables only rows they create</td></tr><tr><th scope=\"row\">System Administrator</th><td data-label=\"What it can build or change\">Everything: customize and manage the environment</td><td data-label=\"Access to data\">Can see all data</td></tr><tr><th scope=\"row\">Basic User</th><td data-label=\"What it can build or change\">Uses apps rather than building them</td><td data-label=\"Access to data\">Works with records according to the role's privileges</td></tr></tbody></table>",
+  "explanation": "Environment Maker Role in Power Platform.\n\nWhat Environment Maker Can Do:\n\nCreate new resources within an environment: Apps (canvas and model-driven), Connections, Custom connectors, Flows using Power Automate.\n\nShare and distribute apps they build: With individual users, With security groups, With the entire organization.\n\nLimitations:\n\nEnvironment makers do not have permission to the environment’s data. Their role is focused on building and distributing apps, not on managing or securing the environment itself. Why Other Options Are Incorrect System Administrator Role: Grants full administrative control over the environment. Can add or remove users or groups from Environment Admin or Environment Maker roles. Can provision a Dataverse database for the environment. Can view and manage all resources created within the environment. Can set data loss prevention policies. Can manage environment settings. Key point: Environment Maker = build and share apps/resources, but no direct access to environment data. System Administrator = full control, including user management, Dataverse provisioning, and environment policies. Expect scenario-based questions distinguishing between Environment Maker and System Administrator roles.   References: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/database-security\" target=\"_blank\" rel=\"noopener noreferrer\">Configure user security in an environment - Power Platform | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/privileges-required-customization\" target=\"_blank\" rel=\"noopener noreferrer\">Privileges required for customizing apps build on Dataverse - Power Apps | Microsoft Learn</a><table class=\"info-table multi\" data-pic=\"b2-image16\" style=\"--c:#265473\"><caption>Dataverse environment roles compared</caption><thead><tr><th scope=\"col\">Role</th><th scope=\"col\">What it can build or change</th><th scope=\"col\">Access to data</th></tr></thead><tbody><tr><th scope=\"row\">Environment Maker</th><td data-label=\"What it can build or change\">Creates apps, connections and flows</td><td data-label=\"Access to data\">No access to the environment's data</td></tr><tr><th scope=\"row\">System Customizer</th><td data-label=\"What it can build or change\">Customizes Dataverse, such as tables and forms</td><td data-label=\"Access to data\">Sees all custom tables; in account, contact and activity tables only rows they create</td></tr><tr><th scope=\"row\">System Administrator</th><td data-label=\"What it can build or change\">Everything: customize and manage the environment</td><td data-label=\"Access to data\">Can see all data</td></tr><tr><th scope=\"row\">Basic User</th><td data-label=\"What it can build or change\">Uses apps rather than building them</td><td data-label=\"Access to data\">Works with records according to the role's privileges</td></tr></tbody></table>",
   "testSet": 3
  },
  {
@@ -6731,13 +6731,13 @@
   "options": [
    {
     "id": "a",
-    "text": "See if any templates are available for this scenario. If one exists, use that, otherwise create a blank flow with a \"When an email is received\" trigger.",
-    "explanation": "This choice suggests checking for available templates first, which can provide a quick and easy solution for automating the process of recording important customer feedback. If a suitable template exists, it can be used directly, saving time and effort. If no template is available, creating a blank flow with a \"When an email is received\" trigger is a good starting point for customizing the flow to meet Sarah's specific requirements."
+    "text": "See if any templates are available for this scenario. If one exists, use that, otherwise create a blank flow with a \"When a new email arrives (V3)\" trigger.",
+    "explanation": "This choice suggests checking for available templates first, which can provide a quick and easy solution for automating the process of recording important customer feedback. If a suitable template exists, it can be used directly, saving time and effort. If no template is available, creating a blank flow with a \"When a new email arrives (V3)\" trigger is a good starting point for customizing the flow to meet Sarah's specific requirements."
    },
    {
     "id": "b",
-    "text": "Create an instant cloud flow and set the trigger to \"When an email is received\", then add an action for creating the SharePoint item.",
-    "explanation": "This option is incorrect. This choice involves creating an instant cloud flow with the trigger set to \"When an email is received\" and adding an action to create the SharePoint item. However, this cannot work as described: instant cloud flows are started manually, while a flow that runs when an email arrives is an automated cloud flow."
+    "text": "Create an instant cloud flow and set the trigger to \"When a new email arrives (V3)\", then add an action for creating the SharePoint item.",
+    "explanation": "This option is incorrect. This choice involves creating an instant cloud flow with the trigger set to \"When a new email arrives (V3)\" and adding an action to create the SharePoint item. However, this cannot work as described: instant cloud flows are started manually, while a flow that runs when an email arrives is an automated cloud flow."
    },
    {
     "id": "c",
@@ -6748,7 +6748,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "The correct answer is - See if any templates are available for this scenario. If one exists, use that, otherwise, create a blank flow with a \"When an email is received\" trigger. Don't overlook the template store in Power Automate; most of the time, someone has already found a solution to this issue. But if not, you can simply create a new flow and select the relevant Trigger to accomplish your objective.<figure class=\"learn-pic\"><img src=\"images/learn-new-email-trigger.png\" alt=\"Building an automated cloud flow in Microsoft Power Automate with the new email trigger selected\"><figcaption>Used with permission from Microsoft. Source: <a href=\"https://learn.microsoft.com/en-us/power-automate/triggers-introduction\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Learn</a></figcaption></figure>",
+  "explanation": "The correct answer is - See if any templates are available for this scenario. If one exists, use that, otherwise, create a blank flow with a \"When a new email arrives (V3)\" trigger. Don't overlook the template store in Power Automate; most of the time, someone has already found a solution to this issue. But if not, you can simply create a new flow and select the relevant Trigger to accomplish your objective.<figure class=\"learn-pic\"><img src=\"images/learn-new-email-trigger.png\" alt=\"Building an automated cloud flow in Microsoft Power Automate with the new email trigger selected\"><figcaption>Used with permission from Microsoft. Source: <a href=\"https://learn.microsoft.com/en-us/power-automate/triggers-introduction\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Learn</a></figcaption></figure>",
   "testSet": 3
  },
  {
@@ -6905,7 +6905,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "The correct answer is The Power Platform offers the ability to create custom connectors for this purpose, which allow you to connect to Power Apps and Power Automate. This answer is correct because it addresses the client's concerns directly. Custom connectors can be created in Power Platform, enabling seamless integration with external APIs, including custom ones. It's crucial to grasp why the other choices are incorrect, not just to identify the correct one. This helps enhance your knowledge and decision-making when you eliminate incorrect answers. The Power Platform has many prebuilt connectors to use in these situations: While it's true that Power Platform offers a wide range of pre-built connectors, this option does not specifically address the client's concern about their custom API. Custom connectors are often needed for unique integration scenarios. The Power Platform uses connectors that hold a series of functions available for developers: This statement is a bit technical and doesn't directly assure the client about the ability to interact with their custom API. It focuses on the technical aspects of connectors rather than addressing the client's concern. How to Create a Custom Connector: Access Power Automate or Power Apps. Navigate to \"Custom Connectors\" under Data or API settings. Define the API URL, authentication method, and request parameters. Test and deploy the connector for seamless integration. Key point: For the PL-900 exam, focus on: Understanding how custom connectors bridge external APIs with Power Platform apps. The difference between built-in connectors and custom connectors.",
+  "explanation": "The correct answer is The Power Platform offers the ability to create custom connectors for this purpose, which allow you to connect to Power Apps and Power Automate. This answer is correct because it addresses the client's concerns directly. Custom connectors can be created in Power Platform, enabling seamless integration with external APIs, including custom ones. It's crucial to grasp why the other choices are incorrect, not just to identify the correct one. This helps enhance your knowledge and decision-making when you eliminate incorrect answers. The Power Platform has many prebuilt connectors to use in these situations: While it's true that Power Platform offers a wide range of pre-built connectors, this option does not specifically address the client's concern about their custom API. Custom connectors are often needed for unique integration scenarios. The Power Platform uses connectors that hold a series of functions available for developers: This statement is a bit technical and doesn't directly assure the client about the ability to interact with their custom API. It focuses on the technical aspects of connectors rather than addressing the client's concern. How to Create a Custom Connector: Access Power Automate or Power Apps. Open a solution and select New &gt; Automation &gt; Custom connector (the Data &gt; Custom connectors option is no longer on the left pane). Define the API URL, authentication method, and request parameters. Test and deploy the connector for seamless integration. Key point: For the PL-900 exam, focus on: Understanding how custom connectors bridge external APIs with Power Platform apps. The difference between built-in connectors and custom connectors.",
   "testSet": 3
  },
  {
@@ -11305,7 +11305,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "You can create and manage data policies by using the Power Platform admin centre. These policies can restrict the use of connectors in Power Apps and Power Automate. You can use the Microsoft 365 admin centre to manage users and assign licenses to users. You can use the Power Apps maker portal to create and manage Power Apps apps. The Trust Center is a Microsoft website that contains information on how Microsoft handles privacy and compliance with regional and national regulations<img src=\"images/b5-image1.png\" alt=\"Reference diagram\"><img src=\"images/b5-image2.jpeg\" alt=\"Reference diagram\"><img src=\"images/b5-image3.png\" alt=\"Reference diagram\">",
+  "explanation": "You can create and manage data policies by using the Power Platform admin centre. These policies can restrict the use of connectors in Power Apps and Power Automate. You can use the Microsoft 365 admin centre to manage users and assign licenses to users. You can use the Power Apps maker portal to create and manage Power Apps apps. The Trust Center is a Microsoft website that contains information on how Microsoft handles privacy and compliance with regional and national regulations<img src=\"images/b5-image1.png\" alt=\"Reference diagram\"><table class=\"info-table\" data-pic=\"b5-image2,b5-image3\" style=\"--c:#2b4f6e\"><caption>Where each task is done</caption><tbody><tr><th scope=\"row\">Power Apps maker portal</th><td>Create and manage apps, such as a canvas app.</td></tr><tr><th scope=\"row\">Microsoft 365 admin center</th><td>Manage users and assign licenses, including Power Apps licenses.</td></tr><tr><th scope=\"row\">Power Platform admin center</th><td>Manage environments and configure data policies.</td></tr><tr><th scope=\"row\">Microsoft Trust Center</th><td>Information on how Microsoft handles security, privacy and compliance.</td></tr></tbody></table>",
   "testSet": 3
  },
  {
@@ -11518,7 +11518,7 @@
    {
     "id": "a",
     "text": "TRUE",
-    "explanation": "TRUE. Microsoft Dataverse environments provide a centralized platform for managing user access, security settings, and storage associated with the database. This includes defining roles, permissions, and data policies to ensure data security and compliance within the environment. Q​: What is a Microsoft Dataverse environment? A​: A Dataverse environment is a secure, scalable container for data, apps, and flows within the Power Platform. It provides isolation and governance for different business units or development stages. Q​: What can be managed within a Dataverse environment? A​: You can manage user access, security roles, data storage, tables, apps, flows, and integration settings all tailored to the needs of that environment. Q​: How is user access controlled in Dataverse? A​: Access is managed through security roles and team assignments, allowing granular control over who can view, edit, or administer data and components. Q​: Can I customize security settings for each environment? A​: Yes, each environment can have its own security configuration, including role-based access, column-level security, and data loss prevention policies. Q​: How is storage handled in Dataverse environments? A​: Database, file, and log storage capacity is pooled at the tenant level. Consumption is tracked for each environment, and admins can optionally allocate capacity to an environment. You can monitor and manage usage through the Power Platform Admin Centre. Q​: Why use multiple environments in Dataverse? A​: Using separate environments for development, testing, and production helps maintain stability, enforce governance, and streamline deployment workflows. Q​: Can environments be backed up or restored? A​: Yes, environments can be backed up manually or automatically, and restored as needed to recover data or revert changes."
+    "explanation": "TRUE. Microsoft Dataverse environments provide a centralized platform for managing user access, security settings, and storage associated with the database. This includes defining roles, permissions, and data policies to ensure data security and compliance within the environment. Q​: What is a Microsoft Dataverse environment? A​: A Dataverse environment is a secure, scalable container for data, apps, and flows within the Power Platform. It provides isolation and governance for different business units or development stages. Q​: What can be managed within a Dataverse environment? A​: You can manage user access, security roles, data storage, tables, apps, flows, and integration settings all tailored to the needs of that environment. Q​: How is user access controlled in Dataverse? A​: Access is managed through security roles and team assignments, allowing granular control over who can view, edit, or administer data and components. Q​: Can I customize security settings for each environment? A​: Yes, each environment can have its own security configuration, including role-based access, column-level security, and data loss prevention policies. Q​: How is storage handled in Dataverse environments? A​: Database, file, and log storage capacity is pooled at the tenant level. Consumption is tracked for each environment, and admins can optionally allocate capacity to an environment. You can monitor and manage usage through the Power Platform Admin Centre. Q​: Why use multiple environments in Dataverse? A​: Using separate environments for development, testing, and production helps maintain stability, enforce governance, and streamline deployment workflows. Q​: Can environments be backed up or restored? A​: Yes, system backups are taken automatically, and most environments can also be backed up manually (not the default environment); backups can be restored as needed to recover data or revert changes."
    },
    {
     "id": "b",
@@ -15590,7 +15590,7 @@
   "id": "q487",
   "type": "multi",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A new maker wants to start building a canvas app and asks the team how to begin.<br><br>You're creating a canvas app.<br><br>What are the four ways you can go about doing this?",
+  "text": "A new maker wants to start building a canvas app and asks the team how to begin.<br><br>You're creating a canvas app.<br><br>Which four of these are ways you can go about doing this?",
   "options": [
    {
     "id": "a",
@@ -15629,7 +15629,7 @@
    "e",
    "f"
   ],
-  "explanation": "To create a canvas app, there are four different options available in Power Apps. Blank App: Start from scratch. Full control over layout, design, and data connections. Start with Data Source: Choose a source like Excel, SharePoint, or Dataverse. Power Apps auto-generates screens based on your data. Start with Template: Use a pre-built app with sample data and design. Customize to fit your business needs. Using Natural Language: Use copilot to create apps.\n\nReference: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/getting-started\" target=\"_blank\" rel=\"noopener noreferrer\">Complete guide to building canvas applications - Power Apps | Microsoft Learn</a>",
+  "explanation": "To create a canvas app, these are four of the options available in Power Apps (the Home page also offers Start with a plan). Blank App: Start from scratch. Full control over layout, design, and data connections. Start with Data Source: Choose a source like Excel, SharePoint, or Dataverse. Power Apps auto-generates screens based on your data. Start with Template: Use a pre-built app with sample data and design. Customize to fit your business needs. Using Natural Language: Use copilot to create apps.\n\nReference: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/getting-started\" target=\"_blank\" rel=\"noopener noreferrer\">Complete guide to building canvas applications - Power Apps | Microsoft Learn</a>",
   "testSet": 3
  },
  {
