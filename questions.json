@@ -2214,14 +2214,14 @@
    },
    {
     "id": "d",
-    "text": "Agent Inventory in the Copilot Agent Kit",
+    "text": "Agent Inventory in the Copilot Studio Kit",
     "explanation": "Correct. It gives tenant-wide visibility into agents across environments."
    }
   ],
   "correct": [
    "d"
   ],
-  "explanation": "The Copilot Agent Kit is installed separately. Its Agent Inventory shows details such as creation date, publish status and feature usage for each agent. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q70\" style=\"--c:#1350ae\"><caption>Agent Inventory</caption><tbody><tr><th scope=\"row\">Part of</th><td>The Copilot Agent Kit.</td></tr><tr><th scope=\"row\">Installation</th><td>The kit is installed separately as a solution.</td></tr><tr><th scope=\"row\">Scope</th><td>A tenant-wide view of agents across all environments, for administrators.</td></tr><tr><th scope=\"row\">Details shown</th><td>Creation date and publish status.</td></tr><tr><th scope=\"row\">Feature usage</th><td>Whether each agent uses knowledge sources or generative orchestration.</td></tr><tr><th scope=\"row\">Growth</th><td>Agent growth over time and adoption of AI features.</td></tr></tbody></table>",
+  "explanation": "The Copilot Studio Kit is installed separately. Its Agent Inventory shows details such as creation date, publish status and feature usage for each agent. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q70\" style=\"--c:#1350ae\"><caption>Agent Inventory</caption><tbody><tr><th scope=\"row\">Part of</th><td>The Copilot Studio Kit.</td></tr><tr><th scope=\"row\">Installation</th><td>The kit is installed separately as a solution.</td></tr><tr><th scope=\"row\">Scope</th><td>A tenant-wide view of agents across all environments, for administrators.</td></tr><tr><th scope=\"row\">Details shown</th><td>Creation date and publish status.</td></tr><tr><th scope=\"row\">Feature usage</th><td>Whether each agent uses knowledge sources or generative orchestration.</td></tr><tr><th scope=\"row\">Growth</th><td>Agent growth over time and adoption of AI features.</td></tr></tbody></table>",
   "testSet": 4
  },
  {
@@ -2381,8 +2381,8 @@
    },
    {
     "id": "c",
-    "text": "C. Power Pages + Dataverse + Microsoft Entra ID + Power BI",
-    "explanation": "Power Pages can be used for building the website, Dataverse for storing and updating data, Microsoft Entra ID (Azure AD) for secure authentication, and Power BI for analytics. This combination satisfies all the requirements mentioned in the scenario.\n\nPL900 Tips: Power Platform is a integration of powerful applications. Its very important to understand each of the use cases."
+    "text": "C. Power Pages + Dataverse + Table Permissions + Power BI",
+    "explanation": "Power Pages builds the website and supports sign-in with Microsoft Entra ID, Dataverse stores and updates the data, Table Permissions give role-based access to sensitive data, and Power BI provides analytics on site usage and submissions. This is the only combination that covers every requirement in the scenario.\n\nPL900 Tips: Power Platform is a integration of powerful applications. Its very important to understand each of the use cases."
    },
    {
     "id": "d",
@@ -2393,7 +2393,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "Power Pages can be used for building the website, Dataverse for storing and updating data, Microsoft Entra ID (Azure AD) for secure authentication, and Power BI for analytics. This combination satisfies all the requirements mentioned in the scenario.\n\nPL900 Tips: Power Platform is a integration of powerful applications. Its very important to understand each of the use cases.",
+  "explanation": "Power Pages builds the website and supports sign-in with Microsoft Entra ID, Dataverse stores and updates the data, Table Permissions give role-based access to sensitive data, and Power BI provides analytics on site usage and submissions. This is the only combination that covers every requirement in the scenario.\n\nPL900 Tips: Power Platform is a integration of powerful applications. Its very important to understand each of the use cases.",
   "testSet": 4
  },
  {
@@ -2572,12 +2572,12 @@
    {
     "id": "a",
     "text": "A. One channel, because all audiences can share the same deployment",
-    "explanation": "Deploying the Copilot Studio agent to three different audiences with distinct platforms and user bases would require separate configurations to ensure optimal performance and user experience. Sharing the same deployment channel for all audiences may lead to compatibility issues and limitations in customization."
+    "explanation": "This is incorrect. A channel is one publishing surface, such as Microsoft Teams, a website or a custom Direct Line connection, so one channel cannot serve Teams, a public website and a custom mobile app together."
    },
    {
     "id": "b",
     "text": "B. Two channels, since Teams and the website cover both internal and external users",
-    "explanation": "While Teams and the website cover both internal and external users, each platform still requires its own configuration due to differences in functionality, user access, and integration requirements. Combining them into one channel may result in conflicts and hinder the deployment process."
+    "explanation": "This is incorrect. Teams and the website cover two of the three audiences, but the custom mobile app still needs its own channel (for example a custom channel through the Direct Line API), so two channels are not enough."
    },
    {
     "id": "c",
@@ -3770,7 +3770,7 @@
    {
     "id": "b",
     "text": "B. Channels",
-    "explanation": "Channels are the communication mediums through which the agent interacts with users, such as chat, email, or phone. While important for reaching users, they do not impact the agent's ability to reset passwords or create support tickets."
+    "explanation": "Channels are the communication mediums through which the agent interacts with users, such as Microsoft Teams, a website or SharePoint. While important for reaching users, they do not impact the agent's ability to reset passwords or create support tickets."
    },
    {
     "id": "c",
@@ -4774,7 +4774,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "Gmail Connector in Power Platform​: The Gmail connector is specifically designed to connect to Gmail accounts. It provides actions to send, receive, and manage emails directly within Gmail. Comparison with Other Connectors Outlook connector: Connects to Outlook accounts with similar email management actions, but tailored for Outlook. Office 365 connector: Microsoft 365 services have their own connectors, such as Office 365 Outlook for email, SharePoint, and OneDrive for Business. It does not provide the same Gmail-specific functionality as the Gmail connector. Best Choice​: For connecting an app to a Gmail account, the Gmail connector is the most appropriate option because it offers direct integration and full functionality for Gmail. Use Cases​: Integrate with project management tools: Connect Gmail with tools such as Asana, Trello, and Jira to streamline communication. Automate task notifications: Configure the Gmail connector to automatically notify team members of new tasks or updates to existing tasks. Key point: When asked which connector to use for Gmail integration, always choose the Gmail connector over Outlook or Office 365 connectors. The Gmail connector is purpose-built for Gmail, while the others serve different ecosystems. References: <a href=\"https://learn.microsoft.com/en-us/connectors/gmail/\" target=\"_blank\" rel=\"noopener noreferrer\">Gmail - Connectors | Microsoft Learn</a>",
+  "explanation": "Gmail Connector in Power Platform​: The Gmail connector is specifically designed to connect to Gmail accounts. It provides actions to send, receive, and manage emails directly within Gmail. Comparison with Other Connectors Outlook connector: Connects to Outlook accounts with similar email management actions, but tailored for Outlook. Office 365 connector: Microsoft 365 services have their own connectors, such as Office 365 Outlook for email, SharePoint, and OneDrive for Business. It does not provide the same Gmail-specific functionality as the Gmail connector. Best Choice​: For connecting an app to a Gmail account, the Gmail connector is the most appropriate option because it offers direct integration and full functionality for Gmail. Use Cases​: Read and send Gmail messages in apps and flows. Automate task notifications: Configure the Gmail connector to automatically notify team members of new tasks or updates to existing tasks. Key point: When asked which connector to use for Gmail integration, always choose the Gmail connector over Outlook or Office 365 connectors. The Gmail connector is purpose-built for Gmail, while the others serve different ecosystems. References: <a href=\"https://learn.microsoft.com/en-us/connectors/gmail/\" target=\"_blank\" rel=\"noopener noreferrer\">Gmail - Connectors | Microsoft Learn</a>",
   "testSet": 4
  },
  {
@@ -4834,13 +4834,13 @@
    {
     "id": "d",
     "text": "D. Canvas apps are designed for data relationship navigation, while Model-driven apps focus on user personalization",
-    "explanation": "D is incorrect because Model-driven apps are designed for data relationship navigation, while Canvas apps focus on user personalization and embedding."
+    "explanation": "D is incorrect because Model-driven apps are designed for data relationship navigation, while Canvas apps give the maker complete control over the layout."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "Canvas Apps vs Model-driven Apps\n\n1. Purpose and Focus Canvas Apps Task-focused or screen-focused. Designed for specific user interactions and tailored experiences. Best for apps where the user interface (UI) needs to be highly customized. Model-driven Apps Process-focused or back-office-focused. Designed for managing workflows and business processes. Best for apps where data relationships and structured navigation are critical. 2. Data Source Canvas Apps Can connect to Dataverse or non-Dataverse sources (e.g., SharePoint, SQL, Excel, APIs). Flexible in integrating multiple connectors. Model-driven Apps Always Dataverse-driven. Relies on Dataverse tables, relationships, and metadata to define app structure. 3. User Interface (UI) Canvas Apps Custom UI: developers design the layout using drag-and-drop. Offers pixel-perfect control over placement, colors, and branding. Ideal for apps requiring personalization and embedding into other solutions. Model-driven Apps Responsive and consistent UI generated automatically. Standardized layouts across devices (desktop, tablet, mobile). Prioritizes usability and consistency over customization. 4. Navigation and Data Relationships Canvas Apps Focus on user personalization and embedding into specific workflows. Navigation is flexible and defined by the app maker. Model-driven Apps Designed for data relationship navigation. Automatically generates forms, views, and dashboards based on Dataverse schema. Ideal for scenarios where users need to move between related records. 5. Common Use Cases Canvas Apps Field service apps. Employee self-service portals. Custom dashboards. Mobile-first apps with tailored UI. Model-driven Apps Customer relationship management (CRM). Case management systems. Project tracking and resource allocation. Compliance and audit workflows. 6. <strong>Common mistakes (Incorrect Options Explained)</strong>: * A is incorrect: Canvas apps can be Dataverse or non-Dataverse-driven, while Model-driven apps are always Dataverse-driven. * C is incorrect: Canvas apps have custom UI, while Model-driven apps have responsive and consistent UI. * D is incorrect: Model-driven apps are designed for data relationship navigation, while Canvas apps focus on user personalization and embedding. Key point: Canvas apps = flexibility, personalization, multiple data sources. Model-driven apps = structure, consistency, Dataverse-only, process-driven. Expect scenario-based questions where you must choose the right app type for a business need. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-basic-microsoft-power-apps-capabilities/\" target=\"_blank\" rel=\"noopener noreferrer\">Identify basic Microsoft Power Apps capabilities - Training | Microsoft Learn</a>",
+  "explanation": "Canvas Apps vs Model-driven Apps\n\n1. Purpose and Focus Canvas Apps Task-focused or screen-focused. Designed for specific user interactions and tailored experiences. Best for apps where the user interface (UI) needs to be highly customized. Model-driven Apps Process-focused or back-office-focused. Designed for managing workflows and business processes. Best for apps where data relationships and structured navigation are critical. 2. Data Source Canvas Apps Can connect to Dataverse or non-Dataverse sources (e.g., SharePoint, SQL, Excel, APIs). Flexible in integrating multiple connectors. Model-driven Apps Always Dataverse-driven. Relies on Dataverse tables, relationships, and metadata to define app structure. 3. User Interface (UI) Canvas Apps Custom UI: developers design the layout using drag-and-drop. Offers pixel-perfect control over placement, colors, and branding. Ideal for apps that need a fully custom layout, and they can also be embedded into other solutions. Model-driven Apps Responsive and consistent UI generated automatically. Standardized layouts across devices (desktop, tablet, mobile). Prioritizes usability and consistency over customization. 4. Navigation and Data Relationships Canvas Apps Can be embedded into SharePoint sites, Power BI reports, Teams and model-driven apps. Navigation is flexible and defined by the app maker. Model-driven Apps Designed for data relationship navigation. Automatically generates forms, views, and dashboards based on Dataverse schema. Ideal for scenarios where users need to move between related records. 5. Common Use Cases Canvas Apps Field service apps. Employee self-service portals. Custom dashboards. Mobile-first apps with tailored UI. Model-driven Apps Customer relationship management (CRM). Case management systems. Project tracking and resource allocation. Compliance and audit workflows. 6. <strong>Common mistakes (Incorrect Options Explained)</strong>: * A is incorrect: Canvas apps can be Dataverse or non-Dataverse-driven, while Model-driven apps are always Dataverse-driven. * C is incorrect: Canvas apps have custom UI, while Model-driven apps have responsive and consistent UI. * D is incorrect: Model-driven apps are designed for data relationship navigation, while Canvas apps give the maker complete control over the layout. Key point: Canvas apps = flexibility, personalization, multiple data sources. Model-driven apps = structure, consistency, Dataverse-only, process-driven. Expect scenario-based questions where you must choose the right app type for a business need. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-basic-microsoft-power-apps-capabilities/\" target=\"_blank\" rel=\"noopener noreferrer\">Identify basic Microsoft Power Apps capabilities - Training | Microsoft Learn</a>",
   "testSet": 4
  },
  {
@@ -5331,7 +5331,7 @@
   "id": "q168",
   "type": "multi",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "You're planning to use the Microsoft Teams connector in a Power Automate cloud flow.<br><br>Which TWO components does the connector define? (Each correct answer is a complete solution on its own.)",
+  "text": "You're planning to use the Microsoft Teams connector in a Power Automate cloud flow.<br><br>Which TWO components does the connector define? (Select two.)",
   "options": [
    {
     "id": "a",
@@ -5431,28 +5431,33 @@
   "id": "q171",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A nonprofit wants to give members a secure website that is connected to its data, built with low-code design.<br><br>Which Power Platform tool lets you build secure, data-connected websites with low-code design?",
+  "text": "A nonprofit has just built a members' website with Power Pages. The team can open the site, but a volunteer outside the organization who is sent the link cannot.<br><br>What is the most likely reason?",
   "options": [
    {
     "id": "a",
-    "text": "A. Power BI",
-    "explanation": "Power BI is a business analytics tool used for visualizing and analyzing data, but it does not allow users to create secure, data-connected websites with low-code design."
+    "text": "A. Power Pages sites can only be opened inside Microsoft Teams.",
+    "explanation": "This is incorrect. Power Pages sites are websites. When a site is public, anyone with the link can open it in a browser; it is not limited to Microsoft Teams."
    },
    {
     "id": "b",
-    "text": "B. Power Automate",
-    "explanation": "Power Automate is a workflow automation tool that helps automate business processes, but it does not specifically focus on creating secure, data-connected websites with low-code design."
+    "text": "B. The site must first be converted into a canvas app.",
+    "explanation": "This is incorrect. Power Pages builds websites and canvas apps are a different kind of app. A site does not need to be converted to be seen by outside visitors."
    },
    {
     "id": "c",
-    "text": "C. Power Pages",
-    "explanation": "Power Pages is a Power Platform tool that enables users to create secure, data-connected websites with low-code design. It provides a user-friendly interface for building websites without the need for extensive coding knowledge. Key point: Power Pages is ideal for building secure, external-facing websites that connect to Dataverse and other data sources. Keep in Mind: Power Apps - built applications Power Automate - automate workflows Power Pages - built websites"
+    "text": "C. New Power Pages sites are private by default, so the site must be made public.",
+    "explanation": "Correct. Every site created in Power Pages starts as private, which limits access to specific people in the organization. The maker has to change the site visibility to public before outside visitors can open it."
+   },
+   {
+    "id": "d",
+    "text": "D. Power BI must be connected to the site before visitors can see it.",
+    "explanation": "This is incorrect. Power BI is for reports and analytics. It has nothing to do with who is allowed to open a Power Pages site."
    }
   ],
   "correct": [
    "c"
   ],
-  "explanation": "Power Pages is a Power Platform tool that enables users to create secure, data-connected websites with low-code design. It provides a user-friendly interface for building websites without the need for extensive coding knowledge. Key point: Power Pages is ideal for building secure, external-facing websites that connect to Dataverse and other data sources. Keep in Mind: Power Apps - built applications Power Automate - automate workflows Power Pages - built websites",
+  "explanation": "Correct Answer: C. New Power Pages sites are private by default, so the site must be made public.\n\nWhy Correct: Every site you create in Power Pages is private by default. A private site is limited to specific people in your organization, which is why the team can open it and an outside volunteer cannot. Making the site public lets anyone with the link open it. Because changes to a public site are visible to external users straight away, be careful when editing it.\n\nWhy Others Are Wrong: Power Pages sites are normal websites and are not limited to Teams. They do not need to be converted into canvas apps. Power BI is for analytics and does not control site access.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-pages/security/site-visibility\" target=\"_blank\" rel=\"noopener noreferrer\">Power Pages site visibility | Microsoft Learn</a>",
   "testSet": 4
  },
  {
@@ -6123,29 +6128,29 @@
  {
   "id": "q192",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Automate",
-  "text": "An IT administrator is asked to secure and administer Power Automate for the organization.<br><br>What resources are available to help you secure and administer Power Automate?",
+  "section": "Manage the Microsoft Power Platform environment",
+  "text": "A security lead wants to see the organization's Power Platform security score, find gaps in its policies, and track progress on security recommendations.<br><br>Where in the Power Platform admin center should the security lead look?",
   "options": [
    {
     "id": "a",
-    "text": "Download the Power Automate administrator application.",
-    "explanation": "This option is incorrect. Downloading the Power Automate administrator application is not a valid method for securing and administering Power Automate. The administration of Power Automate can be done through various other resources. There is no standalone administrator application for Power Automate."
+    "text": "The Security Overview page",
+    "explanation": "Correct. The Security area of the Power Platform admin center includes a Security Overview page where administrators can see the organization's security score, identify policy gaps and track progress on security improvement recommendations."
    },
    {
     "id": "b",
-    "text": "Power Automate is only administered via the web portal.",
-    "explanation": "This option is incorrect. Power Automate can indeed be administered via the web portal, but it is not the only option available. There are other resources and methods that can be used for securing and administering Power Automate."
+    "text": "The Monitor area",
+    "explanation": "This option is incorrect. The Monitor area is for understanding the health of solutions and spotting performance problems or failures in near real time, not for the security score."
    },
    {
     "id": "c",
-    "text": "Power Automate can be administered on the web, via PowerShell, or even by building flows.",
-    "explanation": "Power Automate can be securely administered through the web portal, Power Shell, or by building flows. These resources provide different ways to manage and secure Power Automate, allowing users to choose the most suitable method for their needs."
+    "text": "The Manage area",
+    "explanation": "This option is incorrect. The Manage area gives access to environment settings, the resource inventory, capacity usage and product-specific analytics. It does not show the security score."
    }
   ],
   "correct": [
-   "c"
+   "a"
   ],
-  "explanation": "Correct Answer Power Automate can be administered on the web, via PowerShell, or even by building flows. Explanation Power Automate does not have a standalone administration application. Instead, it provides three main methods for management: Web-based interface: The most common way to manage Power Automate. You can create, edit, and delete flows, as well as manage connectors and triggers directly in the browser. PowerShell cmdlets: A command-line option for administrators and technical users. Useful for automation, bulk management, and advanced administrative tasks. Flow actions: Pre-built actions that allow automation of administrative tasks within flows themselves. These are provided by management connectors such as Power Automate Management and Power Platform for Admins. This flexibility ensures that both technical and non-technical users can manage Power Automate effectively. Why Other Options Are Incorrect There is no standalone application for administering Power Automate. Administration is not limited to one method; it can be done through multiple approaches depending on user needs. Key point: Administration methods: Web portal, PowerShell, and flow actions. Security controls: Environment settings, Data Loss Prevention (DLP) policies, and user roles. Key takeaway: Power Automate is part of the Power Platform and provides flexible administration options without requiring a separate application.",
+  "explanation": "Correct Answer: The Security Overview page.\n\nWhy Correct: The Power Platform admin center is organized into areas. The Security area includes a Security Overview page where administrators can view the organization's security score, identify policy gaps and track progress toward security improvement recommendations.\n\nWhy Others Are Wrong: The Monitor area is about the health and performance of solutions, and the Manage area is about environment settings, resource inventory, capacity and product analytics.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-power-platform-administration-governance/describe-monitoring-analytics\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the monitoring and analytics capabilities of the Microsoft Power Platform | Microsoft Learn</a>",
   "testSet": 4
  },
  {
@@ -7768,14 +7773,14 @@
    },
    {
     "id": "c",
-    "text": "Power Platform Analytics",
-    "explanation": "Power Platform Analytics is a tool specifically designed for measuring and reporting usage of Power Apps, Power Automate, and Dataverse. It provides insights into user adoption, usage patterns, and performance metrics, making it the recommended choice for determining software usage in this scenario."
+    "text": "Power Platform admin center analytics",
+    "explanation": "Power Platform admin center analytics is a tool specifically designed for measuring and reporting usage of Power Apps, Power Automate, and Dataverse. It provides insights into user adoption, usage patterns, and performance metrics, making it the recommended choice for determining software usage in this scenario."
    }
   ],
   "correct": [
    "c"
   ],
-  "explanation": "The Power Platform Analytics Usage report is the default reports seen by the logged in environment admin. It provides total app launches and daily active users across all apps in the environment. Admins can filter the view with attributes like device platform, player version, country, state, and city.",
+  "explanation": "The Usage report in Power Platform admin center analytics is the default report that environment admins see. It provides total app launches and daily active users across all apps in the environment. Admins can filter the view with attributes like device platform, player version, country, state, and city.",
   "testSet": 4
  },
  {
@@ -8810,7 +8815,7 @@
    {
     "id": "b",
     "text": "1 - A; 2 - B; 3 - C",
-    "explanation": "This option is incorrect."
+    "explanation": "This option is incorrect. Business process flows are the step-by-step guides (C), cloud flows move information in the cloud (A) and desktop flows automate tasks on your computer (B), so all three pairs here are wrong."
    },
    {
     "id": "c",
@@ -17373,33 +17378,33 @@
   "id": "q540",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "A company needs to move an application, its related flows, and tables from a testing environment into production.<br><br>What should be used to do this?",
+  "text": "A company wants every move of a solution from development to test to production to follow a guided process, to be held until a manager approves it, and to be logged so it can see what was deployed, when and by whom.<br><br>Which Power Platform capability should it use?",
   "options": [
    {
     "id": "a",
-    "text": "A. Connection references",
-    "explanation": "Connection references are used to establish connections to external data sources and services in Power Platform applications. They are not used for moving applications, flows, and tables between environments."
+    "text": "A. Business rules",
+    "explanation": "Business rules enforce logic on table data, such as setting a field value or showing a message. They do not move solutions between environments."
    },
    {
     "id": "b",
-    "text": "B. Solutions",
-    "explanation": "Solutions in Power Platform are used to package and move components such as applications, flows, tables, and other resources between different environments, making them the correct choice for moving items from a testing environment to a production environment."
+    "text": "B. Power Platform pipelines",
+    "explanation": "Correct. Pipelines are the built-in way to automate solution deployments between environments. A deployment can be held until an approver confirms it, and every deployment is logged automatically, creating a full audit trail of what was deployed, when and by whom."
    },
    {
     "id": "c",
-    "text": "C. Business rules",
-    "explanation": "Business rules in Power Platform are used to enforce business logic and automate processes within an application. They are not used for moving applications, flows, and tables between environments."
+    "text": "C. AI Builder",
+    "explanation": "AI Builder adds artificial intelligence capabilities such as prediction and document processing to apps and flows. It does not manage deployments."
    },
    {
     "id": "d",
-    "text": "D. AI Builder",
-    "explanation": "AI Builder in Power Platform is used to add artificial intelligence capabilities to applications, such as image recognition and prediction. It is not used for moving applications, flows, and tables between environments."
+    "text": "D. Connection references",
+    "explanation": "Connection references let the connections in a solution be set per environment. They do not provide an approval step or a deployment log."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "Correct Answer: B. Solutions.\n\nWhy Correct: Solutions package Power Platform components for deployment. Solutions are the packaging mechanism in the Power Platform. They allow you to bundle components like apps, flows, tables, business rules, and more into a single unit. This makes it possible to deploy, move, and manage functionality across environments (e.g., from development - test - production). Example: A solution might contain a model-driven app, its associated Dataverse tables, and automation flows, all deployed together.\n\nWhy Others Are Wrong:\n\n<strong>Connection References​:</strong> Manage connections to external services (like SharePoint, SQL, Outlook). They ensure flows and apps can reuse connections consistently. They do not package components for deployment.\n\n<strong>Business Rules:</strong> Enforce logic at the data level (e.g., auto-populating fields, validation). They are part of a solution but not the packaging mechanism itself.\n\n<strong>AI Builder:</strong> Provides AI capabilities like document processing, prediction models, and object detection. It enhances apps with intelligence but does not handle deployment packaging.",
+  "explanation": "Correct Answer: B. Power Platform pipelines.\n\nWhy Correct: Pipelines are the in-product ALM capability that automates deployment of solutions from a development environment to test and production, using a guided interface. A deployment can be held until an approver confirms it, and all deployment activity is logged automatically, giving a full audit trail of what was deployed, when and by whom.\n\nWhy Others Are Wrong: Business rules work on table data, AI Builder adds AI features, and connection references manage the connections inside a solution. None of them handles approvals or a deployment history.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-power-platform-administration-governance/6-describe-application-lifecycle-management-power-platform\" target=\"_blank\" rel=\"noopener noreferrer\">Describe application lifecycle management with Power Platform pipelines | Microsoft Learn</a>",
   "testSet": 4
  },
  {
