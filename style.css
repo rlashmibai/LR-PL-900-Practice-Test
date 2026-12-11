@@ -900,4 +900,7 @@ figure.learn-pic figcaption { font-size: 0.8rem; color: var(--text-muted); }
   .header-nav-btn, .test-tile-sub, .nav-grid button, .nav-grid-legend, .test-sidebar-header,
   .option-expl-tag, .question-meta, figure.learn-pic figcaption, .fci-desc, .testimonial-role,
   .copyright-note, .eyebrow, .mode-badge, .badge, .flag-toggle-label { font-size: 0.875rem; }
+  /* Header title shortened to "LR PL900" so it stays on one line. */
+  .brand-rest { display: none; }
+  .app-brand { white-space: nowrap; }
 }
