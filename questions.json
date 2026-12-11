@@ -41,12 +41,12 @@
    {
     "id": "a",
     "text": "Dataverse",
-    "explanation": "Dataverse, formerly known as Common Data Service, is a key component of the Common Data Model (CDM) that helps jumpstart application development by providing a secure and scalable database for storing and managing business data. It includes built-in business logic, security features, and integrations with other Microsoft Power Platform tools. Key point: Tables = data storage only. Connectors = external data source access only. They don’t provide governance or logic. Flows/workflows = automation only. Dataverse = the complete platform (logic + security + integration + storage)."
+    "explanation": "Dataverse, formerly known as Common Data Service, is built on the Common Data Model (CDM) and helps jumpstart application development by providing a secure and scalable database for storing and managing business data. It includes built-in business logic, security features, and integrations with other Microsoft Power Platform tools. Key point: Tables = data storage only. Connectors = external data source access only. They don’t provide governance or logic. Flows/workflows = automation only. Dataverse = the complete platform (logic + security + integration + storage)."
    },
    {
     "id": "b",
     "text": "Entities",
-    "explanation": "Entities are another major component of the Common Data Model (CDM) that represent the different types of data that can be stored in Dataverse. Entities define the structure and relationships of data within the database, allowing for organized and efficient data management."
+    "explanation": "Entities (now called tables) are part of the Common Data Model (CDM) and represent the different types of data that can be stored in Dataverse. Entities define the structure and relationships of data within the database, allowing for organized and efficient data management."
    },
    {
     "id": "c",
@@ -102,7 +102,7 @@
   "id": "q4",
   "type": "multi",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Colleague A mentions the team is thinking about using Power Pages for an upcoming project.<br><br>Colleague B asks what benefits come from Power Pages being built on top of Microsoft Dataverse.",
+  "text": "Colleague A mentions the team is thinking about using Power Pages for an upcoming project.<br><br>Colleague B asks: which benefits come from Power Pages being built on top of Microsoft Dataverse? (Select all that apply)",
   "options": [
    {
     "id": "a",
@@ -916,7 +916,7 @@
    {
     "id": "b",
     "text": "Unmanaged solution, because it allows flexibility for making changes in different environments.",
-    "explanation": "This option is incorrect. Unmanaged solutions allow flexibility for making changes in different environments, but they do not provide versioning or prevent accidental changes. In this scenario where control over updates and preventing accidental changes is crucial, managed solutions would be more appropriate."
+    "explanation": "This option is incorrect. Unmanaged solutions allow flexibility for making changes in different environments, but their components can be edited directly, so they do not prevent accidental changes. In this scenario where control over updates and preventing accidental changes is crucial, managed solutions would be more appropriate."
    },
    {
     "id": "c",
@@ -1269,7 +1269,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "A. Dataverse Forms: Wrong. Forms are used for structured data entry inside Dataverse. They help users input and manage records but do not provide secure external integration.\n\nB. MCP Servers: Correct. MCP stands for Model Context Protocol, an open standard that lets an agent securely access external systems without custom coding. It's specifically designed for integration scenarios like connecting to ServiceNow, SAP, or other enterprise applications.\n\nC. Views: Wrong. Views are used to filter and display data stored in Dataverse. They are useful for reporting and visualization but cannot connect the agent to external systems.\n\nD. Tables: Wrong. Tables store structured business data in Dataverse. While important for internal data management, they do not provide secure external connectivity.\n\nReference: <a href=\"https://learn.microsoft.com/en-us/microsoft-copilot-studio/mcp-create-new-server\" target=\"_blank\" rel=\"noopener noreferrer\">Extend your agent by creating an MCP server - Microsoft Learn</a>",
+  "explanation": "A. Dataverse Forms: Wrong. Forms are used for structured data entry inside Dataverse. They help users input and manage records but do not provide secure external integration.\n\nB. MCP Servers: Correct. MCP stands for Model Context Protocol, an open standard that lets an agent securely access external systems without custom coding. It's specifically designed for integration scenarios like connecting to ServiceNow, SAP, or other enterprise applications.\n\nC. Views: Wrong. Views are used to filter and display data stored in Dataverse. They are useful for reporting and visualization but cannot connect the agent to external systems.\n\nD. Tables: Wrong. Tables store structured business data in Dataverse. While important for internal data management, they do not provide secure external connectivity.\n\nReference: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/describe-knowledge-tools\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how knowledge, tools, and MCP servers extend agent capabilities - Training | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -2248,7 +2248,7 @@
    {
     "id": "d",
     "text": "D) Designing a dashboard in Power BI with Excel data",
-    "explanation": "Designing a dashboard in Power BI with Excel data does not require a premium license in Power Platform. This functionality can be achieved with a standard license."
+    "explanation": "Designing a dashboard in Power BI with Excel data does not require a premium license in Power Platform. Power BI has its own licenses: a free license lets you create reports and dashboards for your own use, and sharing them needs a Power BI Pro or Premium Per User license."
    }
   ],
   "correct": [
@@ -2704,7 +2704,7 @@
    {
     "id": "c",
     "text": "Table permissions",
-    "explanation": "Table permissions are related to controlling access to data within the Power Platform environment, such as in Dataverse tables. While important for data security, table permissions do not directly impact the access levels of users on a Power Pages site."
+    "explanation": "Table permissions control which Dataverse records site users can see and change, but they take effect only when they are assigned to web roles. Web roles, such as the default roles for authenticated and anonymous users, are what give the two groups of visitors different levels of access."
    },
    {
     "id": "d",
@@ -3720,7 +3720,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Explanation Why A is correct: Power Apps can use AI to generate an application, including its initial data structure, from a natural language description. Why the others are incorrect: B. Solution Checker analyzes solutions; it doesn't build apps. C. Power Fx is the formula language, not the AI authoring experience. D. Desktop recording captures desktop actions for automation.",
+  "explanation": "Explanation Why AI-powered app creation is correct: Power Apps can use AI to generate an application, including its initial data structure, from a natural language description. Why the others are incorrect: Solution Checker analyzes solutions; it doesn't build apps. Power Fx is the formula language, not the AI authoring experience. Desktop recording captures desktop actions for automation.",
   "testSet": 2
  },
  {
@@ -4114,7 +4114,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Environments in Power Platform Admin Center.\n\nEnvironments Section: Lists every environment across your tenant, including those with Dataverse. Provides a unified view of environments regardless of type (development, test, production). From here, you can: View environment details such as name, type, status, and region. Create and manage environments. Access and manage resources like databases, tables, and flows. View and manage environment-level security. Export and import environments.\n\nOther Sections in Admin Center.\n\nData policies: Used to create and manage governance, security, and compliance policies for your tenant. Controls how data is accessed, shared, and protected. Data integration: Connects Dataverse to external sources (on-premises or cloud) for unified data views, improving analysis and reporting. Analytics: Provides insights into Power Platform usage, helping identify trends, troubleshoot issues, and optimize services.\n\nKey Takeaways.\n\nEach environment can have zero or one Microsoft Dataverse database, which provides storage for apps and flows. Resources can be moved between environments. Users or groups assigned to environment roles do not automatically gain access to the environment’s Dataverse database; access must be granted separately. A single default environment is automatically created by Power Apps for each tenant and shared by all users.   The below picture shows how the Tenant and Environment look in the Power Platform.   Tenant vs Environment.\n\nTenant: Highest-level organizational structure in Power Platform. Encompasses the entire organization’s usage of Power Platform services. Contains multiple environments serving different purposes or teams. Governed by tenant-level policies (security, compliance, DLP). Administered by global or IT administrators. Tenant-level actions impact all environments and apps.\n\nEnvironment: A container within a tenant for app and data resources. Isolates apps, flows, and data for specific use cases, teams, or projects. Each environment has its own policies, settings, and permissions. Administered by environment admins. Environment-level actions only impact resources and users within that environment. Offers customization tailored to the needs of specific projects or teams.   Key point: Practise scenarios distinguishing tenant-level vs environment-level responsibilities.<figure class=\"learn-pic\"><img src=\"images/learn-environments-list.png\" alt=\"Environments page of the Microsoft Power Platform admin center, with a Dataverse column\"><figcaption>Used with permission from Microsoft. Source: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/delete-environment\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Learn</a></figcaption></figure><img src=\"images/b2-image10.png\" alt=\"Reference diagram\"><table class=\"info-table multi\" data-pic=\"b2-image11\" style=\"--c:#736b26\"><caption>Tenant and environment</caption><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Tenant</th><th scope=\"col\">Environment</th></tr></thead><tbody><tr><th scope=\"row\">What it is</th><td data-label=\"Tenant\">Your organization's Microsoft Entra directory</td><td data-label=\"Environment\">A space for apps, flows, data and agents inside a tenant</td></tr><tr><th scope=\"row\">How many</th><td data-label=\"Tenant\">Holds many environments</td><td data-label=\"Environment\">Belongs to one tenant</td></tr><tr><th scope=\"row\">Location</th><td data-label=\"Tenant\">Covers the organization</td><td data-label=\"Environment\">Tied to a geographic region</td></tr><tr><th scope=\"row\">Data</th><td data-label=\"Tenant\">Users must be in the tenant to get access</td><td data-label=\"Environment\">Has zero or one Dataverse database</td></tr><tr><th scope=\"row\">In the admin center</th><td data-label=\"Tenant\">You manage the organization's platform settings</td><td data-label=\"Environment\">Manage &gt; Environments lists each one with its type, state and region</td></tr></tbody></table>",
+  "explanation": "Environments in Power Platform Admin Center.\n\nEnvironments Section: Lists every environment across your tenant, including those with Dataverse. Provides a unified view of environments regardless of type (development, test, production). From here, you can: View environment details such as name, type, status, and region. Create and manage environments. Access and manage resources like databases, tables, and flows. View and manage environment-level security. Copy, reset, back up and restore environments.\n\nOther Sections in Admin Center.\n\nData policies: Used to create and manage governance, security, and compliance policies for your tenant. Controls how data is accessed, shared, and protected. Data integration: Connects Dataverse to external sources (on-premises or cloud) for unified data views, improving analysis and reporting. Analytics: Provides insights into Power Platform usage, helping identify trends, troubleshoot issues, and optimize services.\n\nKey Takeaways.\n\nEach environment can have zero or one Microsoft Dataverse database, which provides storage for apps and flows. Resources can be moved between environments. Users or groups assigned to environment roles do not automatically gain access to the environment’s Dataverse database; access must be granted separately. A single default environment is automatically created by Power Apps for each tenant and shared by all users.   The below picture shows how the Tenant and Environment look in the Power Platform.   Tenant vs Environment.\n\nTenant: Highest-level organizational structure in Power Platform. Encompasses the entire organization’s usage of Power Platform services. Contains multiple environments serving different purposes or teams. Governed by tenant-level policies (security, compliance, DLP). Administered by global or IT administrators. Tenant-level actions impact all environments and apps.\n\nEnvironment: A container within a tenant for app and data resources. Isolates apps, flows, and data for specific use cases, teams, or projects. Each environment has its own policies, settings, and permissions. Administered by environment admins. Environment-level actions only impact resources and users within that environment. Offers customization tailored to the needs of specific projects or teams.   Key point: Practise scenarios distinguishing tenant-level vs environment-level responsibilities.<figure class=\"learn-pic\"><img src=\"images/learn-environments-list.png\" alt=\"Environments page of the Microsoft Power Platform admin center, with a Dataverse column\"><figcaption>Used with permission from Microsoft. Source: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/delete-environment\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Learn</a></figcaption></figure><img src=\"images/b2-image10.png\" alt=\"Reference diagram\"><table class=\"info-table multi\" data-pic=\"b2-image11\" style=\"--c:#736b26\"><caption>Tenant and environment</caption><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Tenant</th><th scope=\"col\">Environment</th></tr></thead><tbody><tr><th scope=\"row\">What it is</th><td data-label=\"Tenant\">Your organization's Microsoft Entra directory</td><td data-label=\"Environment\">A space for apps, flows, data and agents inside a tenant</td></tr><tr><th scope=\"row\">How many</th><td data-label=\"Tenant\">Holds many environments</td><td data-label=\"Environment\">Belongs to one tenant</td></tr><tr><th scope=\"row\">Location</th><td data-label=\"Tenant\">Covers the organization</td><td data-label=\"Environment\">Tied to a geographic region</td></tr><tr><th scope=\"row\">Data</th><td data-label=\"Tenant\">Users must be in the tenant to get access</td><td data-label=\"Environment\">Has zero or one Dataverse database</td></tr><tr><th scope=\"row\">In the admin center</th><td data-label=\"Tenant\">You manage the organization's platform settings</td><td data-label=\"Environment\">Manage &gt; Environments lists each one with its type, state and region</td></tr></tbody></table>",
   "testSet": 2
  },
  {
@@ -7714,7 +7714,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "The best data source to use for building a Power Pages that allows customers to submit cases is Microsoft Dataverse. It’s specifically designed to store and manage business data, including customer service cases. It provides robust features for data modeling, security, and integration with other applications. It’s the native data source for Power Pages, making it the most seamless and efficient option. It is the most common data source for customer service type applications within the power platform. Why others are wrong: Microsoft SharePoint: SharePoint is suitable for document management and collaboration, but it’s not ideal for managing structured data like customer service cases. It can be used, but it is not optimal. References: <a href=\"https://www.microsoft.com/en-us/power-platform/blog/power-apps/scenario-2-collect-customer-feedback-in-sharepoint-after-order-delivery/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.microsoft.com/en-us/power-platform/blog/power-apps/scenario-2-collect-customer-feedback-in-sharepoint-after-order-delivery/</a>",
+  "explanation": "The best data source to use for building a Power Pages that allows customers to submit cases is Microsoft Dataverse. It’s specifically designed to store and manage business data, including customer service cases. It provides robust features for data modeling, security, and integration with other applications. It’s the native data source for Power Pages, making it the most seamless and efficient option. It is the most common data source for customer service type applications within the power platform. Why others are wrong: Microsoft SharePoint: SharePoint is suitable for document management and collaboration, but it’s not ideal for managing structured data like customer service cases. It can be used, but it is not optimal. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/4-describe-value-power-pages-build-websites\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of Microsoft Power Pages to build websites - Training | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -8326,7 +8326,7 @@
    {
     "id": "a",
     "text": "Environment Maker",
-    "explanation": "This option is incorrect. The Environment Maker role does not provide full permissions to customize or administer the environment, including creating, changing, and assigning security roles. It is more focused on managing environments and creating resources within them."
+    "explanation": "This option is incorrect. The Environment Maker role does not provide full permissions to customize or administer the environment, including creating, changing, and assigning security roles. It lets users create resources such as apps, connections and flows in an environment, but it has no privileges to access the environment's data."
    },
    {
     "id": "b",
@@ -8340,8 +8340,8 @@
    },
    {
     "id": "d",
-    "text": "Microsoft Dataverse User",
-    "explanation": "This option is incorrect. The Microsoft Dataverse User role is focused on users who interact with data within the Dataverse environment. It does not provide the necessary permissions to customize or administer the environment, create security roles, or view all data in the environment."
+    "text": "Basic User",
+    "explanation": "This option is incorrect. The Basic User role gives the minimum privileges for using apps and the core business tables. It does not provide the necessary permissions to customize or administer the environment, create security roles, or view all data in the environment."
    },
    {
     "id": "e",
@@ -8352,7 +8352,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "The correct option is System Administrator.\n\nSystem Administrator Role: Grants full administrative control over an environment.\n\nKey capabilities include: Add or remove users or groups from Environment Admin or Environment Maker roles. Provision a Dataverse database for the environment. View and manage all resources created within the environment. Set data loss prevention (DLP) policies. Manage environment settings.\n\nOther Roles (Incorrect Options):\n\nEnvironment Maker: Can create new resources such as apps, connections, custom connectors, gateways, and flows. Can share apps with individuals, security groups, or the entire organization. Cannot access or manage the environment’s data. System Customizer: Can create and customize apps, tables (formerly called entities), and security roles in Dataverse, and can view all custom tables, but can only view rows in default tables like account, contact, and activity that they personally created - not all data in the environment. Dataverse User: Can view and interact with data in Dataverse. Cannot create or customize apps, tables, or security roles. Delegate: A predefined Dataverse security role, but it does not grant environment administration or full data-visibility permissions. Key point: Know the difference between Environment roles (Admin, Maker) and Dataverse roles (System Administrator, System Customizer, User). Remember that System Administrator has the broadest permissions, including environment-level and Dataverse-level control. Be aware of updated terminology: \"tables\" instead of \"entities.\" Expect scenario-based questions where you must identify which role is appropriate for a given task. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/database-security\" target=\"_blank\" rel=\"noopener noreferrer\">Role-based security roles for Dataverse - Power Platform | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/privileges-required-customization\" target=\"_blank\" rel=\"noopener noreferrer\">Privileges required for customizing apps build on Dataverse - Power Apps | Microsoft Learn</a>",
+  "explanation": "The correct option is System Administrator.\n\nSystem Administrator Role: Grants full administrative control over an environment.\n\nKey capabilities include: Add or remove users or groups from Environment Admin or Environment Maker roles. Provision a Dataverse database for the environment. View and manage all resources created within the environment. Set data loss prevention (DLP) policies. Manage environment settings.\n\nOther Roles (Incorrect Options):\n\nEnvironment Maker: Can create new resources such as apps, connections, custom connectors, gateways, and flows. Can share apps with individuals, security groups, or the entire organization. Cannot access or manage the environment’s data. System Customizer: Can create and customize apps and tables (formerly called entities) in Dataverse, but cannot create or update security roles, and can view all custom tables, but can only view rows in default tables like account, contact, and activity that they personally created - not all data in the environment. Basic User: Has the minimum privileges for using apps and the core business tables in Dataverse. Cannot create or customize apps, tables, or security roles. Delegate: A predefined Dataverse security role, but it does not grant environment administration or full data-visibility permissions. Key point: Know the difference between Environment roles (Admin, Maker) and Dataverse roles (System Administrator, System Customizer, Basic User). Remember that System Administrator has the broadest permissions, including environment-level and Dataverse-level control. Be aware of updated terminology: \"tables\" instead of \"entities.\" Expect scenario-based questions where you must identify which role is appropriate for a given task. References: <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/database-security\" target=\"_blank\" rel=\"noopener noreferrer\">Role-based security roles for Dataverse - Power Platform | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/privileges-required-customization\" target=\"_blank\" rel=\"noopener noreferrer\">Privileges required for customizing apps build on Dataverse - Power Apps | Microsoft Learn</a>",
   "testSet": 2
  },
  {
@@ -9053,7 +9053,7 @@
    {
     "id": "d",
     "text": "By talking about the features of Power Automate's project management tool",
-    "explanation": "This option is incorrect. Power Automate's project management tool is not directly related to handling customer inquiries. While it can be used for automating project-related tasks and workflows, it may not be the most practical solution for improving customer support processes and responses."
+    "explanation": "This option is incorrect. Power Automate does not have a project management tool. It automates workflows and tasks across apps and services, so this answer would not show how it helps the team respond to customer inquiries."
    }
   ],
   "correct": [
@@ -9147,13 +9147,13 @@
    {
     "id": "c",
     "text": "Both Canvas and Model-Driven Apps",
-    "explanation": "This option is incorrect. While both Canvas and Model-Driven Apps have their strengths, in this scenario, where a complex data model and highly customizable user interface are required, the Model-Driven App would be the more appropriate choice. Canvas Apps may not provide the level of control needed for managing multiple interconnected tables and relationships."
+    "explanation": "This option is incorrect. While both Canvas and Model-Driven Apps have their strengths, in this scenario, where the user interface must be generated automatically from a complex data model, the Model-Driven App would be the more appropriate choice. In a canvas app the screens are designed by hand rather than generated from the data model."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "A) Canvas App: While Canvas Apps offer high customization for user interfaces, they may not be the best choice when dealing with a complex data model and interconnected tables. Canvas Apps typically require manual creation of data connections and may not provide the same level of data structure management as Model-Driven Apps. C) Both Canvas and Model-Driven Apps: While both Canvas and Model-Driven Apps have their strengths, the scenario describes a project with a complex data model and a need for precise control over layout and design. In this context, Model-Driven Apps are generally more suitable due to their robust data modeling capabilities.<table class=\"info-table multi\" data-pic=\"b4-image10\" style=\"--c:#17632f\"><caption>Which app type suits complex data</caption><thead><tr><th scope=\"col\">Need</th><th scope=\"col\">Canvas app</th><th scope=\"col\">Model-driven app</th></tr></thead><tbody><tr><th scope=\"row\">Many related tables</th><td data-label=\"Canvas app\">Possible, but you build the screens yourself</td><td data-label=\"Model-driven app\">Strong fit</td></tr><tr><th scope=\"row\">Interface generated from the data</th><td data-label=\"Canvas app\">No</td><td data-label=\"Model-driven app\">Yes</td></tr><tr><th scope=\"row\">Consistent forms and views</th><td data-label=\"Canvas app\">Designed by hand</td><td data-label=\"Model-driven app\">Built in from Dataverse</td></tr><tr><th scope=\"row\">Role-based security</th><td data-label=\"Canvas app\">Depends on the data sources used</td><td data-label=\"Model-driven app\">Uses the Dataverse security model</td></tr><tr><th scope=\"row\">Pixel-level design freedom</th><td data-label=\"Canvas app\">Yes</td><td data-label=\"Model-driven app\">No</td></tr></tbody></table>",
+  "explanation": "A) Canvas App: While Canvas Apps offer high customization for user interfaces, they may not be the best choice when dealing with a complex data model and interconnected tables. Canvas Apps typically require manual creation of data connections and may not provide the same level of data structure management as Model-Driven Apps. C) Both Canvas and Model-Driven Apps: While both Canvas and Model-Driven Apps have their strengths, the scenario describes a project with a complex data model and a user interface that is generated automatically from it. In this context, Model-Driven Apps are generally more suitable due to their robust data modeling capabilities.<table class=\"info-table multi\" data-pic=\"b4-image10\" style=\"--c:#17632f\"><caption>Which app type suits complex data</caption><thead><tr><th scope=\"col\">Need</th><th scope=\"col\">Canvas app</th><th scope=\"col\">Model-driven app</th></tr></thead><tbody><tr><th scope=\"row\">Many related tables</th><td data-label=\"Canvas app\">Possible, but you build the screens yourself</td><td data-label=\"Model-driven app\">Strong fit</td></tr><tr><th scope=\"row\">Interface generated from the data</th><td data-label=\"Canvas app\">No</td><td data-label=\"Model-driven app\">Yes</td></tr><tr><th scope=\"row\">Consistent forms and views</th><td data-label=\"Canvas app\">Designed by hand</td><td data-label=\"Model-driven app\">Built in from Dataverse</td></tr><tr><th scope=\"row\">Role-based security</th><td data-label=\"Canvas app\">Depends on the data sources used</td><td data-label=\"Model-driven app\">Uses the Dataverse security model</td></tr><tr><th scope=\"row\">Pixel-level design freedom</th><td data-label=\"Canvas app\">Yes</td><td data-label=\"Model-driven app\">No</td></tr></tbody></table>",
   "testSet": 2
  },
  {
@@ -9277,7 +9277,7 @@
    {
     "id": "a",
     "text": "a) Dataverse requires manual setup and maintenance for tables",
-    "explanation": "Dataverse does not require manual setup and maintenance for tables as it is a cloud-based data platform that automatically manages table creation, maintenance, and scalability."
+    "explanation": "Dataverse does not require manual setup and maintenance for tables as it is a cloud-based data platform that removes the need to manage database infrastructure and is designed to scale automatically."
    },
    {
     "id": "b",
@@ -9432,7 +9432,7 @@
    {
     "id": "b",
     "text": "Instant Flow",
-    "explanation": "Instant Flows are triggered manually by a user, such as selecting Run in the Power Automate web portal or using a button in a Power Apps canvas app. This type of flow is ideal for scenarios where immediate action is required, making it the correct choice for sending a reminder email notification in response to a user action. Keep in Mind: Use Instant Flows for manual, user-triggered actions. Use Scheduled Flows for time-based automation. Use Automated Flows for event-driven tasks. Use Business Process Flows for structured, multi-step guidance. Use Approval flows for approval workflows."
+    "explanation": "Instant Flows are triggered manually by a user, such as selecting Run in the Power Automate web portal or using a button in a Power Apps canvas app. This type of flow is ideal for scenarios where immediate action is required, making it the correct choice for sending a reminder email notification in response to a user action. Keep in Mind: Use Instant Flows for manual, user-triggered actions. Use Scheduled Flows for time-based automation. Use Automated Flows for event-driven tasks. Use Business Process Flows for structured, multi-step guidance. Use approval actions in a cloud flow for approval workflows."
    },
    {
     "id": "c",
@@ -9448,7 +9448,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "This item tests the candidate’s knowledge of the different types of triggers and how they are used in flows.",
+  "explanation": "An instant flow is started manually, for example when a user selects Run in the Power Automate web portal or a button in a Power Apps canvas app. Scheduled flows run at set times, automated flows start when an event happens, and business process flows guide users through stages in a model-driven app.",
   "testSet": 2
  },
  {
@@ -16044,8 +16044,8 @@
    },
    {
     "id": "c",
-    "text": "Choose action",
-    "explanation": "Choosing an action is the correct next step after setting up the trigger for file uploads. This action would specify what should happen when a new file is uploaded to the OneDrive Documents directory, in this case, sending an email."
+    "text": "Add an action",
+    "explanation": "Adding an action is the correct next step after setting up the trigger for file uploads. This action would specify what should happen when a new file is uploaded to the OneDrive Documents directory, in this case, sending an email."
    },
    {
     "id": "d",
@@ -16056,7 +16056,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "Power Automate Flow Basics: Every flow begins with a trigger (e.g., receiving an email in your inbox). After the trigger, you define one or more actions (e.g., sending an approval request or email). In the example flow, the action is to send an email after the trigger occurs.\n\nChoose action: Once the trigger is activated, you need to define the action the flow should take, such as sending an email notification.\n\nWhy others are wrong:\n\nAdd Dataverse: Not necessary for this scenario, as you are working with OneDrive and email notifications, not Dataverse. Add a condition: Adding conditions is optional and only needed if you want to filter based on specific criteria, such as file type or folder location. Create Business Process Flow: Business Process Flows are used for structured workflows in Dataverse applications and not required for a Power Automate flow triggered by OneDrive.",
+  "explanation": "Power Automate Flow Basics: Every flow begins with a trigger (e.g., receiving an email in your inbox). After the trigger, you define one or more actions (e.g., sending an approval request or email). In the example flow, the action is to send an email after the trigger occurs.\n\nAdd an action: Once the trigger is activated, you need to define the action the flow should take, such as sending an email notification.\n\nWhy others are wrong:\n\nAdd Dataverse: Not necessary for this scenario, as you are working with OneDrive and email notifications, not Dataverse. Add a condition: Adding conditions is optional and only needed if you want to filter based on specific criteria, such as file type or folder location. Create Business Process Flow: Business Process Flows are used for structured workflows in Dataverse applications and not required for a Power Automate flow triggered by OneDrive.",
   "testSet": 2
  },
  {
