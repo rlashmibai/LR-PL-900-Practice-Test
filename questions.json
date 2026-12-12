@@ -265,7 +265,7 @@
    {
     "id": "a",
     "text": "Must have Power Automate installed on your mobile device",
-    "explanation": "This option is incorrect. The requirement to use a flow template is not dependent on having Power Automate specifically installed on a mobile device. Flow templates can be accessed and utilized through various devices and platforms, not limited to mobile devices."
+    "explanation": "This option is incorrect. The requirement to use a flow template is not dependent on having Power Automate specifically installed on a mobile device. You work with templates in the Power Automate web portal; the Power Automate mobile app was deprecated on August 31, 2026."
    },
    {
     "id": "b",
@@ -286,7 +286,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "The correct answer is: Must sign in to (authenticate) the connectors and services the template uses.\n\nWhen you create a flow from a template, Power Automate shows you the connections the template requires. You need to sign in to each of those services (if you aren't already) before the flow can be created - a green check next to each connection confirms you're authenticated.\n\nWhy the other options are incorrect:\n\nMust have Power Automate installed on your mobile device - flow templates can be accessed and used from the web portal, not only on a mobile device.\n\nMust have access to OneDrive - OneDrive access is only needed for templates that specifically use OneDrive; it isn't a universal requirement for every template.\n\nMust have a Microsoft 365 subscription - a Microsoft 365 subscription can unlock additional features, but it isn't a mandatory requirement to use a flow template.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-automate/get-started-logic-template\" target=\"_blank\" rel=\"noopener noreferrer\">Get started from a template (contains video) - Power Automate | Microsoft Learn</a>",
+  "explanation": "The correct answer is: Must sign in to (authenticate) the connectors and services the template uses.\n\nWhen you create a flow from a template, Power Automate shows you the connections the template requires. You need to sign in to each of those services (if you aren't already) before the flow can be created - a green check next to each connection confirms you're authenticated.\n\nWhy the other options are incorrect:\n\nMust have Power Automate installed on your mobile device - flow templates are used in the web portal, and the Power Automate mobile app was deprecated on August 31, 2026.\n\nMust have access to OneDrive - OneDrive access is only needed for templates that specifically use OneDrive; it isn't a universal requirement for every template.\n\nMust have a Microsoft 365 subscription - a Microsoft 365 subscription can unlock additional features, but it isn't a mandatory requirement to use a flow template.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-automate/get-started-logic-template\" target=\"_blank\" rel=\"noopener noreferrer\">Get started from a template (contains video) - Power Automate | Microsoft Learn</a>",
   "testSet": 7
  },
  {
@@ -2800,7 +2800,7 @@
    {
     "id": "c",
     "text": "C. Security role",
-    "explanation": "Security roles in Dataverse are used to control access to tables, entities, fields, and other data within the platform. By assigning the finance department users a specific security role that limits access to the specific table, the admin can ensure only those users can access it."
+    "explanation": "Security roles in Dataverse are used to control access to tables and the rows in them. By assigning the finance department users a specific security role that limits access to the specific table, the admin can ensure only those users can access it."
    },
    {
     "id": "d",
@@ -4310,7 +4310,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "Copilot accelerates development but does not guarantee production readiness. Human oversight is required to ensure compliance, governance, and quality standards. Testing and customization are mandatory steps before deployment.",
+  "explanation": "Copilot accelerates development but does not guarantee production readiness. Human oversight is required to ensure compliance, governance, and quality standards. Testing and review are important steps before deployment, and the app should be customized wherever it falls short.",
   "testSet": 7
  },
  {
@@ -4742,7 +4742,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "Model-driven apps start from the data. The maker focuses on the Dataverse data model, and the platform generates a responsive user interface that works across browsers, tablets and phones. Forms and views configured in Dataverse appear automatically in any model-driven app that includes the table. Canvas apps are different: the maker controls the layout of every screen. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-basic-microsoft-power-apps-capabilities/4-describe-use-cases-model-driven-apps\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases and capabilities of model-driven apps - Training | Microsoft Learn</a><img src=\"images/b2-image18.png\" alt=\"Reference diagram\">",
+  "explanation": "Model-driven apps start from the data. The maker focuses on the Dataverse data model, and the platform generates a responsive user interface that works across browsers, tablets and phones. Forms and views configured in Dataverse appear automatically in any model-driven app that includes the table. Canvas apps are different: the maker controls the layout of every screen. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-basic-microsoft-power-apps-capabilities/4-describe-use-cases-model-driven-apps\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases and capabilities of model-driven apps - Training | Microsoft Learn</a><table class=\"info-table multi\" data-pic=\"b2-image18\" style=\"--c:#1f3a5c\"><caption>Model-driven compared with canvas apps</caption><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Model-driven app</th><th scope=\"col\">Canvas app</th></tr></thead><tbody><tr><th scope=\"row\">Where you start</th><td data-label=\"Model-driven app\">The Dataverse data model</td><td data-label=\"Canvas app\">A blank screen, data or a template</td></tr><tr><th scope=\"row\">Screen layout</th><td data-label=\"Model-driven app\">Generated from forms and views</td><td data-label=\"Canvas app\">The maker places every control</td></tr><tr><th scope=\"row\">Data</th><td data-label=\"Model-driven app\">Dataverse</td><td data-label=\"Canvas app\">Many sources through connectors</td></tr><tr><th scope=\"row\">Screen sizes</th><td data-label=\"Model-driven app\">Responsive automatically</td><td data-label=\"Canvas app\">The maker designs the layout for them</td></tr></tbody></table>",
   "testSet": 7
  },
  {
@@ -6283,7 +6283,7 @@
    {
     "id": "e",
     "text": "System",
-    "explanation": "This option is incorrect. System solutions are solutions that are provided by the system and cannot be modified. They are typically used for core system functionalities and cannot be customized or managed by users."
+    "explanation": "This option is incorrect. The system solution is the built-in layer that comes with Dataverse. It is not a type of solution you export to move your changes to a test environment."
    }
   ],
   "correct": [
@@ -8505,7 +8505,7 @@
   "id": "q267",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "A company wants to speed up automation development in Power Automate using cloud flow templates, prebuilt, customizable solutions.<br><br>Which of these are NOT valid use cases for cloud flow templates?",
+  "text": "A company wants to speed up automation development in Power Automate using cloud flow templates, prebuilt, customizable solutions.<br><br>Which of these is NOT a valid use case for cloud flow templates?",
   "options": [
    {
     "id": "a",
@@ -8536,7 +8536,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "Cloud flow templates: Are prebuilt workflows Help users start quickly without building from scratch Can be customized after selection Common use cases include: Notifications (email, Teams) File automation (SharePoint, OneDrive) Approvals Data movement between apps   Resources<img src=\"images/b4-image4.jpeg\" alt=\"Reference diagram\">",
+  "explanation": "Cloud flow templates: Are prebuilt workflows Help users start quickly without building from scratch Can be customized after selection Common use cases include: Notifications (email, Teams) File automation (SharePoint, OneDrive) Approvals Data movement between apps<table class=\"info-table\" data-pic=\"b4-image4\" style=\"--c:#1f513d\"><caption>Common cloud flow template use cases</caption><thead><tr><th scope=\"col\">Use case</th><th scope=\"col\">Template example</th></tr></thead><tbody><tr><th scope=\"row\">Notifications</th><td>Send a notification when a new email arrives</td></tr><tr><th scope=\"row\">Files</th><td>Save email attachments to OneDrive or SharePoint</td></tr><tr><th scope=\"row\">Team messages</th><td>Post a Teams message when a file is uploaded</td></tr><tr><th scope=\"row\">Approvals</th><td>Start an approval when a new request is created</td></tr><tr><th scope=\"row\">Data collection</th><td>Notify a team when a Microsoft Forms response is submitted</td></tr></tbody></table>",
   "testSet": 7
  },
  {
@@ -10031,7 +10031,7 @@
    {
     "id": "a",
     "text": "Connectors",
-    "explanation": "Connectors in the Power Platform serve as bridges between different applications and services, allowing them to work together seamlessly. While connectors facilitate data sharing and integration, they do not have the specific capability to trigger actions like sending a Team message when a new file is added to OneDrive."
+    "explanation": "Connectors in the Power Platform serve as bridges between different applications and services, allowing them to work together seamlessly. Connectors supply the triggers and actions, but a Power Automate flow is what joins the new-file trigger in OneDrive to the action that sends a Teams message."
    },
    {
     "id": "b",
@@ -10041,7 +10041,7 @@
    {
     "id": "c",
     "text": "Copilot Studio",
-    "explanation": "Copilot Studio is a real Power Platform product used for building AI-powered agents, but it is not designed for setting up event-driven automations like triggering a Teams message when a new file is added to OneDrive. Therefore, Copilot Studio is not the correct choice for the scenario presented in the question."
+    "explanation": "Copilot Studio is a real Power Platform product used for building AI-powered agents, and although agents there can also act on events, it is not the usual tool for a simple automation like sending a Teams message when a new file is added to OneDrive. Therefore, Copilot Studio is not the correct choice for the scenario presented in the question."
    },
    {
     "id": "d",
@@ -10902,7 +10902,7 @@
    {
     "id": "c",
     "text": "C. Use Developer environments for production workloads, Sandbox environments for governance, and Data Loss Prevention policies for testing.",
-    "explanation": "Developer environments are typically used for development and testing purposes, not for production workloads. Sandbox environments are more appropriate for governance and testing, but using them for production workloads can lead to inconsistencies and security risks. Data Loss Prevention policies are more focused on preventing data loss rather than overall governance."
+    "explanation": "Developer environments are typically used for development and testing purposes, not for production workloads. Sandbox environments are for development and testing; they are not a governance feature. Data Loss Prevention policies are more focused on preventing data loss rather than overall governance."
    },
    {
     "id": "d",
@@ -11334,7 +11334,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "The correct answer is - True. An advantage of building custom connectors is that they can be used in different platforms, such as Power Apps, Power Automate, and Azure Logic Apps.   Here are some other advantages of building custom connectors: Increased flexibility: Custom connectors can be created to connect to any API, regardless of whether it is a public or private API. This gives users a lot of flexibility in terms of the data sources that they can connect to. Reduced development time: Custom connectors can be created using a variety of tools and technologies, including Visual Studio Code and Power Platform CLI. This can help to reduce the development time required to create a custom connector. Improved security: Custom connectors can be secured using OAuth 2.0 and other authentication protocols. This helps to protect the data that is being accessed through the custom connector. If you are looking for a way to connect to a data source that is not natively supported by Power Apps, Power Automate, or Azure Logic Apps, then building a custom connector is a great option.   Key point: Focus on the fundamentals. So simply understanding the features, functionalities, and how it operates should suffice. Focus on the fundamental concepts and processes.<img src=\"images/b5-image4.jpeg\" alt=\"Reference diagram\"><img src=\"images/b5-image5.png\" alt=\"Reference diagram\"><table class=\"info-table\" data-pic=\"b5-image6\" style=\"--c:#1f3a5c\"><caption>Steps and reach of a custom connector</caption><thead><tr><th scope=\"col\">Step</th><th scope=\"col\">What happens</th></tr></thead><tbody><tr><th scope=\"row\">1. Build your API</th><td>Create the service the connector will call</td></tr><tr><th scope=\"row\">2. Secure it</th><td>Add authentication; Microsoft Entra ID is recommended</td></tr><tr><th scope=\"row\">3. Describe it</th><td>Define the connector with its triggers and actions</td></tr><tr><th scope=\"row\">4. Use it</th><td>In Power Apps, Power Automate, Azure Logic Apps and Copilot Studio</td></tr><tr><th scope=\"row\">5. Share it (optional)</th><td>With users in your organization</td></tr><tr><th scope=\"row\">6. Certify it (optional)</th><td>Submit it to Microsoft so everyone can use it</td></tr></tbody></table>",
+  "explanation": "The correct answer is - True. An advantage of building custom connectors is that they can be used in different platforms: one created in Power Apps or Power Automate works in both, and its OpenAPI definition or Postman collection can be reused to recreate it in Azure Logic Apps.   Here are some other advantages of building custom connectors: Increased flexibility: Custom connectors can be created to connect to any API, regardless of whether it is a public or private API. This gives users a lot of flexibility in terms of the data sources that they can connect to. Reduced development time: Custom connectors can be created using a variety of tools and technologies, including Visual Studio Code and Power Platform CLI. This can help to reduce the development time required to create a custom connector. Improved security: Custom connectors can be secured using OAuth 2.0 and other authentication protocols. This helps to protect the data that is being accessed through the custom connector. If you are looking for a way to connect to a data source that is not natively supported by Power Apps, Power Automate, or Azure Logic Apps, then building a custom connector is a great option.   Key point: Focus on the fundamentals. So simply understanding the features, functionalities, and how it operates should suffice. Focus on the fundamental concepts and processes.<img src=\"images/b5-image5.png\" alt=\"Reference diagram\"><table class=\"info-table\" data-pic=\"b5-image6\" style=\"--c:#1f3a5c\"><caption>Steps and reach of a custom connector</caption><thead><tr><th scope=\"col\">Step</th><th scope=\"col\">What happens</th></tr></thead><tbody><tr><th scope=\"row\">1. Build your API</th><td>Create the service the connector will call</td></tr><tr><th scope=\"row\">2. Secure it</th><td>Add authentication; Microsoft Entra ID is recommended</td></tr><tr><th scope=\"row\">3. Describe it</th><td>Define the connector with its triggers and actions</td></tr><tr><th scope=\"row\">4. Use it</th><td>In Power Apps, Power Automate and Copilot Studio; Azure Logic Apps reuses the same API definition</td></tr><tr><th scope=\"row\">5. Share it (optional)</th><td>With users in your organization</td></tr><tr><th scope=\"row\">6. Certify it (optional)</th><td>Submit it to Microsoft so everyone can use it</td></tr></tbody></table>",
   "testSet": 7
  },
  {
@@ -13446,7 +13446,7 @@
    {
     "id": "b",
     "text": "B. Power Platform free trial",
-    "explanation": "The Power Platform free trial does not provide the required licensing for integrating Power Apps with Salesforce data. It is a temporary trial version that allows users to explore the Power Platform's capabilities."
+    "explanation": "A trial gives only temporary use of premium capabilities, so it is not the license to rely on for this app. It is a temporary trial version that allows users to explore the Power Platform's capabilities."
    },
    {
     "id": "c",
@@ -14243,7 +14243,7 @@
    {
     "id": "d",
     "text": "d) Use Power Pages authentication provider",
-    "explanation": "Using Power Pages authentication provider is not the best approach for creating a button in an app that sends an email and updates a SharePoint list. Power Pages authentication provider is related to managing user authentication and access control in Power Apps, not for triggering actions like sending emails or updating SharePoint lists."
+    "explanation": "Using Power Pages authentication provider is not the best approach for creating a button in an app that sends an email and updates a SharePoint list. Power Pages authentication provider is related to managing user authentication and access control in Power Pages sites, not for triggering actions like sending emails or updating SharePoint lists."
    }
   ],
   "correct": [
@@ -14427,13 +14427,13 @@
    {
     "id": "d",
     "text": "All of these",
-    "explanation": "None of these choices are correct as Form Controls are the primary components responsible for enabling user input through elements like text boxes, dropdowns, and sliders on a canvas app screen in Power Platform. Form Processor and Form Factor are not directly related to user input elements in this context."
+    "explanation": "This is not correct, because Form Controls are the primary components responsible for enabling user input through elements like text boxes, dropdowns, and sliders on a canvas app screen in Power Platform. Form Processor and Form Factor are not directly related to user input elements in this context."
    }
   ],
   "correct": [
    "c"
   ],
-  "explanation": "The correct answer is Form controls. 1. Form controls are part of Power Apps, not Power BI.  Form controls refer to interactive elements or components that you can add to your canvas apps, model-driven apps, or Power pages to collect, display, or manipulate data. Eg Text Input: Allows users to enter text or numbers. Label: Displays text or instructions to users. Button: Triggers actions when clicked, such as submitting a form or navigating to another screen. Checkbox: Allows users to make binary choices (checked or unchecked). Radio Button: Presents a list of options, but users can select only one. 2. Form factor describes the size of the hardware that is used to open reports, and to page orientation (portrait or landscape). Layout Design: Form factor relates to how visuals and components are arranged and sized within a report or dashboard canvas. Responsive Design: It includes considerations for making visuals responsive to different screen sizes and orientations. Optimal Display: Ensures that visuals are displayed effectively on various devices, from desktop monitors to mobile screens. Consistency: A consistent form factor across visuals maintains a professional and organized appearance. Orientation: It also involves choosing between portrait (vertical) or landscape (horizontal) orientation for the report page, which affects how visuals fit on the page. User Experience: A well-considered form factor enhances the user experience by providing clear, easily navigable reports. Key point: Understand all the words, meanings, special terms, and how things look in the Power Platform apps. If you don't know these terms, it will be hard to pick the right answers.<table class=\"info-table\" data-pic=\"b6-image4\" style=\"--c:#2313ae\"><caption>Common input controls in a canvas app</caption><thead><tr><th scope=\"col\">Control</th><th scope=\"col\">What the user does with it</th></tr></thead><tbody><tr><th scope=\"row\">Text input</th><td>Types text, numbers and other data</td></tr><tr><th scope=\"row\">Drop down</th><td>Picks an item from a list</td></tr><tr><th scope=\"row\">Slider</th><td>Sets a value by dragging a handle</td></tr><tr><th scope=\"row\">Form</th><td>Displays, edits or creates a record in a data source</td></tr><tr><th scope=\"row\">AI Builder document processing</th><td>Reads data from documents; it is not an on-screen input control</td></tr></tbody></table>",
+  "explanation": "The correct answer is Form controls. 1. Form controls are part of Power Apps, not Power BI.  Form controls refer to interactive elements or components that you can add to your canvas apps, model-driven apps, or Power pages to collect, display, or manipulate data. Eg Text Input: Allows users to enter text or numbers. Label: Displays text or instructions to users. Button: Triggers actions when clicked, such as submitting a form or navigating to another screen. Checkbox: Allows users to make binary choices (checked or unchecked). Radio Button: Presents a list of options, but users can select only one. 2. Form factor is the kind and size of device the app runs on, such as a phone or a tablet, including portrait or landscape orientation. Key point: Understand all the words, meanings, special terms, and how things look in the Power Platform apps. If you don't know these terms, it will be hard to pick the right answers.<table class=\"info-table\" data-pic=\"b6-image4\" style=\"--c:#2313ae\"><caption>Common input controls in a canvas app</caption><thead><tr><th scope=\"col\">Control</th><th scope=\"col\">What the user does with it</th></tr></thead><tbody><tr><th scope=\"row\">Text input</th><td>Types text, numbers and other data</td></tr><tr><th scope=\"row\">Drop down</th><td>Picks an item from a list</td></tr><tr><th scope=\"row\">Slider</th><td>Sets a value by dragging a handle</td></tr><tr><th scope=\"row\">Form</th><td>Displays, edits or creates a record in a data source</td></tr><tr><th scope=\"row\">AI Builder document processing</th><td>Reads data from documents; it has its own canvas app component for loading a picture, but it is not one of the basic input controls</td></tr></tbody></table>",
   "testSet": 7
  },
  {
