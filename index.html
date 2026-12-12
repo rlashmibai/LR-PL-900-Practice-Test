@@ -35,7 +35,6 @@
     <div class="app-header-right">
       <button class="header-nav-btn" id="headerAboutBtn" type="button">About Me</button>
       <button class="header-nav-btn" id="headerContactBtn" type="button">Contact Me</button>
-      <div class="user-chip" id="userChip"></div>
     </div>
   </header>
 
@@ -76,6 +75,7 @@
               <li>Exam tips, reference links, and YouTube recommendations</li>
               <li>Detailed explanations for every question</li>
               <li>Practice by major PL-900 exam topics</li>
+              <li>Score history saved in your browser, no sign-in</li>
               <li>Domain-wise score breakdown</li>
               <li>Mobile and desktop support</li>
             </ul>
@@ -87,7 +87,6 @@
           <p>This practice test is aligned to the official Microsoft <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900" target="_blank" rel="noopener">PL-900 study guide</a> of July 24, 2026, reflecting its emphasis on AI capabilities, Copilot Studio, and Power Platform administration and governance.</p>
           <div class="btn-row">
             <button id="homeReadyBtn" class="btn brand-a">Ready to start? (Instant Free Access) →</button>
-            <button id="homeGoToLoginBtn" class="btn brand-b">Sign in to save your progress instead →</button>
           </div>
         </div>
       </div>
@@ -129,7 +128,7 @@
             <div class="feature-card-item">
               <div class="fci-icon">🆓</div>
               <div class="fci-title">100% Free, No Account Needed</div>
-              <div class="fci-desc">Start practicing instantly, no sign-up wall, ever. If you do sign in to save your history, your email is never stored on a server, it just stays in your own browser.</div>
+              <div class="fci-desc">Start practicing instantly, no sign-up wall, ever. No name or email is asked for, and your score history stays in your own browser.</div>
             </div>
             <div class="feature-card-item">
               <div class="fci-icon">📱</div>
@@ -178,7 +177,7 @@
             </div>
             <div class="feature-card-item">
               <div class="fci-title">Data Protection</div>
-              <div class="fci-desc">If you sign in, your name, email and scores stay in your own browser only. Clear your browser data any time and they are gone.</div>
+              <div class="fci-desc">Your scores stay in your own browser only. Clear your history any time and they are gone.</div>
             </div>
           </div>
         </div>
@@ -217,7 +216,7 @@
               <figcaption>Score by exam domain</figcaption>
             </figure>
             <figure class="screenshot-item">
-              <img src="images/screenshot-7.png" alt="Table of past attempts saved to your account" loading="lazy" />
+              <img src="images/screenshot-7.png" alt="Table of past attempts saved in your browser" loading="lazy" />
               <figcaption>History of your attempts</figcaption>
             </figure>
             <figure class="screenshot-item">
@@ -288,28 +287,16 @@
       </div>
 
       <div class="split-card pair-a">
-        <div class="split-head"><span class="split-icon">⚖️</span> With Sign-In vs Without Sign-In</div>
+        <div class="split-head"><span class="split-icon">⚖️</span> No Sign-In Needed</div>
         <div class="split-body">
-          <div class="compare-grid">
-            <div class="compare-col">
-              <div class="compare-col-title">Without Sign-In</div>
-              <ul class="compare-list">
-                <li>Take any Timed or Practice test right away</li>
-                <li>See your score and full answer review after every test</li>
-                <li>No name, email, or account needed</li>
-                <li>Nothing is saved once you close the tab</li>
-              </ul>
-            </div>
-            <div class="compare-col">
-              <div class="compare-col-title">With Sign-In</div>
-              <ul class="compare-list">
-                <li>Everything available without sign-in, plus:</li>
-                <li>Score history saved across visits</li>
-                <li>Options to practice by major exam topics</li>
-                <li>Just a name + email, no password, stored only in your own browser</li>
-              </ul>
-            </div>
-          </div>
+          <ul class="compare-list">
+            <li>Take any Timed or Practice test right away</li>
+            <li>Practice by major exam topics</li>
+            <li>See your score and full answer review after every test</li>
+            <li>Your past attempts are saved in this browser, and you can clear them any time</li>
+            <li>No name, email or account needed</li>
+            <li>History stays on this device; it does not move to another phone or laptop</li>
+          </ul>
         </div>
       </div>
 
@@ -440,19 +427,18 @@
 
       <div class="btn-row home-bottom-cta">
         <button id="homeReadyBtnBottom" class="btn brand-a">Ready to start? (Instant Free Access) →</button>
-        <button id="homeGoToLoginBtnBottom" class="btn brand-b">Sign in to save your progress instead →</button>
       </div>
 
       <p class="copyright-note">&copy; 2026 Lashmi Bai Ravindrapandian. All rights reserved. &middot; Last Updated: Aug 2026</p>
 
     </section>
 
-    <!-- Choose Test: hero + 12 test-set buttons, no sign-in required -->
+    <!-- Practice page: tests, topics and past attempts -->
     <section id="view-choose-test" class="view">
       <div class="card hero-card">
         <h2>Master the PL-900 Microsoft Power Platform Fundamentals Exam with Confidence</h2>
         <p class="hero-sub">Prepare smarter, not harder.</p>
-        <p>Pick any test below to jump straight in, no sign-in required. Each one has 50 questions pulled proportionally from all 5 exam domains, so every test feels like a realistic mini-exam.</p>
+        <p>Pick any test below to jump straight in, or practice one topic. Each one has 50 questions pulled proportionally from all 5 exam domains, so every test feels like a realistic mini-exam.</p>
       </div>
 
       <div class="card tint-blue">
@@ -461,30 +447,31 @@
         <div class="test-grid" id="chooseTestGrid"></div>
       </div>
 
+      <div class="card">
+        <h2>Practice by topic</h2>
+        <div id="sectionList" class="section-list"></div>
+      </div>
+
+      <div class="card">
+        <h2>Your past attempts</h2>
+        <p id="historyEmpty" style="color:var(--text-muted)">No attempts yet. Take a test to see your history here.</p>
+        <div class="table-scroll">
+        <table id="historyTable" style="display:none">
+          <thead><tr><th>Date</th><th>Test</th><th>Score</th><th>Result</th><th>Time</th></tr></thead>
+          <tbody id="historyBody"></tbody>
+        </table>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="clearHistoryBtn" class="btn ghost" style="display:none">Clear my history</button>
+        </div>
+      </div>
+
       <div class="btn-row">
         <button id="chooseTestGoHomeBtn" class="btn ghost">← Back to home</button>
-        <button id="chooseTestLoginBtn" class="btn ghost">Sign in to save your progress →</button>
       </div>
     </section>
 
-    <!-- Welcome / guest login -->
-    <section id="view-welcome" class="view">
-      <div class="card">
-        <h2>Start practicing for PL-900</h2>
-        <p>No account or password needed, just enter your name and email so we can save your scores and let you pick up where you left off.</p>
-        <form id="welcomeForm">
-          <label for="nameInput">Name</label>
-          <input type="text" id="nameInput" placeholder="Your name" required />
-          <label for="emailInput">Email</label>
-          <input type="email" id="emailInput" placeholder="you@example.com" required />
-          <div class="btn-row">
-            <button type="submit" class="btn">Continue</button>
-          </div>
-        </form>
-      </div>
-    </section>
-
-    <!-- Paused test -- shown instead of the home/dashboard page whenever a
+    <!-- Paused test -- shown instead of the home page whenever a
          paused test exists, until the visitor picks Resume or Start Over. -->
     <section id="view-paused-test" class="view">
       <div class="card paused-test-card" style="text-align:center;">
@@ -496,36 +483,6 @@
           <button type="button" class="btn brand-a paused-resume-btn">▶ Resume Test</button>
           <button type="button" class="btn ghost paused-start-over-btn">Start Over</button>
         </div>
-      </div>
-    </section>
-
-    <!-- Dashboard -->
-    <section id="view-dashboard" class="view">
-      <div class="card">
-        <h2 id="dashGreeting">Welcome!</h2>
-        <div class="btn-row">
-          <button id="logoutBtn" class="btn ghost">Sign out</button>
-        </div>
-      </div>
-
-      <div class="card tint-blue">
-        <h2>📝 Practice Tests</h2>
-        <p>Pick a test, then choose Practice Mode or Timed Mode.</p>
-        <div class="test-grid" id="dashTestGrid"></div>
-      </div>
-
-      <div class="card">
-        <h2>Practice by topic</h2>
-        <div id="sectionList" class="section-list"></div>
-      </div>
-
-      <div class="card">
-        <h2>Your past attempts</h2>
-        <p id="historyEmpty" style="color:var(--text-muted)">No attempts yet. Take a test to see your history here.</p>
-        <table id="historyTable" style="display:none">
-          <thead><tr><th>Date</th><th>Test</th><th>Score</th><th>Result</th><th>Time</th></tr></thead>
-          <tbody id="historyBody"></tbody>
-        </table>
       </div>
     </section>
 
@@ -612,7 +569,7 @@
       </div>
 
       <div class="btn-row">
-        <button id="backToDashBtn" class="btn">Back to dashboard</button>
+        <button id="backToDashBtn" class="btn">Back to practice tests</button>
       </div>
     </section>
 
@@ -644,7 +601,7 @@
         <div class="split-body">
           <p>I believe good learning resources should be accessible to anyone who is willing to put in the effort to learn.</p>
           <p>There are many excellent courses and resources available, but I wanted to create something that could sit alongside them as a simple, practical practice tool without another subscription or paywall.</p>
-          <p>So this practice test is completely free, with no ads and no hidden costs. Sign-in is optional and only exists for those who want to save their scores and practice history across visits.</p>
+          <p>So this practice test is completely free, with no ads and no hidden costs. There is no sign-in, and your scores and practice history are saved in your own browser.</p>
           <p>I built this as a learning resource, and I hope it becomes a useful part of your preparation. Use it to practice, find your gaps, and walk into your PL-900 exam feeling prepared and confident.</p>
           <p>Good luck with your certification journey.</p>
         </div>
@@ -714,12 +671,12 @@
       </div>
       <div class="card">
         <h3>What this site collects</h3>
-        <p>You can take every practice test on this site with no sign-in at all. If you choose to sign in to save your score history, all that's asked for is a name and email address, no password. That name/email and your score history are stored only in your own browser's local storage (localStorage). They are never transmitted to, or stored on, any server or database run by this site, because this site doesn't have one, it's a static page.</p>
-        <p>That also means your data lives only on the device and browser you signed in with. Clearing your browser data, or switching devices/browsers, will clear it too, and there's no way for me to recover it for you.</p>
+        <p>You can use every practice test on this site without signing in, and no name or email is asked for to practice. Your score history and any paused test are saved only in your own browser's local storage (localStorage). They are never sent to, or stored on, any server or database run by this site, because this site doesn't have one, it's a static page.</p>
+        <p>That also means your history lives only on that device and browser, and anyone using the same browser can see it. You can delete it with the Clear my history button. Clearing your browser data, or switching devices or browsers, will lose it too, and there's no way for me to recover it for you.</p>
         <h3>Contact form</h3>
         <p>If you use the Contact page, the name, email, and message you submit are sent via FormSubmit.co, a third-party form-delivery service, to reach the site owner's inbox. That information is used only to respond to you, never for marketing, and never sold or shared with anyone else.</p>
         <h3>No ads, no tracking</h3>
-        <p>This site runs no advertising and no third-party analytics or advertising-tracking scripts. The only external resources loaded are Google Fonts (for the site's typeface) and, each time you start a practice test, a single anonymous ping to a private Google Sheet the site owner uses to see roughly how many tests are being started. That ping contains only a timestamp, which test was opened, and your browser's timezone (for example "Asia/Kolkata", used to see roughly which regions visitors come from), no name, email, IP address, or other personal data, and it is never tied to you individually.</p>
+        <p>This site runs no advertising and no third-party analytics or advertising-tracking scripts. The only external resources loaded are Google Fonts (for the site's typeface) and, an anonymous ping to a private Google Sheet when the home page is opened and each time you start a practice test, which the site owner uses to see roughly how many visits and tests there are. That ping contains only a timestamp, what happened (home page opened, or which test was started), and your browser's timezone (for example "Asia/Kolkata", used to see roughly which regions visitors come from), no name, email, IP address, or other personal data, and it is never tied to you individually.</p>
         <h3>Changes to this policy</h3>
         <p>If this policy ever changes, the update will be posted on this page.</p>
       </div>
@@ -736,7 +693,7 @@
       </div>
       <div class="card">
         <p>This site does not use cookies for tracking, advertising, or analytics.</p>
-        <p>To remember an optional sign-in (name and email) and your score history between visits, the site uses your browser's local storage (localStorage) rather than cookies. That data stays on your device and is never sent to a server.</p>
+        <p>To remember your score history and any paused test between visits, the site uses your browser's local storage (localStorage) rather than cookies. That data stays on your device and is never sent to a server.</p>
         <p>The site's font is loaded from Google Fonts. Loading a font from Google's CDN can involve a minimal technical request to Google's servers; Google's own privacy policy covers how that request is handled on their end.</p>
         <p>Because no tracking or advertising cookies are used, this site doesn't need a cookie-consent banner, but this page exists so you always know exactly what is and isn't happening with your data.</p>
       </div>

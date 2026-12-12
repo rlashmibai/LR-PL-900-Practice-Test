@@ -80,18 +80,6 @@ input, textarea {
 }
 .header-nav-btn:hover { background: rgba(255, 255, 255, 0.22); }
 
-.app-header .user-chip {
-  font-size: 0.85rem;
-  opacity: 0.9;
-  max-width: 220px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-/* Name and email would push the header off a narrow screen. */
-@media (max-width: 900px) {
-  .app-header .user-chip { display: none; }
-}
 @media (max-width: 640px) {
   .header-nav-btn { padding: 7px 12px; font-size: 0.88rem; }
 }
@@ -163,7 +151,7 @@ h3 { margin: 18px 0 8px; font-size: 1rem; }
   .hero-grid { grid-template-columns: 1fr; }
 }
 
-/* Soft per-section background tints (still used on Choose Test / Dashboard) */
+/* Soft per-section background tints (still used on practice page) */
 .tint-blue   { background: #eef6fb; border-color: #d6e9f4; }
 .tint-mint   { background: #f0f7f4; border-color: #d9ecE3; }
 .tint-amber  { background: #fff8ed; border-color: #f3e6c8; }
@@ -226,14 +214,10 @@ h3 { margin: 18px 0 8px; font-size: 1rem; }
   .screenshot-grid { grid-template-columns: 1fr; }
 }
 
-/* With sign-in / without sign-in comparison */
-.compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-.compare-col { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 18px 20px; }
-.compare-col-title { font-weight: 800; margin-bottom: 10px; color: var(--accent-dark); }
+/* Ticked list ("No Sign-In Needed") */
 .compare-list { list-style: none; padding-left: 0; margin: 0; }
 .compare-list li { padding-left: 24px; position: relative; margin-bottom: 8px; font-size: 0.9rem; line-height: 1.4; }
 .compare-list li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 700; }
-@media (max-width: 640px) { .compare-grid { grid-template-columns: 1fr; } }
 
 .copyright-note { text-align: center; font-size: 0.8rem; color: var(--text-muted); margin: 8px 0 0; }
 
@@ -274,7 +258,7 @@ h3 { margin: 18px 0 8px; font-size: 1rem; }
 }
 
 /* Dedicated "you have a paused test" screen -- shown instead of the home/
-   dashboard page (see boot()/pauseTest() in app.js) whenever a test saved
+   home page (see boot()/pauseTest() in app.js) whenever a test saved
    via the Pause button, or picked up automatically after an accidental
    refresh, is still waiting to be resumed or discarded. */
 .paused-test-card {
@@ -434,12 +418,18 @@ input[type="text"], input[type="email"], textarea {
 table { width: 100%; border-collapse: collapse; margin-top: 10px; }
 th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
 th { color: var(--text-muted); font-weight: 600; }
+/* The past-attempts table has five columns; keep it inside the card on a phone,
+   scrolling sideways on the very smallest screens. */
+.table-scroll { overflow-x: auto; }
+@media (max-width: 640px) {
+  #historyTable th, #historyTable td { padding: 7px 3px; font-size: 0.8rem; }
+}
 
 .badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; }
 .badge.pass { background: #dff6dd; color: var(--green); }
 .badge.fail { background: #fde7e9; color: #b3262a; }
 
-/* 12-test grids (Choose Test page + Dashboard) */
+/* 12-test grids (practice page) */
 .test-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));

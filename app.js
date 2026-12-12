@@ -45,8 +45,7 @@ function logTestStart(mode, param) {
 }
 
 // Fires once per fresh page load when a guest lands on the home view — not on every
-// in-app navigation back to it (e.g. clicking the header logo, logging out). Signed-in
-// users skip straight to their dashboard on load and are never counted here.
+// in-app navigation back to it (e.g. clicking the header logo).
 function logHomePageVisit() {
   if (!TEST_START_LOG_URL || TEST_START_LOG_URL.startsWith("PASTE_")) return;
   try {
@@ -57,7 +56,7 @@ function logHomePageVisit() {
   }
 }
 
-// Official PL-900 exam skill weights, shown next to each topic on the dashboard
+// Official PL-900 exam skill weights, shown next to each topic on the practice page
 const EXAM_WEIGHTS = {
   "Describe the business value of Microsoft Power Platform": "5–10%",
   "Manage the Microsoft Power Platform environment": "20–25%",
@@ -66,29 +65,49 @@ const EXAM_WEIGHTS = {
   "Describe features and capabilities of agents in Microsoft Copilot Studio": "20–25%",
 };
 
-// ---------- Data layer (localStorage today, Firestore later) ----------
+// ---------- Data layer: score history, kept only in this browser ----------
+const HISTORY_KEY = "pl900_history";
 const DB = {
-  getUser() {
-    const raw = localStorage.getItem("pl900_user");
-    return raw ? JSON.parse(raw) : null;
+  getHistory() {
+    try {
+      const list = JSON.parse(localStorage.getItem(HISTORY_KEY) || "[]");
+      return Array.isArray(list) ? list : [];
+    } catch (err) {
+      return [];
+    }
   },
-  setUser(user) {
-    localStorage.setItem("pl900_user", JSON.stringify(user));
+  saveAttempt(attempt) {
+    try {
+      localStorage.setItem(HISTORY_KEY, JSON.stringify([attempt, ...this.getHistory()]));
+    } catch (err) {
+      // Storage full or blocked -- the score still shows, it just isn't kept.
+    }
   },
-  clearUser() {
-    localStorage.removeItem("pl900_user");
+  clearHistory() {
+    try {
+      localStorage.removeItem(HISTORY_KEY);
+    } catch (err) {}
   },
-  historyKey(email) {
-    return `pl900_history_${email.toLowerCase()}`;
-  },
-  getHistory(email) {
-    const raw = localStorage.getItem(this.historyKey(email));
-    return raw ? JSON.parse(raw) : [];
-  },
-  saveAttempt(email, attempt) {
-    const history = this.getHistory(email);
-    history.unshift(attempt);
-    localStorage.setItem(this.historyKey(email), JSON.stringify(history));
+  // The site used to ask for a name and email and keep one history per email.
+  // Merge those into the single list, then delete the old entries (the stored
+  // name and email included). Old entries go only after the merged list is saved.
+  migrateSignInData() {
+    try {
+      const oldKeys = Object.keys(localStorage).filter((k) => k.startsWith("pl900_history_"));
+      if (oldKeys.length) {
+        const merged = this.getHistory();
+        oldKeys.forEach((k) => {
+          try {
+            const list = JSON.parse(localStorage.getItem(k));
+            if (Array.isArray(list)) merged.push(...list);
+          } catch (err) {}
+        });
+        merged.sort((a, b) => b.date - a.date);
+        localStorage.setItem(HISTORY_KEY, JSON.stringify(merged));
+        oldKeys.forEach((k) => localStorage.removeItem(k));
+      }
+      localStorage.removeItem("pl900_user");
+    } catch (err) {}
   },
 };
 
@@ -161,17 +180,14 @@ function closeOpenPopups() {
 
 // Shows a view the browser's Back/Forward landed on. Views that only make
 // sense right after doing something (a running test, results, the paused
-// screen, the dashboard when signed out) fall back to the normal start page.
+// screen) fall back to the home page.
 function showViewFromHistory(viewId) {
-  const user = DB.getUser();
   let v = viewId && document.getElementById(viewId) ? viewId : null;
   if (v === "view-test") v = null;
   else if (v === "view-results" && !resultsReady) v = null;
   else if (v === "view-paused-test" && !loadPausedSession()) v = null;
-  else if (v === "view-dashboard" && !user) v = null;
-  if (!v) v = user ? "view-dashboard" : "view-home";
-  if (v === "view-dashboard") renderDashboard();
-  if (v === "view-choose-test") renderTestGrid("chooseTestGrid");
+  if (!v) v = "view-home";
+  if (v === "view-choose-test") renderPracticePage();
   if (v === "view-paused-test") {
     const saved = loadPausedSession();
     document.getElementById("pausedTestName").textContent = saved.testName || saved.mode;
@@ -232,12 +248,6 @@ function showConfirm(message) {
     overlay.addEventListener("click", onOverlayClick);
     document.addEventListener("keydown", onKeydown);
   });
-}
-
-function setUserChip() {
-  const user = DB.getUser();
-  const chip = document.getElementById("userChip");
-  chip.textContent = user ? `${user.name} · ${user.email}` : "";
 }
 
 function stripHtml(html) {
@@ -1071,17 +1081,13 @@ async function boot() {
     ALL_QUESTIONS = [];
   }
 
-  const user = DB.getUser();
-  if (user) setUserChip();
+  DB.migrateSignInData();
   const pausedSession = loadPausedSession();
   if (pausedSession) {
     // A test was left paused (or an accidental refresh caught it mid-test) --
     // that decision (resume or discard) takes priority over the normal
-    // home/dashboard landing page.
+    // home page.
     showPausedTestScreen(pausedSession);
-  } else if (user) {
-    renderDashboard();
-    show("view-dashboard");
   } else {
     show("view-home");
     logHomePageVisit();
@@ -1094,8 +1100,7 @@ async function boot() {
     if (session && document.getElementById("view-test").classList.contains("active")) {
       goHomeFromTest();
     } else {
-      show(DB.getUser() ? "view-dashboard" : "view-home");
-      if (DB.getUser()) renderDashboard();
+      show("view-home");
     }
   };
   document.getElementById("appHomeLink").addEventListener("click", goHome);
@@ -1117,27 +1122,19 @@ async function boot() {
   document.getElementById("privacyGoHomeBtn").addEventListener("click", goHome);
   document.getElementById("cookiesGoHomeBtn").addEventListener("click", goHome);
 
-  document.getElementById("welcomeForm").addEventListener("submit", onWelcomeSubmit);
-  document.getElementById("logoutBtn").addEventListener("click", () => {
-    DB.clearUser();
-    setUserChip();
-    show("view-home");
-  });
-
-  // Home page -> Choose Test page (no sign-in required to start any test)
-  const goToChooseTest = () => {
-    renderTestGrid("chooseTestGrid");
-    show("view-choose-test");
-  };
+  // Home page -> practice page
+  const goToChooseTest = () => showPracticePage();
   document.getElementById("homeReadyBtn").addEventListener("click", goToChooseTest);
-  document.getElementById("homeGoToLoginBtn").addEventListener("click", () => show("view-welcome"));
-  // Same two buttons repeated at the bottom of the home page (after the
+  // Same button repeated at the bottom of the home page (after the
   // screenshots, above the copyright note) so a visitor who scrolls all the
   // way down doesn't have to scroll back up to start.
   document.getElementById("homeReadyBtnBottom").addEventListener("click", goToChooseTest);
-  document.getElementById("homeGoToLoginBtnBottom").addEventListener("click", () => show("view-welcome"));
   document.getElementById("chooseTestGoHomeBtn").addEventListener("click", () => show("view-home"));
-  document.getElementById("chooseTestLoginBtn").addEventListener("click", () => show("view-welcome"));
+  document.getElementById("clearHistoryBtn").addEventListener("click", async () => {
+    if (!(await showConfirm("Delete all your past attempts from this browser? This cannot be undone."))) return;
+    DB.clearHistory();
+    renderPracticePage();
+  });
 
   document.getElementById("submitTestBtn").addEventListener("click", onSubmitTest);
   document.getElementById("prevQBtn").addEventListener("click", () => gotoQuestion(session.index - 1));
@@ -1180,12 +1177,7 @@ async function boot() {
   document.getElementById("testPauseBtn").addEventListener("click", () => pauseTest());
   document.getElementById("testCancelBtn").addEventListener("click", () => cancelTest());
   document.getElementById("backToDashBtn").addEventListener("click", () => {
-    if (DB.getUser()) {
-      renderDashboard();
-      show("view-dashboard");
-    } else {
-      show("view-home");
-    }
+    showPracticePage();
     // The results page can be scrolled well down (full question review);
     // switching views doesn't reset scroll position on its own, so without
     // this the destination view renders starting mid-page instead of at top.
@@ -1212,35 +1204,14 @@ async function goHomeFromTest() {
   if (!(await showConfirm("Leave this test? Your progress on this attempt will be lost."))) return;
   clearInterval(session && session.timerHandle);
   clearPausedSession();
-  show(DB.getUser() ? "view-dashboard" : "view-home");
-  if (DB.getUser()) renderDashboard();
+  show("view-home");
 }
 
 async function cancelTest() {
   if (!(await showConfirm("Cancel this test? Your progress on this attempt will be lost."))) return;
   clearInterval(session && session.timerHandle);
   clearPausedSession();
-  if (DB.getUser()) {
-    renderDashboard();
-    show("view-dashboard");
-  } else {
-    show("view-home");
-  }
-}
-
-// ---------- Welcome / guest login ----------
-function onWelcomeSubmit(e) {
-  e.preventDefault();
-  const name = document.getElementById("nameInput").value.trim();
-  const email = document.getElementById("emailInput").value.trim();
-  if (!name || !/^\S+@\S+\.\S+$/.test(email)) {
-    alert("Please enter your name and a valid email address.");
-    return;
-  }
-  DB.setUser({ name, email });
-  setUserChip();
-  renderDashboard();
-  show("view-dashboard");
+  showPracticePage();
 }
 
 // ---------- Contact form (delivered via FormSubmit.co — free, no backend needed) ----------
@@ -1343,13 +1314,12 @@ async function onReportSubmit() {
   }
 }
 
-// ---------- Dashboard ----------
+// ---------- Practice page ----------
 function getSections() {
   return [...new Set(ALL_QUESTIONS.map((q) => q.section))];
 }
 
-// Renders the 12 test-set buttons (shared by the no-login Choose Test page and the
-// signed-in Dashboard) into the given container element id.
+// Renders the 12 test-set buttons into the given container element id.
 function renderTestGrid(containerId) {
   const grid = document.getElementById(containerId);
   if (!grid) return;
@@ -1393,11 +1363,13 @@ function openModeModal(n) {
   choices[0].focus();
 }
 
-function renderDashboard() {
-  const user = DB.getUser();
-  document.getElementById("dashGreeting").textContent = `Welcome back, ${user.name}!`;
+function showPracticePage() {
+  renderPracticePage();
+  show("view-choose-test");
+}
 
-  renderTestGrid("dashTestGrid");
+function renderPracticePage() {
+  renderTestGrid("chooseTestGrid");
 
   // Section buttons — topic practice always uses immediate (practice-test) feedback
   const sections = getSections();
@@ -1420,7 +1392,8 @@ function renderDashboard() {
   });
 
   // History table
-  const history = DB.getHistory(user.email);
+  const history = DB.getHistory();
+  document.getElementById("clearHistoryBtn").style.display = history.length ? "" : "none";
   const tbody = document.getElementById("historyBody");
   tbody.innerHTML = "";
   if (history.length === 0) {
@@ -1631,26 +1604,13 @@ function loadPausedSession() {
   }
 }
 
-// Shown instead of the home/dashboard page whenever a saved session exists
+// Shown instead of the home page whenever a saved session exists
 // (at boot, and right after Pause is clicked) -- a dedicated screen rather
 // than a banner mixed into a busy home page, so resuming/discarding is the
 // one decision on screen instead of competing with everything else there.
 function showPausedTestScreen(saved) {
   document.getElementById("pausedTestName").textContent = saved.testName || saved.mode;
   show("view-paused-test");
-}
-
-// The normal landing view for the current sign-in state -- used after
-// Start Over, and by boot() when there's no paused test waiting. Doesn't
-// call logHomePageVisit() itself; that's only for an actual fresh page load
-// (boot()'s own else-branch), not every in-app navigation back to home.
-function showLandingView() {
-  if (DB.getUser()) {
-    renderDashboard();
-    show("view-dashboard");
-  } else {
-    show("view-home");
-  }
 }
 
 // Stops the timer, saves a final snapshot, and leaves the test without
@@ -1673,7 +1633,7 @@ function resumePausedTest() {
     // can't safely reconstruct the exact same test, so bail out cleanly
     // instead of resuming with holes in the question list.
     clearPausedSession();
-    showLandingView();
+    showPracticePage();
     alert("Sorry, this paused test can no longer be resumed. Please start a new test.");
     return;
   }
@@ -1706,7 +1666,7 @@ function resumePausedTest() {
 
 function startOverPausedTest() {
   clearPausedSession();
-  showLandingView();
+  showPracticePage();
 }
 
 function updateTimerDisplay() {
@@ -1781,6 +1741,9 @@ function updateNavGrid() {
   const grid = document.getElementById("navGrid");
   [...grid.children].forEach((btn, i) => {
     const q = session.questions[i];
+    // The grid can still hold the previous, longer test's cells (renderNavGrid
+    // rebuilds it right after the sidebar) -- there is no question for those.
+    if (!q) return;
     const given = session.answers[q.id];
     const answered = given && given.length > 0;
     btn.className = "";
@@ -2036,10 +1999,7 @@ function finishTest() {
     })),
   };
 
-  const user = DB.getUser();
-  if (user) {
-    DB.saveAttempt(user.email, attempt);
-  } // else: guest session (started from the home page with no sign-in) — score still shows, just isn't saved
+  DB.saveAttempt(attempt);
 
   renderResults(reviewItems, attempt);
   resultsReady = true;
@@ -2054,10 +2014,6 @@ function renderResults(reviewItems, attempt) {
   const badge = document.getElementById("passBadge");
   badge.textContent = pct >= PASS_PERCENT ? "Pass" : "Below passing (70%)";
   badge.className = "badge " + (pct >= PASS_PERCENT ? "pass" : "fail");
-
-  document.getElementById("backToDashBtn").textContent = DB.getUser()
-    ? "Back to dashboard"
-    : "Done - Move to Next Test";
 
   // Section breakdown
   const bySection = {};
