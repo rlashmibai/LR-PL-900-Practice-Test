@@ -866,20 +866,6 @@ figure.learn-pic figcaption { font-size: 0.8rem; color: var(--text-muted); }
   .info-table.multi td + td { border-left: 0; }
   .info-table.multi td::before { content: attr(data-label) ": "; font-weight: 700; }
 }
-/* Exam-tip tables: every column header has its own colour (white text). */
-.info-table.varied thead th { color: #fff; background: #1f5fa8; vertical-align: middle; }
-.info-table.varied thead th:nth-child(2) { background: #1e7a46; }
-.info-table.varied thead th:nth-child(3) { background: #6b3fa0; }
-.info-table.varied thead th:nth-child(4) { background: #a34a0a; }
-.info-table.varied tbody th { background: #eef4fb; }
-@media (max-width: 600px) {
-  /* The headers are hidden on a phone, so the colours move to the row title and labels. */
-  .info-table.varied.multi tbody th { background: #1f5fa8; color: #fff; }
-  .info-table.varied.multi td:nth-of-type(1)::before { color: #1e7a46; }
-  .info-table.varied.multi td:nth-of-type(2)::before { color: #6b3fa0; }
-  .info-table.varied.multi td:nth-of-type(3)::before { color: #a34a0a; }
-}
-
 /* Mode chooser pop-up (Practice Mode / Timed Mode) */
 #modeModalOverlay .modal-card { max-width: 560px; }
 #modeModalOverlay h3 { margin: 0 0 4px; font-size: 1.15rem; }
