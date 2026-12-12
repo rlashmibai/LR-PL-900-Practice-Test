@@ -17,5 +17,5 @@ NEW UPDATES.docx
 # during content conversion — belongs in the PL300 repo, never this one.
 PL300/
 
-# Claude Code session working data (scratch scripts, dumps) — not project content
+# Local session working data (scratch scripts, dumps) — not project content
 _claude-working-data/

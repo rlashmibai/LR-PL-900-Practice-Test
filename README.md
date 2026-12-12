@@ -32,16 +32,6 @@ That is why I created this practice test.
 
 I wanted a simple, practical place where learners could test themselves, revisit topics they found difficult, and build confidence before sitting for the actual exam.
 
-## How I Built It
-
-I wanted to turn the idea into a working application of my own.
-
-I created the practice questions, explanations, test structure, and overall learning experience. I then used GitHub and Claude Code to build and develop the application.
-
-Claude Code helped with the development and implementation, while I shaped the requirements, content, functionality, and user experience.
-
-For me, this project became both a PL-900 preparation tool and an opportunity to explore how AI-assisted development can help turn an idea into a practical learning application.
-
 ## About the Creator
 
 Lashmi Bai Ravindrapandian is a Strategic PMO and Digital Transformation Leader with 14+ years of experience helping organizations deliver large transformation programs.

@@ -13,13 +13,13 @@ const TEST_SET_MINUTES = 60; // Timed Tests duration; Practice mode uses a count
 // view. Never blocks or delays the page/test if the request fails or is offline.
 const TEST_START_LOG_URL = "https://script.google.com/macros/s/AKfycbw9mgiX8xqx6j_1HCg4YuWZGMMkG3cNkkVG9Jlz0D4TZeQzyowrP2XyjayYm50Dxrod/exec";
 
-// Lets the site owner tell their own testing and Claude Code's dev-server testing apart
+// Lets the site owner tell their own testing and dev-server testing apart
 // from real visitors in the log sheet — never sends an IP or any identifying data for
 // anyone. Real visitors get no "source" field at all (this returns undefined, and
 // JSON.stringify drops undefined-valued keys entirely).
 function beaconSource() {
   const isDevHost = location.hostname === "localhost" || location.hostname === "127.0.0.1";
-  if (isDevHost) return "claude-dev";
+  if (isDevHost) return "dev";
   if (localStorage.getItem("lr_owner_mode") === "1") return "owner";
   return undefined;
 }
