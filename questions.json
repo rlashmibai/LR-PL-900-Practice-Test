@@ -1903,7 +1903,8 @@
   "text": "A city council wants residents to look up and update their own records on a website.<br><br>Complete the sentence: Power Pages lets external users interact with ________________ data through a website interface.",
   "clue": "Think about the main data source behind Power Pages, given that Power Pages sites are typically opened up to external users.",
   "correct": [
-   "Dataverse"
+   "Dataverse",
+   "Microsoft Dataverse"
   ],
   "explanation": "Power Pages expose Dataverse data securely to external users without each user needing an individual license; the organization buys Power Pages capacity for authenticated and anonymous users. Keep in Mind - Knowing about the relationship between power pages and Dataverse is very important. Q​: Do Power Pages require licenses for external users to access Dataverse data? A​: No, Power Pages (formerly Power Apps portals) allow external users to access Dataverse data securely without each of them needing an individual license, although the organization must buy Power Pages capacity (subscription or pay-as-you-go). Q​: How is data security maintained in Power Pages for external access? A​: Power Pages use role-based access control, web roles, and table permissions to ensure secure and granular access to Dataverse data. Q​: Who qualifies as an external user in Power Pages? A​: External users are individuals outside the organization who access the portal anonymously or through authenticated identities like Microsoft Entra External ID, Microsoft accounts, or other identity providers. Q​: Can internal users access Power Pages without a license? A​: No, internal users (those within the tenant) typically require appropriate Microsoft licenses to access Power Pages. Q​: What is the main benefit of exposing Dataverse data via Power Pages? A​: It enables organizations to share structured data with customers, partners, or vendors through a secure, customizable web interface without buying a separate license for each external user (Power Pages capacity charges still apply).",
   "testSet": 5
@@ -2771,13 +2772,13 @@
    {
     "id": "c",
     "text": "Design studio",
-    "explanation": "Design studio is not the ideal choice for quickly launching a customer self-service portal with minimal coding expertise. While it offers design capabilities, it may require more coding knowledge and customization than the AI-powered Copilot feature for rapid site setup."
+    "explanation": "Design studio is not the ideal choice for quickly launching a customer self-service portal with minimal coding expertise. While it is a visual low-code editor, the maker still builds and configures the pages by hand, whereas Copilot generates a starting site from a plain-language description."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "AI-powered Copilot is correct because it helps build sites quickly using natural language prompts. Developer environment is wrong because it is an environment type for individual development, not a site setup feature. Design studio is wrong because it is manual and less intuitive compared to Copilot.",
+  "explanation": "AI-powered Copilot is correct because it helps build sites quickly using natural language prompts. Developer environment is wrong because it is an environment type for individual development, not a site setup feature. Design studio is wrong because pages are built by hand there, whereas Copilot generates a starting point from a plain-language description.",
   "testSet": 5
  },
  {
@@ -4443,7 +4444,7 @@
   "id": "q140",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "A team lead shares a Power Apps app with a colleague who must be able to use the app but must not be able to change it.<br><br>In Power Apps, if a team member needs to view and use an app but must not be able to change it, which permission level should you give them?",
+  "text": "A team lead shares a Power Apps app with a colleague who must be able to use the app but must not be able to change it.<br><br>In a canvas app, if a team member needs to view and use an app but must not be able to change it, which permission level should you give them?",
   "options": [
    {
     "id": "a",
@@ -4464,7 +4465,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "The correct answer is Users. Users must be explicitly assigned the 'User' permission in Power Apps; it is not automatically granted. <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/database-security\" target=\"_blank\" rel=\"noopener noreferrer\">These roles are different from those assigned at the environmental levels.</a> (Environment Admin & Environment Maker role). Let's explore the capabilities and use cases of the Owner, Co-owner, and User roles in the Power Platform:\n\nOwner: Capabilities: The owner has full control of the app itself and can use, edit, share, and delete it. App ownership does not by itself give any rights over the environment or its settings. Use Case: The maker responsible for the app. Co-owner: Capabilities: Co-owners can use, edit, and share the app, but cannot delete it or change its owner. Use Case: Colleagues who help build and maintain the app. User: Capabilities: Users with the User role can view and use the apps that are shared with them. They can interact with the app's functionality, enter data, and access information, but they cannot modify the app itself. Use Case: Employees or other stakeholders who need to use the app for specific tasks without the risk of unintended changes. Summary: Owner: Full control of the app, including deleting it. Co-owner: Can use, edit, and share the app, but cannot delete it or change its owner. User: Limited to using shared apps, interacting with functionality, and accessing information without altering the app's design.\n\nAssigning roles appropriately ensures a well-organized and secure environment within the Power Platform, allowing users to collaborate effectively while maintaining control over data and app development.   Key point: Practise scenarios distinguishing between Owner, Co-Owner, and User roles. Understanding how permissions are assigned in Power Apps will help you answer confidently.<table class=\"info-table multi\" data-pic=\"b2-image15-v2\" style=\"--c:#91307b\"><caption>Sharing a canvas app: co-owner or user</caption><thead><tr><th scope=\"col\">What the person can do</th><th scope=\"col\">Co-owner</th><th scope=\"col\">User</th></tr></thead><tbody><tr><th scope=\"row\">Use the app</th><td data-label=\"Co-owner\">Yes</td><td data-label=\"User\">Yes</td></tr><tr><th scope=\"row\">Edit the app</th><td data-label=\"Co-owner\">Yes</td><td data-label=\"User\">No</td></tr><tr><th scope=\"row\">Share the app</th><td data-label=\"Co-owner\">Yes</td><td data-label=\"User\">No</td></tr><tr><th scope=\"row\">Delete the app</th><td data-label=\"Co-owner\">No</td><td data-label=\"User\">No</td></tr><tr><th scope=\"row\">Change the owner</th><td data-label=\"Co-owner\">No</td><td data-label=\"User\">No</td></tr></tbody></table>",
+  "explanation": "The correct answer is Users. The User permission lets a person run an app that is shared with them, but not edit, share or delete it. <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/database-security\" target=\"_blank\" rel=\"noopener noreferrer\">These roles are different from those assigned at the environmental levels.</a> (Environment Admin & Environment Maker role). Let's explore the capabilities and use cases of the Owner, Co-owner, and User roles in the Power Platform:\n\nOwner: Capabilities: The owner has full control of the app itself and can use, edit, share, and delete it. App ownership does not by itself give any rights over the environment or its settings. Use Case: The maker responsible for the app. Co-owner: Capabilities: Co-owners can use, edit, and share the app, but cannot delete it or change its owner. Use Case: Colleagues who help build and maintain the app. User: Capabilities: Users with the User role can view and use the apps that are shared with them. They can interact with the app's functionality, enter data, and access information, but they cannot modify the app itself. Use Case: Employees or other stakeholders who need to use the app for specific tasks without the risk of unintended changes. Summary: Owner: Full control of the app, including deleting it. Co-owner: Can use, edit, and share the app, but cannot delete it or change its owner. User: Limited to using shared apps, interacting with functionality, and accessing information without altering the app's design.\n\nAssigning roles appropriately ensures a well-organized and secure environment within the Power Platform, allowing users to collaborate effectively while maintaining control over data and app development.   Key point: Practise scenarios distinguishing between Owner, Co-Owner, and User roles. Understanding how permissions are assigned in Power Apps will help you answer confidently.<table class=\"info-table multi\" data-pic=\"b2-image15-v2\" style=\"--c:#91307b\"><caption>Sharing a canvas app: co-owner or user</caption><thead><tr><th scope=\"col\">What the person can do</th><th scope=\"col\">Co-owner</th><th scope=\"col\">User</th></tr></thead><tbody><tr><th scope=\"row\">Use the app</th><td data-label=\"Co-owner\">Yes</td><td data-label=\"User\">Yes</td></tr><tr><th scope=\"row\">Edit the app</th><td data-label=\"Co-owner\">Yes</td><td data-label=\"User\">No</td></tr><tr><th scope=\"row\">Share the app</th><td data-label=\"Co-owner\">Yes</td><td data-label=\"User\">No</td></tr><tr><th scope=\"row\">Delete the app</th><td data-label=\"Co-owner\">No</td><td data-label=\"User\">No</td></tr><tr><th scope=\"row\">Change the owner</th><td data-label=\"Co-owner\">No</td><td data-label=\"User\">No</td></tr></tbody></table>",
   "testSet": 5
  },
  {
@@ -5990,33 +5991,33 @@
   "id": "q188",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Automate",
-  "text": "A maker builds a flow that must run a clean-up step whenever an earlier step fails.<br><br>How can you configure a Power Automate flow so that a separate part of it runs specifically when a previous step fails?",
+  "text": "A cloud flow gets a list of overdue invoices from a Dataverse table. The maker wants the manager to receive one email that shows all of the invoices as rows and columns.<br><br>Which data operation action should the maker add before the email step?",
   "options": [
    {
     "id": "a",
-    "text": "A condition can be added to check if the step before hasn't run and start the separate process",
-    "explanation": "This option is incorrect. A condition on its own does not run after a failed step. The action or branch must have its Run after setting configured to run when the previous step fails."
+    "text": "Create HTML table",
+    "explanation": "Correct. The Create HTML table action converts an array of data into an HTML table that can be included in an email body or a Teams message."
    },
    {
     "id": "b",
-    "text": "Azure Logic Apps must be used for this",
-    "explanation": "Using Azure Logic Apps is not necessary to achieve running a separate part of the flow on failure in Power Automate. Power Automate itself provides features to handle failures and execute specific actions accordingly."
+    "text": "Parse JSON",
+    "explanation": "This option is incorrect. Parse JSON reads a JSON string and makes its properties available as dynamic content for later actions. It does not lay the data out as a table."
    },
    {
     "id": "c",
-    "text": "In the flow designer, a parallel branch can be added and configured to run on failure of the previous step.",
-    "explanation": "In the flow designer of Power Automate, a parallel branch can be added and configured to run on the failure of the previous step. This allows for the creation of a separate path in the flow that is triggered specifically when a failure occurs."
+    "text": "Filter array",
+    "explanation": "This option is incorrect. Filter array returns only the items that match a condition. It changes which items you have, not how they are displayed."
    },
    {
     "id": "d",
-    "text": "A child flow can be configured to run",
-    "explanation": "This option is incorrect. A child flow does not start just because a step in the parent flow failed; the step that calls it would still need its Run after setting configured to run on failure."
+    "text": "Compose",
+    "explanation": "This option is incorrect. Compose evaluates an expression and stores the result as a named output for later actions. It does not turn a list into a table by itself."
    }
   ],
   "correct": [
-   "c"
+   "a"
   ],
-  "explanation": "In the flow designer of Power Automate, a parallel branch can be added and configured to run on the failure of the previous step. This allows for the creation of a separate path in the flow that is triggered specifically when a failure occurs.",
+  "explanation": "Correct Answer: Create HTML table.\n\nWhy Correct: Data operation actions work on data inside the flow without calling an external service. Create HTML table converts a list (an array) of records into an HTML table, which can be placed in the body of an email or a Teams message, so the manager gets all the invoices in one readable message.\n\nWhy Others Are Wrong: Parse JSON makes the properties of a JSON string available to later steps, Filter array keeps only the items that match a condition, and Compose stores the result of an expression. None of them produces a table.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-microsoft-power-automate-components/describe-actions-cloud-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe actions for cloud flows | Microsoft Learn</a>",
   "testSet": 5
  },
  {
@@ -6440,7 +6441,7 @@
    {
     "id": "a",
     "text": "Automated",
-    "explanation": "This option is incorrect. An Automated flow is typically used for background processes that run automatically based on predefined triggers or schedules. It is not suitable for a user-initiated action like clicking a button to email a proposal to a client."
+    "explanation": "This option is incorrect. An Automated flow starts automatically when an event happens in a connected service, such as a new email arriving. It is not suitable for a user-initiated action like clicking a button to email a proposal to a client."
    },
    {
     "id": "b",
@@ -9165,7 +9166,7 @@
   "id": "q286",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "As a business analyst choosing the right connector for a data-integration project, you need to pull data from an external CRM system into your Power Apps environment, and that CRM exposes a REST API.<br><br>Which type of connector should you use?",
+  "text": "As a business analyst choosing the right connector for a data-integration project, you need to pull data from an external CRM system into your Power Apps environment, and that CRM exposes a REST API but has no prebuilt connector.<br><br>Which type of connector should you use?",
   "options": [
    {
     "id": "a",
@@ -12692,7 +12693,7 @@
    "b",
    "d"
   ],
-  "explanation": "<strong>How Power Automate Works with Power Apps:</strong> Power Automate can be triggered from Power Apps in two ways.\n\n<strong>A. Using Power Automate as an Action in Power Apps:</strong> Users can trigger a Power Automate flow from a button click inside a Power App. This is done using the Power Automate function inside Power Apps. Example: A user submits a request in Power Apps, and Power Automate sends an email confirmation.\n\n<strong>B. Power Automate Triggered by Data Changes in Power Apps:</strong> A Power Automate flow can be triggered when a record is added, modified, or deleted in Power Apps. Example: When a new customer is added in Power Apps, Power Automate updates a SharePoint list.\n\n<strong>Automating Form Submissions and Approvals:</strong> * Challenge: Manually managing approval requests in emails leads to delays and inefficiencies. * Solution with Power Automate and Power Apps: Users submit a leave request via Power Apps. Power Automate sends an approval request to the manager via Outlook or Teams. Manager approves/rejects the request, and Power Automate updates the status in Power Apps. * Impact: Speeds up approval processes, reducing manual intervention.\n\nBenefits of Integrating Power Automate with Power Apps: * Reduced Manual Work: Automates repetitive tasks like approvals, notifications, and data entry. * Seamless Integration: Connects Power Apps with Dataverse, SharePoint, Outlook, SQL, and more. * Improved User Experience: Enhances Power Apps functionality by adding automated actions. * Time and Cost Savings: Minimizes errors, improves efficiency, and speeds up workflows. * Scalability: Works for small businesses and enterprise-level solutions.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-automate/add-manage-connections\" target=\"_blank\" rel=\"noopener noreferrer\">Add and manage connections in Power Automate - Power Automate | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/connectors/\" target=\"_blank\" rel=\"noopener noreferrer\">Connectors overview - Connectors | Microsoft Learn</a>",
+  "explanation": "<strong>How Power Automate Works with Power Apps:</strong> Power Automate can be triggered from Power Apps in two ways.\n\n<strong>A. Using Power Automate as an Action in Power Apps:</strong> Users can trigger a Power Automate flow from a button click inside a Power App. This is done using the Power Automate function inside Power Apps. Example: A user submits a request in Power Apps, and Power Automate sends an email confirmation.\n\n<strong>B. Power Automate Triggered by Data Changes in Dataverse:</strong> A Power Automate flow can be triggered when a row is added, modified, or deleted in the Dataverse table that an app uses. Example: When a new customer is added in Power Apps, Power Automate updates a SharePoint list.\n\n<strong>Automating Form Submissions and Approvals:</strong> * Challenge: Manually managing approval requests in emails leads to delays and inefficiencies. * Solution with Power Automate and Power Apps: Users submit a leave request via Power Apps. Power Automate sends an approval request to the manager via Outlook or Teams. Manager approves/rejects the request, and Power Automate updates the status in Power Apps. * Impact: Speeds up approval processes, reducing manual intervention.\n\nBenefits of Integrating Power Automate with Power Apps: * Reduced Manual Work: Automates repetitive tasks like approvals, notifications, and data entry. * Seamless Integration: Connects Power Apps with Dataverse, SharePoint, Outlook, SQL, and more. * Improved User Experience: Enhances Power Apps functionality by adding automated actions. * Time and Cost Savings: Minimizes errors, improves efficiency, and speeds up workflows. * Scalability: Works for small businesses and enterprise-level solutions.\n\nReferences: <a href=\"https://learn.microsoft.com/en-us/power-automate/add-manage-connections\" target=\"_blank\" rel=\"noopener noreferrer\">Add and manage connections in Power Automate - Power Automate | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/connectors/\" target=\"_blank\" rel=\"noopener noreferrer\">Connectors overview - Connectors | Microsoft Learn</a>",
   "testSet": 5
  },
  {
@@ -14170,8 +14171,8 @@
    },
    {
     "id": "c",
-    "text": "c) Power BI datasets",
-    "explanation": "Power BI datasets are primarily used for data visualization and analytics, not for storing and managing structured patient records. While Power BI can be integrated with other Power Platform tools, it may not be the most suitable solution for managing patient records."
+    "text": "c) Power BI semantic models",
+    "explanation": "Power BI semantic models are primarily used for data visualization and analytics, not for storing and managing structured patient records. While Power BI can be integrated with other Power Platform tools, it may not be the most suitable solution for managing patient records."
    },
    {
     "id": "d",
@@ -14897,7 +14898,7 @@
    {
     "id": "b",
     "text": "Data Loss Prevention Policies",
-    "explanation": "Data Loss Prevention Policies in Power Automate are used to prevent sensitive information from being shared or leaked outside of the organization. By configuring a Data Loss Prevention Policy, you can restrict the use of connectors, including email connectors, and stop a flow from using them together with the Dataverse connector."
+    "explanation": "Data Loss Prevention Policies in Power Platform control which connectors can be used together in the same app or flow. By configuring a Data Loss Prevention Policy, you can restrict the use of connectors, including email connectors, and stop a flow from using them together with the Dataverse connector."
    },
    {
     "id": "c",
@@ -15522,7 +15523,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "Low-Code API Integration HTTP actions empower low-code developers to connect with external APIs without writing full-fledged code, bridging gaps where connectors don't exist. In Power Automate, HTTP actions allow flows to send and receive data directly to and from web services via APIs. This makes them a powerful way to interact with external systems beyond built-in connectors, perfect for scenarios where a custom connector isn’t needed or hasn’t been built yet. In simple words, Simple Example in Power Automate Suppose you want to show the current weather in Bengaluru in Teams. You add an HTTP action in your flow that calls the OpenWeather API endpoint: Code GET https://api.openweathermap.org/data/2.5/weather?q=Bengaluru&appid=YOUR_API_KEY The API responds with JSON data like temperature, humidity, and conditions. Your flow parses the response and posts: “Today in Bengaluru: Sunny, 28°C.” Why others are wrong: Power Automate for desktop automates tasks on a computer through the user interface; it is not what a cloud flow uses to send this request. The recorder in Power Automate for desktop supports desktop and web automation, and records user interface actions rather than calling the API. References: <a href=\"https://learn.microsoft.com/en-us/power-automate/desktop-flows/recording-flow\" target=\"_blank\" rel=\"noopener noreferrer\">Record desktop flows - Power Automate | Microsoft Learn</a>",
+  "explanation": "Low-Code API Integration HTTP actions empower low-code developers to connect with external APIs without writing full-fledged code, bridging gaps where connectors don't exist. In Power Automate, HTTP actions allow flows to send and receive data directly to and from web services via APIs. This makes them a powerful way to interact with external systems beyond built-in connectors, perfect for scenarios where a custom connector isn’t needed or hasn’t been built yet. In simple words, Simple Example in Power Automate Suppose you want to show the current weather in Bengaluru in Teams. You add an HTTP action in your flow that calls the OpenWeather API endpoint: Code GET https://api.openweathermap.org/data/2.5/weather?q=Bengaluru&appid=YOUR_API_KEY The API responds with JSON data like temperature, humidity, and conditions. Your flow parses the response and posts: “Today in Bengaluru: Sunny, 28°C.” Why others are wrong: Power Automate for desktop automates tasks on a computer through the user interface; it is not what a cloud flow uses to send this request. The recorder in Power Automate for desktop supports desktop and web automation, and records user interface actions rather than calling the API. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-microsoft-power-automate-components/describe-actions-cloud-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe actions for cloud flows - Training | Microsoft Learn</a>",
   "testSet": 5
  },
  {
@@ -15942,13 +15943,13 @@
    {
     "id": "d",
     "text": "App checker",
-    "explanation": "App checker is a tool provided by Microsoft that helps developers verify the accessibility compliance of their canvas apps. It scans the app for potential accessibility issues and provides recommendations for improving accessibility for users with disabilities. Key point: Understand how App checker in Power Apps and Flow Checker in Power Automate work.\n\nReference: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/accessibility-checker?utm_source=copilot.com\" target=\"_blank\" rel=\"noopener noreferrer\">Review a canvas app for accessibility in Power Apps - Power Apps | Microsoft Learn</a>"
+    "explanation": "App checker is a tool provided by Microsoft that helps developers verify the accessibility compliance of their canvas apps. It scans the app for potential accessibility issues and provides recommendations for improving accessibility for users with disabilities. Key point: Understand how App checker in Power Apps and Flow Checker in Power Automate work.\n\nReference: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/accessibility-checker\" target=\"_blank\" rel=\"noopener noreferrer\">Review a canvas app for accessibility in Power Apps - Power Apps | Microsoft Learn</a>"
    }
   ],
   "correct": [
    "d"
   ],
-  "explanation": "App checker is a built-in tool in Power Apps that helps you identify formula errors, accessibility concerns and potential performance issues, and gives actionable recommendations. It specifically flags accessibility violations (like missing labels or color contrast issues), which is essential for making your canvas app compliant with accessibility standards. Why others are wrong? Service Trust Portal = Provides info about Microsoft's security and compliance practices, not app-level accessibility checks. Compliance Manager = Helps manage organization-wide compliance (e.g., GDPR, ISO), not Power Apps-specific issues. Microsoft Trust Center = Offers transparency into Microsoft’s overall privacy and security practices, not app validation. 10 Key Points on App Checker (Power Apps): Built-in Tool for Canvas AppsApp Checker is integrated directly into Power Apps Studio, allowing real-time feedback as you build your canvas app. Key Capabilities of App Checker Identifies formula errors, accessibility concerns and potential performance issues, and provides actionable recommendations. Helps Ensure Accessibility ComplianceApp Checker flags items like missing screen reader labels, poor color contrast etc. Provides Fix SuggestionsFor many issues, App Checker doesn’t just flag the problem,  it suggests how to fix it directly. Real-Time Issue DetectionAs you make changes to your app, App Checker updates in real time, so you can catch issues early in the development cycle. Prioritizes Issues by SeverityIt shows critical errors, warnings, and informational messages so developers can prioritize what needs fixing. Improves App PerformanceFlags inefficient formulas or nested controls that could slow down the app, guiding you toward better practices. Improves App Quality and MaintainabilityBy catching formula and logic issues, it helps prevent bugs that could affect users after deployment. Supports Deep Linking to IssuesClicking on an issue in App Checker takes you directly to the affected control or formula saving time. Essential for Publishing Production-Grade AppsUsing App Checker before publishing ensures your app meets Microsoft's standards for reliability, accessibility, and usability. References <a href=\"https://learn.microsoft.com/en-us/power-apps/guidance/coding-guidelines/monitoring-testing\" target=\"_blank\" rel=\"noopener noreferrer\">Testing and monitoring - Power Apps | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/accessible-apps\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/accessible-apps</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/accessibility-checker\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/accessibility-checker</a> Key point: Understand how App checker in Power Apps and Flow Checker in Power Automate work.<img src=\"images/b6-image17.png\" alt=\"Reference diagram\"><img src=\"images/b6-image18.png\" alt=\"Reference diagram\">",
+  "explanation": "App checker is a built-in tool in Power Apps that helps you identify formula errors, accessibility concerns and potential performance issues, and gives actionable recommendations. It specifically flags accessibility violations (like missing labels or color contrast issues), which is essential for making your canvas app compliant with accessibility standards. Why others are wrong? Service Trust Portal = Provides info about Microsoft's security and compliance practices, not app-level accessibility checks. Compliance Manager = Helps manage organization-wide compliance (e.g., GDPR, ISO), not Power Apps-specific issues. Microsoft Trust Center = Offers transparency into Microsoft’s overall privacy and security practices, not app validation. 10 Key Points on App Checker (Power Apps): Built-in Tool for Canvas AppsApp Checker is integrated directly into Power Apps Studio, allowing real-time feedback as you build your canvas app. Key Capabilities of App Checker Identifies formula errors, accessibility concerns and potential performance issues, and provides actionable recommendations. Helps Ensure Accessibility ComplianceApp Checker flags items like missing screen reader labels, poor color contrast etc. Provides Fix SuggestionsFor many issues, App Checker doesn’t just flag the problem,  it suggests how to fix it directly. Real-Time Issue DetectionAs you make changes to your app, App Checker updates in real time, so you can catch issues early in the development cycle. Prioritizes Issues by SeverityIt classifies each issue as an error, a warning, or a tip so developers can prioritize what needs fixing. Improves App PerformanceFlags inefficient formulas or nested controls that could slow down the app, guiding you toward better practices. Improves App Quality and MaintainabilityBy catching formula and logic issues, it helps prevent bugs that could affect users after deployment. Supports Deep Linking to IssuesClicking on an issue in App Checker takes you directly to the affected control or formula saving time. Essential for Publishing Production-Grade AppsUsing App Checker before publishing helps you find and fix issues before users see them. References <a href=\"https://learn.microsoft.com/en-us/power-apps/guidance/coding-guidelines/monitoring-testing\" target=\"_blank\" rel=\"noopener noreferrer\">Testing and monitoring - Power Apps | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/accessible-apps\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/accessible-apps</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/accessibility-checker\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/accessibility-checker</a> Key point: Understand how App checker in Power Apps and Flow Checker in Power Automate work.<img src=\"images/b6-image17.png\" alt=\"Reference diagram\"><img src=\"images/b6-image18.png\" alt=\"Reference diagram\">",
   "testSet": 5
  },
  {
@@ -17668,7 +17669,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Power Platform's core value proposition is speed and accessibility: business users or citizen developers can build and iterate on a solution in days or weeks instead of the months a traditional development cycle might take, because so much of the underlying plumbing (data storage, security, UI controls, connectors) is already provided. The other options describe scenarios calling for more specialized, code-first approaches, a fully custom rendering engine, offline-first architecture, or large-scale custom ML on unstructured data, where a low-code approach is not the natural fit.",
+  "explanation": "Power Platform's core value proposition is speed and accessibility: business users or citizen developers can build and iterate on a solution in days or weeks instead of the months a traditional development cycle might take, because so much of the underlying plumbing (data storage, security, UI controls, connectors) is already provided. The other options describe scenarios calling for more specialized, code-first approaches, a fully custom rendering engine, an app that must have no cloud dependency at all, or large-scale custom ML on unstructured data, where a low-code approach is not the natural fit.",
   "testSet": 5
  },
  {
