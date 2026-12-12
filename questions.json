@@ -2024,7 +2024,7 @@
    {
     "id": "b",
     "text": "Model business data",
-    "explanation": "Modeling business data is an essential design stage for model-driven apps as it involves defining the entities, attributes, and relationships that represent the business processes and data within the application. This stage helps in creating a structured and organized data model for the app."
+    "explanation": "Modeling business data is an essential design stage for model-driven apps as it involves defining the tables, columns, and relationships that represent the business processes and data within the application. This stage helps in creating a structured and organized data model for the app."
    },
    {
     "id": "c",
@@ -2048,7 +2048,7 @@
    "d",
    "e"
   ],
-  "explanation": "The design stages for model-driven apps, per Microsoft's own documentation, are: Model business data, Define business processes, Compose the app, Configure security roles, and Share the app.\n\nModel Business Data - define the entities/tables, columns, and relationships that represent the business data.\n\nDefine Business Processes - map out the workflows, automation, and logic that drive the business processes.\n\nCompose the App - create the user interface, navigation, and overall layout.\n\nConfigure Security Roles - control who can access the app and its data.\n\n\"Selecting connectors\" is not one of these stages - connectors are used to integrate external data sources and services, but that's not itself a named design stage.\n\nReference: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/app-building-steps\" target=\"_blank\" rel=\"noopener noreferrer\">Steps to building a model-driven app - Power Apps | Microsoft Learn</a><table class=\"info-table\" data-pic=\"image22\" style=\"--c:#6f13ae\"><caption>Stages of building a model-driven app</caption><thead><tr><th scope=\"col\">Stage</th><th scope=\"col\">Purpose</th></tr></thead><tbody><tr><th scope=\"row\">Model business data</th><td>Structure the data so it solves the business problem</td></tr><tr><th scope=\"row\">Define business processes</th><td>Help users update records and finish work accurately</td></tr><tr><th scope=\"row\">Compose the app</th><td>Create the app and choose the tables and parts it uses</td></tr><tr><th scope=\"row\">Configure security roles</th><td>Limit users to the data their role needs</td></tr><tr><th scope=\"row\">Share the app</th><td>Give users access to it</td></tr><tr><th scope=\"row\">Selecting connectors</th><td>Not one of the design stages</td></tr></tbody></table>",
+  "explanation": "The design stages for model-driven apps, per Microsoft's own documentation, are: Model business data, Define business processes, Compose the app, Configure security roles, and Share the app.\n\nModel Business Data - define the tables, columns, and relationships that represent the business data.\n\nDefine Business Processes - map out the workflows, automation, and logic that drive the business processes.\n\nCompose the App - create the user interface, navigation, and overall layout.\n\nConfigure Security Roles - control who can access the app and its data.\n\n\"Selecting connectors\" is not one of these stages - connectors are used to integrate external data sources and services, but that's not itself a named design stage.\n\nReference: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/app-building-steps\" target=\"_blank\" rel=\"noopener noreferrer\">Steps to building a model-driven app - Power Apps | Microsoft Learn</a><table class=\"info-table\" data-pic=\"image22\" style=\"--c:#6f13ae\"><caption>Stages of building a model-driven app</caption><thead><tr><th scope=\"col\">Stage</th><th scope=\"col\">Purpose</th></tr></thead><tbody><tr><th scope=\"row\">Model business data</th><td>Structure the data so it solves the business problem</td></tr><tr><th scope=\"row\">Define business processes</th><td>Help users update records and finish work accurately</td></tr><tr><th scope=\"row\">Compose the app</th><td>Create the app and choose the tables and parts it uses</td></tr><tr><th scope=\"row\">Configure security roles</th><td>Limit users to the data their role needs</td></tr><tr><th scope=\"row\">Share the app</th><td>Give users access to it</td></tr><tr><th scope=\"row\">Selecting connectors</th><td>Not one of the design stages</td></tr></tbody></table>",
   "testSet": 10
  },
  {
@@ -3637,7 +3637,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "<strong>Connectors in Power Platform</strong>\n\nConnectors are software components that allow Power Apps, Power Automate, and Power BI to connect to external data sources and services. They act as a bridge between Power Platform applications or workflows and external systems, enabling secure and efficient data exchange. Connectors are essential when building apps and automations that need to integrate with multiple systems.\n\n<strong>Types of Connectors:</strong>\n\n1​. Standard Connectors: Standard connectors are prebuilt integrations available with Power Platform. Examples include: * Microsoft 365 * SharePoint * SQL Server\n\n2​. Premium Connectors: Premium connectors provide advanced integrations that may require additional licensing. They are used when connecting to services that are not included with standard connector capabilities.\n\n3​. Custom Connectors: Custom connectors allow users to create their own connections to APIs that are not covered by built-in connectors. They are useful when an organization needs to connect Power Platform to a specific external service or API.\n\n<strong>Key Capabilities:</strong>\n\nMicrosoft 365 Connectors: Microsoft 365 connectors enable integration with services such as: * Outlook * Excel * SharePoint * Other Microsoft services\n\nPower Automate and CSV Files: Power Automate can use connectors to support CSV file processing, allowing data to be imported and exported.\n\n<strong>Use Cases of Connectors:</strong>\n\nExample 1 - Slack Notification: Create a Power Automate flow that sends a notification to a Slack channel when a new record is created in Dataverse.\n\nExample 2 - Outlook to To Do: Create a new task in a to-do list when an Outlook email arrives with a specific subject line.\n\nExample 3 - Dataverse to SharePoint: Automatically export data from Dataverse to a SharePoint list on a daily basis.\n\nKey points: * Standard - Prebuilt integrations * Premium - Advanced integrations that may require additional licensing * Custom - Connect to APIs not covered by built-in connectors\n\n<strong>Easy Memory Trick:</strong> * Standard - Built-in * Premium - Advanced * Custom - Your own API connection. Connector = Bridge between Power Platform and external services.\n\nReference Links: <a href=\"https://learn.microsoft.com/en-us/connectors/connectors\" target=\"_blank\" rel=\"noopener noreferrer\">Power Platform connectors overview | Microsoft Learn</a>",
+  "explanation": "<strong>Connectors in Power Platform</strong>\n\nConnectors are software components that allow Power Apps, Power Automate, and Power BI to connect to external data sources and services. They act as a bridge between Power Platform applications or workflows and external systems, enabling secure and efficient data exchange. Connectors are essential when building apps and automations that need to integrate with multiple systems.\n\n<strong>Types of Connectors:</strong>\n\n1​. Standard Connectors: Standard connectors are prebuilt integrations available with Power Platform. Examples include: * Microsoft 365 * SharePoint * OneDrive for Business\n\n2​. Premium Connectors: Premium connectors provide advanced integrations that may require additional licensing. They are used when connecting to services that are not included with standard connector capabilities.\n\n3​. Custom Connectors: Custom connectors allow users to create their own connections to APIs that are not covered by built-in connectors. They are useful when an organization needs to connect Power Platform to a specific external service or API.\n\n<strong>Key Capabilities:</strong>\n\nMicrosoft 365 Connectors: Microsoft 365 connectors enable integration with services such as: * Outlook * Excel * SharePoint * Other Microsoft services\n\nPower Automate and CSV Files: Power Automate can use connectors to support CSV file processing, allowing data to be imported and exported.\n\n<strong>Use Cases of Connectors:</strong>\n\nExample 1 - Slack Notification: Create a Power Automate flow that sends a notification to a Slack channel when a new record is created in Dataverse.\n\nExample 2 - Outlook to To Do: Create a new task in a to-do list when an Outlook email arrives with a specific subject line.\n\nExample 3 - Dataverse to SharePoint: Automatically export data from Dataverse to a SharePoint list on a daily basis.\n\nKey points: * Standard - Prebuilt integrations * Premium - Advanced integrations that may require additional licensing * Custom - Connect to APIs not covered by built-in connectors\n\n<strong>Easy Memory Trick:</strong> * Standard - Built-in * Premium - Advanced * Custom - Your own API connection. Connector = Bridge between Power Platform and external services.\n\nReference Links: <a href=\"https://learn.microsoft.com/en-us/connectors/connectors\" target=\"_blank\" rel=\"noopener noreferrer\">Power Platform connectors overview | Microsoft Learn</a>",
   "testSet": 10
  },
  {
@@ -3733,7 +3733,7 @@
    {
     "id": "a",
     "text": "A. Topics",
-    "explanation": "Topics are used to categorize and organize content within an AI agent, but they are not directly related to configuring the ability to answer questions from employee policies stored in SharePoint and internal documents."
+    "explanation": "Topics define conversation paths within an agent, but they are not the capability that lets it answer from employee policies stored in SharePoint and internal documents."
    },
    {
     "id": "b",
@@ -6224,7 +6224,7 @@
    {
     "id": "a",
     "text": "Azure SQL",
-    "explanation": "This option is incorrect. Azure SQL is a valid data source that Power Platform connectors provide access to. It is not just a data type; it falls under the category of tabular data sources that Power Automate can integrate with."
+    "explanation": "This option is incorrect. Azure SQL is a specific data source that a connector can reach, not one of the two types of data that connectors provide. Its tables count as tabular data."
    },
    {
     "id": "b",
@@ -6234,7 +6234,7 @@
    {
     "id": "c",
     "text": "Azure Table",
-    "explanation": "This option is incorrect. Azure Table is not a type of data source that Power Platform connectors provide access to. Azure Table is not categorized under Power Platform connectors."
+    "explanation": "This option is incorrect. Azure Table Storage is a specific service with its own connector, not one of the two types of data that connectors provide."
    },
    {
     "id": "d",
@@ -6251,7 +6251,7 @@
    "b",
    "d"
   ],
-  "explanation": "Correct Answer Action-based data and Tabular data Explanation Power Platform connectors provide access to two types of data sources: Tabular Data Returns information in a structured table format. Example: Excel, SQL tables, SharePoint lists. Best for scenarios where you need to query, filter, or display rows and columns of data. Action-based Data Interacts with data through actions that the connector provides. Can return tabular data but also perform actions such as sending emails, updating calendars, or retrieving user profiles. Examples: Office 365 Users, Azure Blob Storage. Why Other Options Are Incorrect Other options often confuse data sources with data types (like text, number, Boolean). Data types describe the format of individual values, not how connectors access or interact with data. Key point: Tabular data sources - structured tables (Excel, SQL, SharePoint). Action-based data sources - perform actions or return data through actions (Office 365 Users, Azure Blob Storage). Focus on how connectors enable apps and flows to interact with both types of data. Let's try to understand in detail:<table class=\"info-table multi\" data-pic=\"b3-image3\" style=\"--c:#304c91\"><caption>Tabular and action-based data from connectors</caption><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Tabular</th><th scope=\"col\">Action-based</th></tr></thead><tbody><tr><th scope=\"row\">What it provides</th><td data-label=\"Tabular\">Tables of data</td><td data-label=\"Action-based\">Actions you call</td></tr><tr><th scope=\"row\">Examples</th><td data-label=\"Tabular\">Excel tables, SharePoint lists, SQL tables</td><td data-label=\"Action-based\">Sending an email, getting a user profile</td></tr><tr><th scope=\"row\">In a canvas app</th><td data-label=\"Tabular\">Choose a table and bind it to controls</td><td data-label=\"Action-based\">Connect a control to an action with a formula</td></tr><tr><th scope=\"row\">Large results</th><td data-label=\"Tabular\">Controls load more records as needed</td><td data-label=\"Action-based\">No automatic paging</td></tr><tr><th scope=\"row\">Which connectors</th><td data-label=\"Tabular\">Some offer only tables</td><td data-label=\"Action-based\">Some offer only actions; others offer both</td></tr></tbody></table>",
+  "explanation": "Correct Answer Action-based data and Tabular data Explanation Power Platform connectors provide access to two types of data sources: Tabular Data Returns information in a structured table format. Example: Excel, SQL tables, SharePoint lists. Best for scenarios where you need to query, filter, or display rows and columns of data. Action-based Data Interacts with data through actions that the connector provides. Can return tabular data but also perform actions such as sending emails, updating calendars, or retrieving user profiles. Examples: Office 365 Users, Azure Blob Storage. Why Other Options Are Incorrect The other options (Azure SQL, Azure Table and Excel-based data) name particular services or files, not the two types of data that connectors provide. Key point: Tabular data sources - structured tables (Excel, SQL, SharePoint). Action-based data sources - perform actions or return data through actions (Office 365 Users, Azure Blob Storage). Focus on how connectors enable apps and flows to interact with both types of data. Let's try to understand in detail:<table class=\"info-table multi\" data-pic=\"b3-image3\" style=\"--c:#304c91\"><caption>Tabular and action-based data from connectors</caption><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Tabular</th><th scope=\"col\">Action-based</th></tr></thead><tbody><tr><th scope=\"row\">What it provides</th><td data-label=\"Tabular\">Tables of data</td><td data-label=\"Action-based\">Actions you call</td></tr><tr><th scope=\"row\">Examples</th><td data-label=\"Tabular\">Excel tables, SharePoint lists, SQL tables</td><td data-label=\"Action-based\">Sending an email, getting a user profile</td></tr><tr><th scope=\"row\">In a canvas app</th><td data-label=\"Tabular\">Choose a table and bind it to controls</td><td data-label=\"Action-based\">Connect a control to an action with a formula</td></tr><tr><th scope=\"row\">Large results</th><td data-label=\"Tabular\">Controls load more records as needed</td><td data-label=\"Action-based\">No automatic paging</td></tr><tr><th scope=\"row\">Which connectors</th><td data-label=\"Tabular\">Some offer only tables</td><td data-label=\"Action-based\">Some offer only actions; others offer both</td></tr></tbody></table>",
   "testSet": 10
  },
  {
@@ -6338,8 +6338,8 @@
    },
    {
     "id": "b",
-    "text": "B. Traditional databases typically offer customizable business logic without external tools.",
-    "explanation": "Traditional databases may offer customizable business logic, but they do often require external tools or additional configurations to implement such logic. Dataverse, on the other hand, provides built-in capabilities for defining and enforcing business rules."
+    "text": "B. Traditional databases let makers add business logic through a built-in no-code designer, without writing any code.",
+    "explanation": "Traditional databases such as SQL Server do support business logic, but it is written in code, for example as stored procedures and triggers. Dataverse also offers no-code business rules."
    },
    {
     "id": "c",
@@ -6362,7 +6362,7 @@
    "c",
    "e"
   ],
-  "explanation": "A. Dataverse includes built-in security, auditing, and role-based access control. C. Dataverse uses a Common Data Model to ensure consistency across Power Platform apps. E. Dataverse stores data in a cloud-based, scalable environment with native integration to Microsoft services. Why others are wrong: B. Traditional databases do not typically offer built-in business logic tools. You usually need to write stored procedures or use external platforms to implement custom logic. D. Traditional databases are not inherently designed to integrate with Power Apps or Power Automate. Unlike Dataverse, they often require connectors or custom development to connect with the Power Platform ecosystem.",
+  "explanation": "A. Dataverse includes built-in security, auditing, and role-based access control. C. Dataverse uses a Common Data Model to ensure consistency across Power Platform apps. E. Dataverse stores data in a cloud-based, scalable environment with native integration to Microsoft services. Why others are wrong: B. Traditional databases do support business logic, but you usually write it in code, such as stored procedures and triggers. The no-code business rules designer is a Dataverse feature. D. Traditional databases are not inherently designed to integrate with Power Apps or Power Automate. Unlike Dataverse, they often require connectors or custom development to connect with the Power Platform ecosystem.",
   "testSet": 10
  },
  {
@@ -7485,7 +7485,7 @@
    "b",
    "c"
   ],
-  "explanation": "A test set is a collection of test cases, created manually, generated by AI or imported from CSV. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q233\" style=\"--c:#7c1d6f\"><caption>Ways to create a test set</caption><tbody><tr><th scope=\"row\">Write manually</th><td>The maker enters test prompts and expected responses.</td></tr><tr><th scope=\"row\">Generate with AI</th><td>Based on the agent description, instructions, knowledge sources and topics.</td></tr><tr><th scope=\"row\">Import from CSV</th><td>Cases prepared together in a spreadsheet.</td></tr><tr><th scope=\"row\">Quick or full</th><td>A quick question set has 10 cases; a full set is larger and comes from a chosen knowledge source.</td></tr><tr><th scope=\"row\">Size</th><td>Up to 100 test cases in a set.</td></tr></tbody></table>",
+  "explanation": "A test set is a collection of test cases, created manually, generated by AI or imported from CSV. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q233\" style=\"--c:#7c1d6f\"><caption>Ways to create a test set</caption><tbody><tr><th scope=\"row\">Write manually</th><td>The maker enters test prompts and expected responses.</td></tr><tr><th scope=\"row\">Generate with AI</th><td>Based on the agent description, instructions, knowledge sources and topics.</td></tr><tr><th scope=\"row\">Import from CSV</th><td>Cases prepared together in a spreadsheet.</td></tr><tr><th scope=\"row\">Quick or full</th><td>A quick question set has 10 cases; a full set is larger and comes from a chosen knowledge source or topics.</td></tr><tr><th scope=\"row\">Size</th><td>Up to 100 test cases in a single response set, and up to 20 in a conversation set.</td></tr></tbody></table>",
   "testSet": 10
  },
  {
@@ -7792,23 +7792,23 @@
   "options": [
    {
     "id": "a",
-    "text": "1 - Microsoft Entra ID (Azure Active Directory), 2 - Power Platform Admin Center",
-    "explanation": "Correct. Microsoft Entra ID (Azure Active Directory) manages user identities and accounts, so it is used to create user accounts for Power Apps. The Power Platform Admin Center manages environments and environment-level permissions, so it is used to assign the Environment Maker role."
+    "text": "1 - Microsoft Entra ID (formerly Azure Active Directory), 2 - Power Platform Admin Center",
+    "explanation": "Correct. Microsoft Entra ID (formerly Azure Active Directory) manages user identities and accounts, so it is used to create user accounts for Power Apps. The Power Platform Admin Center manages environments and environment-level permissions, so it is used to assign the Environment Maker role."
    },
    {
     "id": "b",
-    "text": "1 - Power Platform Admin Center, 2 - Microsoft Entra ID (Azure Active Directory)",
+    "text": "1 - Power Platform Admin Center, 2 - Microsoft Entra ID (formerly Azure Active Directory)",
     "explanation": "This is reversed. User accounts are created in Microsoft Entra ID, not the Power Platform Admin Center, and the Environment Maker role is assigned from the Power Platform Admin Center, not Microsoft Entra ID."
    },
    {
     "id": "c",
-    "text": "1 - Microsoft Entra ID (Azure Active Directory), 2 - Microsoft Entra ID (Azure Active Directory)",
+    "text": "1 - Microsoft Entra ID (formerly Azure Active Directory), 2 - Microsoft Entra ID (formerly Azure Active Directory)",
     "explanation": "Microsoft Entra ID is correct for creating user accounts, but the Environment Maker role is a Power Platform environment-level permission, assigned from the Power Platform Admin Center, not Microsoft Entra ID."
    },
    {
     "id": "d",
     "text": "1 - Power Platform Admin Center, 2 - Power Platform Admin Center",
-    "explanation": "The Power Platform Admin Center manages environments and roles, but user accounts themselves are created in Microsoft Entra ID (Azure Active Directory), not the Power Platform Admin Center."
+    "explanation": "The Power Platform Admin Center manages environments and roles, but user accounts themselves are created in Microsoft Entra ID (formerly Azure Active Directory), not the Power Platform Admin Center."
    }
   ],
   "correct": [
@@ -9131,7 +9131,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "Understand: Flow Templates: These are pre-built templates in Power Automate that help automate business processes, such as sending emails or syncing data between systems. While useful for integrating and automating workflows, they are not the core component of Model-Driven Apps. Power Automate Flows: Power Automate can automate processes in both Canvas and Model-Driven Apps, but they are not a central component of the app structure itself. Be clear on the distinction: Power Automate enhances both types of apps but does not define their core structures like tables do in Model-Driven Apps. Know the Key Components of Model-Driven Apps: Tables Role: Core building blocks of the data model. Purpose: Represent business data (e.g., Contacts, Accounts, Cases). Functionality: Define fields (columns) to store structured data. Drive app logic, security, and automation. Support business rules, workflows, and calculated fields. Forms Role: Interface for users to view, create, and edit table records. Types: Main forms: Full-featured forms for desktop and mobile. Quick create forms: Streamlined for fast data entry. Card forms: Compact views for dashboards or embedded experiences. Customization: Add sections, tabs, business rules, and embedded components. Control visibility and behavior based on user roles or data conditions. Views Role: Display lists of records in a grid format. Functionality: Define which columns are shown and in what order. Include filters and sorting to tailor data presentation. Used in dashboards, subgrids, and lookup fields. Types: Public views: Shared across users. Personal views: Created by individual users for their own use. Relationships Role: Link tables to reflect real-world connections. Types: One-to-many (1:N): One record in Table A relates to many in Table B (e.g., one Account has many Contacts). Many-to-one (N:1): Many records in Table A relate to one in Table B. Many-to-many (N:N): Records in Table A can relate to multiple records in Table B and vice versa. Impact: Enable navigation between related records. Power subgrids, roll-up fields, and related views. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/introduction-power-apps/4-explore-model-driven-applications\" target=\"_blank\" rel=\"noopener noreferrer\">Explore model-driven applications - Training | Microsoft Learn</a>",
+  "explanation": "Understand: Flow Templates: These are pre-built templates in Power Automate that help automate business processes, such as sending emails or syncing data between systems. While useful for integrating and automating workflows, they are not the core component of Model-Driven Apps. Power Automate Flows: Power Automate can automate processes in both Canvas and Model-Driven Apps, but they are not a central component of the app structure itself. Be clear on the distinction: Power Automate enhances both types of apps but does not define their core structures like tables do in Model-Driven Apps. Know the Key Components of Model-Driven Apps: Tables Role: Core building blocks of the data model. Purpose: Represent business data (e.g., Contacts, Accounts, Cases). Functionality: Define fields (columns) to store structured data. Drive app logic, security, and automation. Support business rules, workflows, and calculated fields. Forms Role: Interface for users to view, create, and edit table records. Types: Main forms: Full-featured forms for desktop and mobile. Quick create forms: Streamlined for fast data entry. Card forms: Compact views for dashboards or embedded experiences. Customization: Add sections, tabs, business rules, and embedded components. Control visibility and behavior based on user roles or data conditions. Views Role: Display lists of records in a grid format. Functionality: Define which columns are shown and in what order. Include filters and sorting to tailor data presentation. Used in dashboards, subgrids, and lookup fields. Types: Public views: Shared across users. Personal views: Created by individual users for their own use. Relationships Role: Link tables to reflect real-world connections. Types: One-to-many (1:N): One record in Table A relates to many in Table B (e.g., one Account has many Contacts). Many-to-one (N:1): Many records in Table A relate to one in Table B. Many-to-many (N:N): Records in Table A can relate to multiple records in Table B and vice versa. Impact: Enable navigation between related records. Power subgrids, roll-up fields, and related views. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-basic-microsoft-power-apps-capabilities/4-describe-use-cases-model-driven-apps\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases and capabilities of model-driven apps - Training | Microsoft Learn</a>",
   "testSet": 10
  },
  {
@@ -9605,7 +9605,7 @@
    {
     "id": "a",
     "text": "Define a custom metric by describing it in natural language",
-    "explanation": "Correct. Copilot Studio generates the metric from conversation transcripts."
+    "explanation": "Correct. Copilot Studio generates the metric from conversation transcripts. Custom metrics are a preview feature."
    },
    {
     "id": "b",
@@ -9626,7 +9626,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Custom metrics are defined in natural language and appear as visualizations on the analytics page. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q300\" style=\"--c:#5c401f\"><caption>Custom metrics</caption><tbody><tr><th scope=\"row\">Purpose</th><td>Track a business outcome that the standard measures do not cover.</td></tr><tr><th scope=\"row\">Define it</th><td>Describe it in natural language.</td></tr><tr><th scope=\"row\">Calculated from</th><td>Conversation transcripts.</td></tr><tr><th scope=\"row\">Shown as</th><td>A visualization on the analytics page.</td></tr><tr><th scope=\"row\">Example</th><td>How often users asked to be escalated to a specialist.</td></tr></tbody></table>",
+  "explanation": "Custom metrics (a preview feature) are defined in natural language and appear as visualizations on the analytics page. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q300\" style=\"--c:#5c401f\"><caption>Custom metrics</caption><tbody><tr><th scope=\"row\">Purpose</th><td>Track a business outcome that the standard measures do not cover.</td></tr><tr><th scope=\"row\">Define it</th><td>Describe it in natural language.</td></tr><tr><th scope=\"row\">Calculated from</th><td>Conversation transcripts.</td></tr><tr><th scope=\"row\">Shown as</th><td>A visualization on the analytics page.</td></tr><tr><th scope=\"row\">Example</th><td>How often users asked to be escalated to a specialist.</td></tr></tbody></table>",
   "testSet": 10
  },
  {
@@ -9720,7 +9720,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Connectors in Power Apps (and Power Automate) are the bridge to external data and services. Triggers start a flow or process when a specific event occurs (e.g., when a new email arrives). Actions are the steps that run after the trigger, performing tasks like sending data, creating records, or updating information. Reference <a href=\"https://learn.microsoft.com/en-us/power-automate/getting-started\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/power-automate/getting-started</a>",
+  "explanation": "Connectors in Power Apps (and Power Automate) are the bridge to external data and services. Triggers start a flow or process when a specific event occurs (e.g., when a new email arrives). Actions are the steps that run after the trigger, performing tasks like sending data, creating records, or updating information. Reference <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/8-describe-value-connectors-integrate-services-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of connectors to integrate services and data for apps and flows - Training | Microsoft Learn</a>",
   "testSet": 10
  },
  {
@@ -11946,12 +11946,12 @@
    {
     "id": "a",
     "text": "Capacities control app design, while environments control data storage.",
-    "explanation": "This option is incorrect. Capacities do not specifically control app design; they are more related to the hosting and performance aspects of apps. Environments, on the other hand, are more focused on managing data storage, security, and isolation of resources within the Power Platform Admin Center."
+    "explanation": "This option is incorrect. Capacities do not specifically control app design; they are storage entitlements for database, file and log data. Environments, on the other hand, are more focused on managing data storage, security, and isolation of resources within the Power Platform Admin Center."
    },
    {
     "id": "b",
     "text": "Capacities determine user access, while environments manage app deployment.",
-    "explanation": "This option is incorrect. Capacities are not primarily used to determine user access; they are more about the hosting and performance aspects of apps. Environments, on the other hand, are responsible for managing app deployment, security settings, and resource isolation within the Power Platform Admin Center."
+    "explanation": "This option is incorrect. Capacities are not primarily used to determine user access; they are storage entitlements. Environments, on the other hand, are responsible for managing app deployment, security settings, and resource isolation within the Power Platform Admin Center."
    },
    {
     "id": "c",
@@ -11961,7 +11961,7 @@
    {
     "id": "d",
     "text": "Capacities are specific to Canvas Apps, while environments are specific to Model-Driven Apps.",
-    "explanation": "This option is incorrect. Capacities are not specific to Canvas Apps only; they are used for hosting apps in general. Environments, on the other hand, are not specific to Model-Driven Apps only; they provide isolation for resources and security settings for all types of apps within the Power Platform Admin Center."
+    "explanation": "This option is incorrect. Capacities are not specific to Canvas Apps only; the storage they cover is used by all types of apps. Environments, on the other hand, are not specific to Model-Driven Apps only; they provide isolation for resources and security settings for all types of apps within the Power Platform Admin Center."
    }
   ],
   "correct": [
@@ -12300,7 +12300,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "Templates in Power Automate are pre-built, fully functional workflows designed to help users quickly implement common automation scenarios without having to build a flow from scratch. What Templates Offer: Ready-made structure: Includes the trigger and actions required for a specific task. Business relevance: Templates often reflect real-world business processes, such as: Sending email reminders Syncing files between systems Collecting form responses Creating approval flows Customizable: While they work out-of-the-box, you can modify them to suit your exact needs.<img src=\"images/b5-image16.jpeg\" alt=\"Reference diagram\">",
+  "explanation": "Templates in Power Automate are pre-built, fully functional workflows designed to help users quickly implement common automation scenarios without having to build a flow from scratch. What Templates Offer: Ready-made structure: Includes the trigger and actions required for a specific task. Business relevance: Templates often reflect real-world business processes, such as: Sending email reminders Syncing files between systems Collecting form responses Creating approval flows Customizable: While they work out-of-the-box, you can modify them to suit your exact needs.<table class=\"info-table\" data-pic=\"b5-image16\" style=\"--c:#1f513d\"><caption>What a template gives you</caption><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">What you get</th></tr></thead><tbody><tr><th scope=\"row\">Trigger</th><td>The event or schedule that starts the flow is already chosen</td></tr><tr><th scope=\"row\">Actions</th><td>The steps for a common task are already in place</td></tr><tr><th scope=\"row\">Connections</th><td>You sign in to the services the flow uses</td></tr><tr><th scope=\"row\">Changes</th><td>You can edit the trigger, actions and details to suit your needs</td></tr></tbody></table>",
   "testSet": 10
  },
  {
@@ -14043,7 +14043,7 @@
    {
     "id": "b",
     "text": "B. Use desktop flow to simulate clicks and extract data",
-    "explanation": "Using a desktop flow to simulate clicks and extract data may not be the most efficient approach for extracting data from a legacy ERP system. While desktop flows can automate tasks on local machines, they may not provide a seamless solution for extracting data from the ERP system and sharing it with the team in SharePoint."
+    "explanation": "This option is incomplete. A desktop flow can simulate clicks and extract the data from the legacy ERP system, but the option stops there and leaves out sharing the results with the team in SharePoint."
    },
    {
     "id": "c",
@@ -14160,7 +14160,7 @@
   "correct": [
    "c"
   ],
-  "explanation": "What Is the Power Platform Admin Center? The Power Platform Admin Center (PPAC) is the centralized governance and management hub for the entire Microsoft Power Platform suite and a core component of power platform governance, which includes: * Power Apps – Build low-code/no-code business applications * Power Automate – Automate workflows and business processes * Power BI – Data analytics and reporting (shared governance with the Fabric Admin Portal) * Power Pages – Build external-facing websites * Copilot Studio – Create AI-powered chatbots and agents * Dataverse – The underlying data platform<img src=\"images/b5-image33.png\" alt=\"Reference diagram\">",
+  "explanation": "What Is the Power Platform Admin Center? The Power Platform Admin Center (PPAC) is the centralized governance and management hub for the entire Microsoft Power Platform suite and a core component of power platform governance, which includes: * Power Apps – Build low-code/no-code business applications * Power Automate – Automate workflows and business processes * Power BI – Data analytics and reporting (administered in the Power BI (Fabric) admin portal, not in the Power Platform admin center) * Power Pages – Build external-facing websites * Copilot Studio – Create AI-powered chatbots and agents * Dataverse – The underlying data platform<table class=\"info-table\" data-pic=\"b5-image33\" style=\"--c:#1f3a5c\"><caption>Power Platform admin center areas</caption><thead><tr><th scope=\"col\">Area</th><th scope=\"col\">What it is for</th></tr></thead><tbody><tr><th scope=\"row\">Manage</th><td>Environments, environment groups and tenant settings</td></tr><tr><th scope=\"row\">Security</th><td>Security features, including data policies</td></tr><tr><th scope=\"row\">Monitor</th><td>Operational health of apps and other resources</td></tr><tr><th scope=\"row\">Deployment</th><td>Application lifecycle management and pipeline deployments</td></tr><tr><th scope=\"row\">Licensing</th><td>Licensing needs and license consumption</td></tr><tr><th scope=\"row\">Copilot</th><td>Usage and governance of Copilot features</td></tr><tr><th scope=\"row\">Actions</th><td>Recommendations for security, reliability and health</td></tr><tr><th scope=\"row\">Support</th><td>Self-help solutions and support tickets</td></tr></tbody></table>",
   "testSet": 10
  },
  {
@@ -16760,7 +16760,7 @@
    "b",
    "c"
   ],
-  "explanation": "Microsoft Power Platform business solutions integrate seamlessly with Microsoft 365 apps and services to enhance productivity, automate workflows, and enable data-driven decision-making across familiar tools like Outlook, Excel, SharePoint, and Microsoft Teams. Here's how they work together: 1. Power Apps + Microsoft 365 Embed in Teams or SharePoint: Custom apps built with Power Apps can be embedded directly into Microsoft Teams tabs or SharePoint pages for easy access. Use Microsoft 365 connectors: Power Apps can connect to Excel, Outlook, and OneDrive to read or write data. Streamline tasks: Employees can submit forms, update records, or trigger actions without leaving Microsoft 365. 2. Power Automate + Microsoft 365 Automate emails and calendar events: Create flows that send Outlook emails or schedule meetings based on triggers. Manage SharePoint content: Automatically move, tag, or update documents and list items. Integrate with Teams: Send notifications, start approvals, or post messages in Teams channels based on business events. 3. Power BI + Microsoft 365 Embed dashboards: Power BI reports can be embedded in Teams, SharePoint, or Excel for real-time insights. Collaborate on data: Teams users can discuss and share Power BI visuals directly in chats or meetings. Excel integration: Analyze Power BI datasets in Excel using pivot tables and formulas. 4. Copilot Studio + Microsoft Teams Build agents for Teams: Use Copilot Studio to create agents that answer FAQs, route requests, or assist with HR and IT tasks. No-code interface: Agents can be built and deployed without coding, making it accessible to business users. Enhance internal support: Agents can escalate issues, collect feedback, or guide users through processes all within Teams. 5. Unified Experience Single sign-on and security: All tools use Microsoft Entra ID (formerly Azure AD) for secure access and identity management. Data consistency: Dataverse ensures consistent data across apps, flows, and reports. Collaboration-first: Integration with Teams and Outlook ensures users stay productive in their daily workflows.",
+  "explanation": "Microsoft Power Platform business solutions integrate seamlessly with Microsoft 365 apps and services to enhance productivity, automate workflows, and enable data-driven decision-making across familiar tools like Outlook, Excel, SharePoint, and Microsoft Teams. Here's how they work together: 1. Power Apps + Microsoft 365 Embed in Teams or SharePoint: Custom apps built with Power Apps can be embedded directly into Microsoft Teams tabs or SharePoint pages for easy access. Use Microsoft 365 connectors: Power Apps can connect to Excel, Outlook, and OneDrive to read or write data. Streamline tasks: Employees can submit forms, update records, or trigger actions without leaving Microsoft 365. 2. Power Automate + Microsoft 365 Automate emails and calendar events: Create flows that send Outlook emails or schedule meetings based on triggers. Manage SharePoint content: Automatically move, tag, or update documents and list items. Integrate with Teams: Send notifications, start approvals, or post messages in Teams channels based on business events. 3. Power BI + Microsoft 365 Embed reports: Power BI reports can be embedded in Teams and SharePoint for real-time insights. Collaborate on data: Teams users can discuss and share Power BI visuals directly in chats or meetings. Excel integration: Analyze Power BI datasets in Excel using pivot tables and formulas. 4. Copilot Studio + Microsoft Teams Build agents for Teams: Use Copilot Studio to create agents that answer FAQs, route requests, or assist with HR and IT tasks. No-code interface: Agents can be built and deployed without coding, making it accessible to business users. Enhance internal support: Agents can escalate issues, collect feedback, or guide users through processes all within Teams. 5. Unified Experience Single sign-on and security: All tools use Microsoft Entra ID (formerly Azure AD) for secure access and identity management. Data consistency: Dataverse ensures consistent data across apps, flows, and reports. Collaboration-first: Integration with Teams and Outlook ensures users stay productive in their daily workflows.",
   "testSet": 10
  },
  {
