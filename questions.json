@@ -9310,34 +9310,34 @@
  {
   "id": "q291",
   "type": "single",
-  "section": "Manage the Microsoft Power Platform environment",
-  "text": "A utility company needs meter data from several places in Dataverse.<br><br>Match each situation to the way of bringing the data in. Situations: 1. A one-off list of meters is in a spreadsheet, 2. Readings must be reshaped and refreshed regularly, 3. Billing data must stay in its own system. Methods: A. Virtual table, B. Dataflow, C. Import from Excel.",
+  "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+  "text": "A utility company has launched an agent that answers customers' billing questions, and the team is reviewing how it is doing.<br><br>Match each question from the team to the analytics view that answers it. Questions: 1. Which subjects do customers ask about most, and where do they give up?, 2. How happy are customers with the help they get?, 3. Is the number of people using the agent growing?. Views: A. Customer satisfaction, B. Active users, C. Topic analytics.",
   "options": [
    {
     "id": "a",
-    "text": "1 - B, 2 - C, 3 - A",
-    "explanation": "This is incorrect. A one-off list of meters is in a spreadsheet is matched with B here, but it belongs with C (Import from Excel);\n\nReadings must be reshaped and refreshed regularly is matched with C here, but it belongs with B (Dataflow)."
+    "text": "1 - A, 2 - C, 3 - B",
+    "explanation": "This is incorrect. Which subjects do customers ask about most, and where do they give up? is matched with A here, but it belongs with C (Topic analytics);\n\nHow happy are customers with the help they get? is matched with C here, but it belongs with A (Customer satisfaction)."
    },
    {
     "id": "b",
-    "text": "1 - C, 2 - A, 3 - B",
-    "explanation": "This is incorrect. Readings must be reshaped and refreshed regularly is matched with A here, but it belongs with B (Dataflow);\n\nBilling data must stay in its own system is matched with B here, but it belongs with A (Virtual table)."
+    "text": "1 - C, 2 - B, 3 - A",
+    "explanation": "This is incorrect. How happy are customers with the help they get? is matched with B here, but it belongs with A (Customer satisfaction);\n\nIs the number of people using the agent growing? is matched with A here, but it belongs with B (Active users)."
    },
    {
     "id": "c",
-    "text": "1 - A, 2 - B, 3 - C",
-    "explanation": "This is incorrect. A one-off list of meters is in a spreadsheet is matched with A here, but it belongs with C (Import from Excel);\n\nBilling data must stay in its own system is matched with C here, but it belongs with A (Virtual table)."
+    "text": "1 - B, 2 - A, 3 - C",
+    "explanation": "This is incorrect. Which subjects do customers ask about most, and where do they give up? is matched with B here, but it belongs with C (Topic analytics);\n\nIs the number of people using the agent growing? is matched with C here, but it belongs with B (Active users)."
    },
    {
     "id": "d",
-    "text": "1 - C, 2 - B, 3 - A",
-    "explanation": "Correct. A one-off list of meters is in a spreadsheet goes with C (Import from Excel);\n\nReadings must be reshaped and refreshed regularly goes with B (Dataflow);\n\nBilling data must stay in its own system goes with A (Virtual table)."
+    "text": "1 - C, 2 - A, 3 - B",
+    "explanation": "Correct. Which subjects do customers ask about most, and where do they give up? goes with C (Topic analytics);\n\nHow happy are customers with the help they get? goes with A (Customer satisfaction);\n\nIs the number of people using the agent growing? goes with B (Active users)."
    }
   ],
   "correct": [
    "d"
   ],
-  "explanation": "1 - C: A one-off list of meters is in a spreadsheet goes with Import from Excel. Dataverse tables can be loaded from Excel or CSV files.\n\n2 - B: Readings must be reshaped and refreshed regularly goes with Dataflow. A dataflow transforms data and can refresh on a schedule.\n\n3 - A: Billing data must stay in its own system goes with Virtual table. A virtual table shows external data without storing it in Dataverse. References: <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-import-export\" target=\"_blank\" rel=\"noopener noreferrer\">Import data from Excel and export data to CSV - Power Apps | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-query/dataflows/overview-dataflows-across-power-platform-dynamics-365\" target=\"_blank\" rel=\"noopener noreferrer\">An Overview of Dataflows Across Microsoft Power Platform and Dynamics 365 Products - Power Query | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/data-platform/types-of-entities\" target=\"_blank\" rel=\"noopener noreferrer\">Types of tables - Power Apps | Microsoft Learn</a>",
+  "explanation": "1 - C: Which subjects do customers ask about most, and where do they give up? goes with Topic analytics. Topic analytics shows which topics are used most and which have high abandonment or escalation.\n\n2 - A: How happy are customers with the help they get? goes with Customer satisfaction. Customer satisfaction shows the scores and trends from the survey at the end of conversations.\n\n3 - B: Is the number of people using the agent growing? goes with Active users. Active users counts the unique people who use the agent each day and month, with trend lines. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><table class=\"info-table multi\" data-pic=\"kp-q291\" style=\"--c:#1f4e66\"><caption>Copilot Studio analytics views</caption><thead><tr><th scope=\"col\">View</th><th scope=\"col\">What it shows</th></tr></thead><tbody><tr><th scope=\"row\">Overview</th><td data-label=\"What it shows\">Sessions, engagement, resolution, escalation and abandonment</td></tr><tr><th scope=\"row\">Topic analytics</th><td data-label=\"What it shows\">Which topics are used, and which are often abandoned or escalated</td></tr><tr><th scope=\"row\">Customer satisfaction</th><td data-label=\"What it shows\">Survey scores and how they change</td></tr><tr><th scope=\"row\">Active users</th><td data-label=\"What it shows\">How many different people use the agent</td></tr></tbody></table>",
   "testSet": 11
  },
  {
@@ -18338,33 +18338,33 @@
   "id": "q569",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "A new administrator at Contoso sees an on-premises data gateway listed in the company's Power Platform setup and wants to understand why it is there.<br><br>What is the purpose of the on-premises data gateway in Power Platform?",
+  "text": "A clinic is building a flow that saves each appointment request from Microsoft Forms to a SharePoint list.<br><br>Match each part of the flow to what it is. Parts: 1. Microsoft Forms \"When a new response is submitted\", 2. SharePoint \"Create item\", 3. The signed-in account that lets the flow reach SharePoint. Terms: A. Connection, B. Trigger, C. Action.",
   "options": [
    {
     "id": "a",
-    "text": "It provides a secure bridge that lets cloud services like Power Apps, Power Automate, and Power BI access data sources that live inside an organization's own network, without exposing that data source directly to the internet",
-    "explanation": "Correct. The gateway is a secure bridge that lets cloud services reach data sources inside the organization network without exposing them."
+    "text": "1 - A, 2 - B, 3 - C",
+    "explanation": "This is incorrect. Microsoft Forms \"When a new response is submitted\" is matched with A here, but it belongs with B (Trigger);\n\nSharePoint \"Create item\" is matched with B here, but it belongs with C (Action);\n\nThe signed-in account that lets the flow reach SharePoint is matched with C here, but it belongs with A (Connection)."
    },
    {
     "id": "b",
-    "text": "It replaces the need for Dataverse entirely",
-    "explanation": "This is incorrect. The gateway connects to on-premises data. It does not replace Dataverse."
+    "text": "1 - B, 2 - C, 3 - A",
+    "explanation": "Correct. Microsoft Forms \"When a new response is submitted\" goes with B (Trigger);\n\nSharePoint \"Create item\" goes with C (Action);\n\nThe signed-in account that lets the flow reach SharePoint goes with A (Connection)."
    },
    {
     "id": "c",
-    "text": "It is only used to manage user licenses",
-    "explanation": "This is incorrect. Licenses are managed in admin centers, not through the gateway."
+    "text": "1 - C, 2 - A, 3 - B",
+    "explanation": "This is incorrect. Microsoft Forms \"When a new response is submitted\" is matched with C here, but it belongs with B (Trigger);\n\nSharePoint \"Create item\" is matched with A here, but it belongs with C (Action);\n\nThe signed-in account that lets the flow reach SharePoint is matched with B here, but it belongs with A (Connection)."
    },
    {
     "id": "d",
-    "text": "It encrypts data stored in the cloud",
-    "explanation": "This is incorrect. The gateway relays requests to on-premises data; it does not encrypt data stored in the cloud."
+    "text": "1 - B, 2 - A, 3 - C",
+    "explanation": "This is incorrect. SharePoint \"Create item\" is matched with A here, but it belongs with C (Action);\n\nThe signed-in account that lets the flow reach SharePoint is matched with C here, but it belongs with A (Connection)."
    }
   ],
   "correct": [
-   "a"
+   "b"
   ],
-  "explanation": "Cloud-based Power Platform services cannot directly reach into a private, on-premises network by default. The on-premises data gateway acts as a secure bridge: it is installed inside the organization's network and relays requests between cloud services such as Power Apps, Power Automate, and Power BI, and on-premises data sources like a local SQL Server or file share, without requiring that data source to be exposed to the public internet.",
+  "explanation": "1 - B: Microsoft Forms \"When a new response is submitted\" goes with Trigger. A trigger is the event that starts the flow.\n\n2 - C: SharePoint \"Create item\" goes with Action. An action is a step the flow carries out after it starts.\n\n3 - A: The signed-in account that lets the flow reach SharePoint goes with Connection. A connection holds the sign-in that a connector uses to reach the service. References: <a href=\"https://learn.microsoft.com/en-us/connectors/\" target=\"_blank\" rel=\"noopener noreferrer\">Connectors documentation | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-manage-connections\" target=\"_blank\" rel=\"noopener noreferrer\">Manage connections in canvas apps - Power Apps | Microsoft Learn</a><table class=\"info-table multi\" data-pic=\"kp-q569\" style=\"--c:#5a2a5e\"><caption>Parts of a flow that uses connectors</caption><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">What it does</th><th scope=\"col\">In this flow</th></tr></thead><tbody><tr><th scope=\"row\">Trigger</th><td data-label=\"What it does\">Starts the flow</td><td data-label=\"In this flow\">A new form response</td></tr><tr><th scope=\"row\">Action</th><td data-label=\"What it does\">Carries out a step</td><td data-label=\"In this flow\">Create item in SharePoint</td></tr><tr><th scope=\"row\">Connection</th><td data-label=\"What it does\">Signs in to the service for the connector</td><td data-label=\"In this flow\">The SharePoint account</td></tr></tbody></table>",
   "testSet": 12
  },
  {
