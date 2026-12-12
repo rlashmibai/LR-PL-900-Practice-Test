@@ -18,12 +18,12 @@
    {
     "id": "c",
     "text": "Business rule flows",
-    "explanation": "Business rule flows are typically used for enforcing business logic and rules within an application or system. While they can be useful for certain automation tasks, they do not specifically cater to the approval process described in the question, where a service manager needs to review and approve work orders."
+    "explanation": "Power Automate has no flow type called a business rule flow. Business rules enforce logic on data and forms; they do not send a work order to a service manager for approval."
    },
    {
     "id": "d",
     "text": "Instant flow",
-    "explanation": "Instant flows are started manually by a user, such as by selecting a button, rather than automatically in response to an event like the creation of a new work order. They also do not provide the built-in functionality needed for the service manager to review and approve the work order before assigning a field technician. An approval flow is more suitable for this specific business process automation requirement."
+    "explanation": "Instant flows are started manually by a user, such as by selecting a button, rather than automatically in response to an event like the creation of a new work order. This process has to start on its own when a work order is created, so a flow that waits for someone to start it does not fit."
    }
   ],
   "correct": [
@@ -634,7 +634,7 @@
    {
     "id": "b",
     "text": "B. The agent invokes a Tool.",
-    "explanation": "Invoking a Tool is the correct first step in the scenario described. The agent needs to use a tool, such as ServiceNow, to create an incident and assign it to the Infrastructure team. Tools like ServiceNow are specifically designed for incident management and team assignment. PL900 Tips: When a user asks the agent to perform an action (like creating an incident, sending an email, or triggering a workflow), the first step is always: invoke a Tool. Knowledge Sources = Q&A, Dataverse Views = data display, Publishing = deployment."
+    "explanation": "Invoking a Tool is the correct first step in the scenario described. The agent needs to use a tool, such as ServiceNow, to create an incident and assign it to the Infrastructure team. Tools like ServiceNow are specifically designed for incident management and team assignment. PL900 Tips: When a user asks the agent to perform an action (like creating an incident, sending an email, or triggering a workflow), the agent needs to invoke a Tool. Knowledge Sources = Q&A, Dataverse Views = data display, Publishing = deployment."
    },
    {
     "id": "c",
@@ -650,7 +650,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "A. The agent uses a Knowledge Source : Wrong Knowledge Sources are used when the agent needs to answer questions by retrieving information (e.g., company policies, FAQs). In this case, the user is asking the agent to perform an action (create an incident), not just provide information. B. The agent invokes a Tool : Correct Tools are designed to let agents perform actions. Creating an incident in ServiceNow and assigning it to a team is an operational task. The agent must invoke a Tool (such as an Agent Flow or MCP Server integration) to carry out this request. This is the first step in execution. C. The agent creates a Dataverse View : Wrong Dataverse Views are used to display or filter stored data. They are not involved in creating incidents in external systems like ServiceNow. D. The agent publishes itself : Wrong Publishing is a deployment step that happens once during setup, not something triggered by a user request. The agent does not “publish itself” when a user interacts with it. Keep this in Mind: 1. Orchestration evaluates the request: With generative orchestration (the default for new agents), the agent identifies the intent (e.g., 'create incident') and selects the tools, topics or knowledge sources it needs. With classic orchestration, it matches the request to topic trigger phrases. 2. Knowledge Source check: If the request is informational, the agent queries Knowledge Sources. Used for Q&A (e.g., policies, FAQs). Retrieves structured or unstructured knowledge. Skipped if the request is an action. 3. Tool invocation (Action Step): For action requests, the agent invokes a Tool. Tools perform actions (create tickets, send emails). Agent Flows automate processes. MCP Servers connect securely to external systems. 4. Dataverse integration: If data storage or retrieval is needed, Dataverse is used. Tables store structured data. Views filter and display data. Forms capture input. Dashboards provide analytics. 5. Channel delivery: The agent responds through the configured channel. Microsoft Teams for employees. Website for customers. Direct Line for custom apps. Outlook for email workflows. 6. Publishing requirement: The agent must be published to a channel before users can access it. Publishing makes the agent live. Without publishing, employees/customers cannot interact.",
+  "explanation": "A. The agent uses a Knowledge Source : Wrong Knowledge Sources are used when the agent needs to answer questions by retrieving information (e.g., company policies, FAQs). In this case, the user is asking the agent to perform an action (create an incident), not just provide information. B. The agent invokes a Tool : Correct Tools are designed to let agents perform actions. Creating an incident in ServiceNow and assigning it to a team is an operational task. The agent must invoke a Tool (such as an Agent Flow or MCP Server integration) to carry out this request. This is the first step in execution. C. The agent creates a Dataverse View : Wrong Dataverse Views are used to display or filter stored data. They are not involved in creating incidents in external systems like ServiceNow. D. The agent publishes itself : Wrong Publishing is a deployment step that happens once during setup, not something triggered by a user request. The agent does not “publish itself” when a user interacts with it. Keep this in Mind: 1. Orchestration evaluates the request: With generative orchestration (the default for new agents), the agent identifies the intent (e.g., 'create incident') and selects the tools, topics or knowledge sources it needs. With classic orchestration, it matches the request to topic trigger phrases. 2. Knowledge Source check: If the request is informational, the agent queries Knowledge Sources. Used for Q&A (e.g., policies, FAQs). Retrieves structured or unstructured knowledge. An agent can use knowledge and tools together for the same request. 3. Tool invocation (Action Step): For action requests, the agent invokes a Tool. Tools perform actions (create tickets, send emails). Agent Flows automate processes. MCP Servers connect securely to external systems. 4. Dataverse integration: If data storage or retrieval is needed, Dataverse is used. Tables store structured data. Views filter and display data. Forms capture input. Dashboards provide analytics. 5. Channel delivery: The agent responds through the configured channel. Microsoft Teams for employees. Website for customers. Direct Line for custom apps. 6. Publishing requirement: The agent must be published to a channel before users can access it. Publishing makes the agent live. Without publishing, employees/customers cannot interact.",
   "testSet": 12
  },
  {
@@ -1137,7 +1137,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "If Majid has shared the Power Automate flow with you, it will appear under the \"Shared With Me\" section on the My Flows menu. This section contains flows that have been shared with you by other users, allowing you to view and edit them.<img src=\"images/image17.png\" alt=\"Reference diagram\">",
+  "explanation": "If Majid has shared the Power Automate flow with you, it will appear under the \"Shared With Me\" section on the My Flows menu. This section contains flows that have been shared with you by other users, allowing you to view and edit them.<table class=\"info-table\" data-pic=\"image17\" style=\"--c:#4a2c6d\"><caption>Where to find a flow under My flows</caption><thead><tr><th scope=\"col\">Tab</th><th scope=\"col\">What you find there</th></tr></thead><tbody><tr><th scope=\"row\">Cloud flows</th><td>Cloud flows that you own</td></tr><tr><th scope=\"row\">Shared with me</th><td>Cloud flows that you co-own, such as one a colleague added you to</td></tr></tbody></table>",
   "testSet": 12
  },
  {
@@ -1743,7 +1743,7 @@
    "a",
    "c"
   ],
-  "explanation": "The Power Platform uses PowerApps, and Power Automate (previously named Flow) to customize, extend, and build all the apps you need for your business and unlock the potential of Office 365 and Dynamics 365.",
+  "explanation": "The Power Platform uses Power Apps, and Power Automate (previously named Flow) to customize, extend, and build all the apps you need for your business and unlock the potential of Office 365 and Dynamics 365.",
   "testSet": 12
  },
  {
@@ -4005,7 +4005,7 @@
   "id": "q126",
   "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "A maker at Contoso Electronics wants to write warranty logic in Power Fx and is comparing two Dataverse options.<br><br>What distinguishes Dataverse Functions from calculated columns when implementing Power Fx logic?",
+  "text": "A maker at Contoso Electronics wants to add warranty logic and is comparing two Dataverse options.<br><br>What distinguishes Dataverse Functions from calculated columns?",
   "options": [
    {
     "id": "a",
@@ -4604,7 +4604,7 @@
    {
     "id": "a",
     "text": "Similarity",
-    "explanation": "This is incorrect. Similarity compares the meaning of responses."
+    "explanation": "This is incorrect. Similarity, called Meaning match in the product, compares the meaning of responses."
    },
    {
     "id": "b",
@@ -4625,7 +4625,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "The tool use method confirms orchestration behaviour: whether the intended tool or topic was called. In the product, this method is called Capability use. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q145\" style=\"--c:#1f5c21\"><caption>The Tool use evaluation method</caption><tbody><tr><th scope=\"row\">Checks</th><td>Whether a specific tool was called or a specific topic was invoked.</td></tr><tr><th scope=\"row\">Name in the product</th><td>Capability use.</td></tr><tr><th scope=\"row\">Result</th><td>Pass if the expected tool or topic was used, fail if not.</td></tr><tr><th scope=\"row\">Needs</th><td>The expected tools or topics on the test case.</td></tr><tr><th scope=\"row\">Not for</th><td>Judging wording or meaning: use Quality, Similarity or Text match for that.</td></tr></tbody></table>",
+  "explanation": "The tool use method confirms orchestration behaviour: whether the intended tool or topic was called. The product uses the same name, Tool use. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/agent-development-process\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the agent development process and build an agent - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q145\" style=\"--c:#1f5c21\"><caption>The Tool use evaluation method</caption><tbody><tr><th scope=\"row\">Checks</th><td>Whether a specific tool was called or a specific topic was invoked.</td></tr><tr><th scope=\"row\">Name in the product</th><td>Tool use.</td></tr><tr><th scope=\"row\">Result</th><td>Pass if the expected tool or topic was used, fail if not.</td></tr><tr><th scope=\"row\">Needs</th><td>The expected tools or topics on the test case.</td></tr><tr><th scope=\"row\">Not for</th><td>Judging wording or meaning: use Quality, Similarity or Text match for that.</td></tr></tbody></table>",
   "testSet": 12
  },
  {
@@ -4680,13 +4680,13 @@
    {
     "id": "c",
     "text": "Owner",
-    "explanation": "This option is incorrect. Assigning the Owner permission level to team members would give them full control over the Power App, including the ability to delete the app or change its ownership. This permission level does not align with the requirement of ensuring that no one can accidentally delete the app or change its ownership."
+    "explanation": "This option is incorrect. Owner is not a permission you can grant when sharing a canvas app; the choices are User and Co-owner. The owner has full control, including deleting the app, which the team must avoid."
    }
   ],
   "correct": [
    "a"
   ],
-  "explanation": "The correct answer is Co-Owner.\n\nSnippets of Security Roles in Power Apps: By default, the user receives the User permission. <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/database-security\" target=\"_blank\" rel=\"noopener noreferrer\">These roles are different from those assigned at the environmental levels.</a> (Environment Admin & Environment Maker role).\n\nCapabilities of the canvas app permissions:\n\nOwner: The one person who owns the app and has full control, including deleting it. Co-owner: Can use, edit, and share the app, but cannot delete it or change the owner. User: Can run the app that is shared with them, but cannot edit or share it.\n\nThese permissions apply to the app itself, not to the environment.",
+  "explanation": "The correct answer is Co-Owner.\n\nCanvas app sharing permissions: by default, a person you share with gets the User permission. <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/database-security\" target=\"_blank\" rel=\"noopener noreferrer\">These app permissions are different from environment security roles.</a> (Environment Admin & Environment Maker role).\n\nCapabilities of the canvas app permissions:\n\nOwner: The one person who owns the app and has full control, including deleting it. Co-owner: Can use, edit, and share the app, but cannot delete it or change the owner. User: Can run the app that is shared with them, but cannot edit or share it.\n\nThese permissions apply to the app itself, not to the environment.",
   "testSet": 12
  },
  {
@@ -5126,7 +5126,7 @@
    {
     "id": "c",
     "text": "Power Pages",
-    "explanation": "This option is incorrect. Power Pages enables organizations to create external-facing websites for interacting with business data, but it does not create approval workflows itself - although it can display workflows from Power Automate."
+    "explanation": "This option is incorrect. Power Pages enables organizations to create external-facing websites for interacting with business data, but it does not create approval workflows itself - although a page can trigger a Power Automate cloud flow."
    }
   ],
   "correct": [
@@ -5830,7 +5830,7 @@
    {
     "id": "a",
     "text": "A. Power Apps triggers",
-    "explanation": "Power Apps triggers are used to initiate actions or workflows based on specific events or conditions within the Power Apps platform itself. While triggers are essential for automating processes within Power Apps, they do not directly facilitate the integration of external data sources like Salesforce and SQL Server."
+    "explanation": "Triggers are events that start a flow. They are not how an app reads and updates data in Salesforce or SQL Server; connectors are."
    },
    {
     "id": "b",
@@ -9776,7 +9776,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Buttons are flows that are started through a manual action. Button flows are also called as Instant flows.<img src=\"images/b4-image14.png\" alt=\"Reference diagram\">",
+  "explanation": "Buttons are flows that are started through a manual action. Button flows are also called as Instant flows.<table class=\"info-table\" data-pic=\"b4-image14\" style=\"--c:#6b3a12\"><caption>Three types of cloud flow</caption><thead><tr><th scope=\"col\">Type</th><th scope=\"col\">What starts it</th></tr></thead><tbody><tr><th scope=\"row\">Automated</th><td>An event, such as an email arriving</td></tr><tr><th scope=\"row\">Instant (button)</th><td>A person, for example by selecting a button</td></tr><tr><th scope=\"row\">Scheduled</th><td>A set time or a repeating interval</td></tr></tbody></table>",
   "testSet": 12
  },
  {
@@ -11355,8 +11355,8 @@
   "options": [
    {
     "id": "a",
-    "text": "That the users have a Power App per app / user license",
-    "explanation": "Having a Power App per app / user license is not directly related to the permissions error when loading the Canvas app. This license is more about the user's ability to create and run Power Apps, rather than accessing shared apps."
+    "text": "That the users have a Power Apps Premium or per app license",
+    "explanation": "A Power Apps Premium or per app license is not what fixes this error. Excel uses a standard connector, which Microsoft 365 licenses already cover; the users need access to the file."
    },
    {
     "id": "b",
