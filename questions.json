@@ -2436,33 +2436,33 @@
   "id": "q77",
   "type": "single",
   "section": "Describe the business value of Microsoft Power Platform",
-  "text": "A company's IT team built an internal service that exposes an API. There is no prebuilt connector for it, but makers want to use it in their apps and flows.<br><br>What can they create?",
-  "explanation": "Connectors are prebuilt interfaces that let apps and flows read from, write to and trigger actions in external services without custom API development. When no prebuilt connector covers a service, a maker can build a custom connector, which is defined using an OpenAPI specification and works with any service that exposes an API. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/8-describe-value-connectors-integrate-services-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of connectors to integrate services and data - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q77\" style=\"--c:#7c1d3f\"><caption>Kinds of connectors</caption><thead><tr><th scope=\"col\">Kind</th><th scope=\"col\">What it is for</th></tr></thead><tbody><tr><th scope=\"row\">Standard</th><td>Widely used services; included with most Power Platform licenses</td></tr><tr><th scope=\"row\">Premium</th><td>Specialised services such as SAP, Salesforce and ServiceNow; need premium licenses</td></tr><tr><th scope=\"row\">Custom</th><td>A service with an API that has no prebuilt connector</td></tr><tr><th scope=\"row\">Actions</th><td>Things an app or flow can do, such as create a record</td></tr><tr><th scope=\"row\">Triggers</th><td>Events that start a flow</td></tr></tbody></table>",
+  "text": "A travel company is planning three flows and wants to know which kind of connector each one needs.<br><br>Match each need to the kind of connector. Needs: 1. Post a message in a Microsoft Teams channel, 2. Read customer accounts from Salesforce, 3. Read bookings from the company's own system, which has an API but no ready-made connector. Connectors: A. Custom connector, B. Standard connector, C. Premium connector.",
+  "explanation": "1 - B: Post a message in a Microsoft Teams channel goes with Standard connector. Microsoft Teams is a standard connector, so it needs no premium license.\n\n2 - C: Read customer accounts from Salesforce goes with Premium connector. Salesforce is a premium connector, so it needs a premium license.\n\n3 - A: Read bookings from the company's own system, which has an API but no ready-made connector goes with Custom connector. A maker builds a custom connector for a service that has an API but no prebuilt connector. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/8-describe-value-connectors-integrate-services-data\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the value of connectors to integrate services and data - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/connectors/teams/\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Teams connector | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/connectors/salesforce/\" target=\"_blank\" rel=\"noopener noreferrer\">Salesforce connector | Microsoft Learn</a><table class=\"info-table multi\" data-pic=\"kp-q77\" style=\"--c:#7c1d3f\"><caption>Which kind of connector</caption><thead><tr><th scope=\"col\">Kind</th><th scope=\"col\">When you use it</th><th scope=\"col\">Example</th></tr></thead><tbody><tr><th scope=\"row\">Standard</th><td data-label=\"When you use it\">A prebuilt connector that needs no premium license</td><td data-label=\"Example\">Microsoft Teams, SharePoint</td></tr><tr><th scope=\"row\">Premium</th><td data-label=\"When you use it\">A prebuilt connector that needs a premium license</td><td data-label=\"Example\">Salesforce, SQL Server</td></tr><tr><th scope=\"row\">Custom</th><td data-label=\"When you use it\">A service with an API and no prebuilt connector</td><td data-label=\"Example\">A company's own booking system</td></tr></tbody></table>",
   "testSet": 7,
   "options": [
    {
     "id": "a",
-    "text": "A standard connector",
-    "explanation": "This is incorrect. Standard connectors are prebuilt and cover widely used services."
+    "text": "1 - A, 2 - B, 3 - C",
+    "explanation": "This is incorrect. Post a message in a Microsoft Teams channel is matched with A here, but it belongs with B (Standard connector);\n\nRead customer accounts from Salesforce is matched with B here, but it belongs with C (Premium connector);\n\nRead bookings from the company's own system, which has an API but no ready-made connector is matched with C here, but it belongs with A (Custom connector)."
    },
    {
     "id": "b",
-    "text": "A premium connector",
-    "explanation": "This is incorrect. Premium connectors are prebuilt connectors for specialized enterprise services such as SAP ERP or Salesforce."
+    "text": "1 - B, 2 - C, 3 - A",
+    "explanation": "Correct. Post a message in a Microsoft Teams channel goes with B (Standard connector);\n\nRead customer accounts from Salesforce goes with C (Premium connector);\n\nRead bookings from the company's own system, which has an API but no ready-made connector goes with A (Custom connector)."
    },
    {
     "id": "c",
-    "text": "A custom connector",
-    "explanation": "Correct. A custom connector lets Power Platform talk to any service that exposes an API."
+    "text": "1 - C, 2 - B, 3 - A",
+    "explanation": "This is incorrect. Post a message in a Microsoft Teams channel is matched with C here, but it belongs with B (Standard connector);\n\nRead customer accounts from Salesforce is matched with B here, but it belongs with C (Premium connector)."
    },
    {
     "id": "d",
-    "text": "A trigger",
-    "explanation": "This is incorrect. A trigger is an event that starts a flow; it does not connect to a service by itself."
+    "text": "1 - B, 2 - A, 3 - C",
+    "explanation": "This is incorrect. Read customer accounts from Salesforce is matched with A here, but it belongs with C (Premium connector);\n\nRead bookings from the company's own system, which has an API but no ready-made connector is matched with C here, but it belongs with A (Custom connector)."
    }
   ],
   "correct": [
-   "c"
+   "b"
   ]
  },
  {
@@ -9375,25 +9375,35 @@
  },
  {
   "id": "q293",
-  "type": "truefalse",
+  "type": "single",
   "section": "Manage the Microsoft Power Platform environment",
-  "text": "A development team wants a safe place to test changes and occasionally reset or copy the environment without affecting production.<br><br>True or false: a sandbox environment is a non-production environment for development and testing, and it can be reset or copied without affecting production.",
-  "explanation": "A sandbox is a non-production environment. Because it can be reset or copied without affecting production, makers use it to build and test changes before moving them to a production environment. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-power-platform-administration-governance/3-describe-environments\" target=\"_blank\" rel=\"noopener noreferrer\">Describe Power Platform environments - Training | Microsoft Learn</a><table class=\"info-table multi\" data-pic=\"kp-q293\" style=\"--c:#836b2c\"><caption>Sandbox compared with production</caption><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Sandbox</th><th scope=\"col\">Production</th></tr></thead><tbody><tr><th scope=\"row\">Purpose</th><td data-label=\"Sandbox\">Development and testing</td><td data-label=\"Production\">Permanent, live business work</td></tr><tr><th scope=\"row\">Reset and copy</th><td data-label=\"Sandbox\">Offered, without affecting production</td><td data-label=\"Production\">Reset is a sandbox feature</td></tr><tr><th scope=\"row\">Control</th><td data-label=\"Sandbox\">Full control</td><td data-label=\"Production\">Full control</td></tr><tr><th scope=\"row\">Who builds there</th><td data-label=\"Sandbox\">Developers given the Environment Maker role</td><td data-label=\"Production\">Access managed by administrators</td></tr></tbody></table>",
+  "text": "A team looks after a sandbox environment in the Power Platform admin center and has three jobs to do.<br><br>Match each job to the environment action. Jobs: 1. Test a big update on a duplicate of the live apps and data, 2. Clear out the sandbox completely to start a new project, 3. Return the sandbox to how it was yesterday, before a change that went wrong. Actions: A. Reset, B. Restore a backup, C. Copy the production environment.",
+  "explanation": "1 - C: Test a big update on a duplicate of the live apps and data goes with Copy the production environment. Copying production over the sandbox gives a realistic place to test without touching the live environment.\n\n2 - A: Clear out the sandbox completely to start a new project goes with Reset. A reset deletes what is in the sandbox and sets it up again. Only sandbox environments can be reset.\n\n3 - B: Return the sandbox to how it was yesterday, before a change that went wrong goes with Restore a backup. A backup brings the environment back to an earlier point in time. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-power-platform-administration-governance/3-describe-environments\" target=\"_blank\" rel=\"noopener noreferrer\">Describe Power Platform environments - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/sandbox-environments\" target=\"_blank\" rel=\"noopener noreferrer\">Manage sandbox environments | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/copy-environment\" target=\"_blank\" rel=\"noopener noreferrer\">Copy an environment | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-platform/admin/backup-restore-environments\" target=\"_blank\" rel=\"noopener noreferrer\">Back up and restore environments | Microsoft Learn</a><table class=\"info-table multi\" data-pic=\"kp-q293\" style=\"--c:#836b2c\"><caption>Environment actions</caption><thead><tr><th scope=\"col\">Action</th><th scope=\"col\">What it does</th><th scope=\"col\">Use it when</th></tr></thead><tbody><tr><th scope=\"row\">Copy</th><td data-label=\"What it does\">Copies one environment over another</td><td data-label=\"Use it when\">You want to test against real apps and data</td></tr><tr><th scope=\"row\">Reset</th><td data-label=\"What it does\">Deletes and sets up a sandbox again</td><td data-label=\"Use it when\">You want to start over</td></tr><tr><th scope=\"row\">Restore</th><td data-label=\"What it does\">Brings back an earlier backup</td><td data-label=\"Use it when\">A change went wrong</td></tr></tbody></table>",
   "testSet": 7,
   "options": [
    {
     "id": "a",
-    "text": "TRUE",
-    "explanation": "Correct. Sandbox environments are intended for development and testing, and they can be reset or copied without affecting production."
+    "text": "1 - A, 2 - B, 3 - C",
+    "explanation": "This is incorrect. Test a big update on a duplicate of the live apps and data is matched with A here, but it belongs with C (Copy the production environment);\n\nClear out the sandbox completely to start a new project is matched with B here, but it belongs with A (Reset);\n\nReturn the sandbox to how it was yesterday, before a change that went wrong is matched with C here, but it belongs with B (Restore a backup)."
    },
    {
     "id": "b",
-    "text": "FALSE",
-    "explanation": "This is incorrect. Resetting or copying a sandbox does not affect production, which is why sandboxes suit development and testing."
+    "text": "1 - C, 2 - B, 3 - A",
+    "explanation": "This is incorrect. Clear out the sandbox completely to start a new project is matched with B here, but it belongs with A (Reset);\n\nReturn the sandbox to how it was yesterday, before a change that went wrong is matched with A here, but it belongs with B (Restore a backup)."
+   },
+   {
+    "id": "c",
+    "text": "1 - C, 2 - A, 3 - B",
+    "explanation": "Correct. Test a big update on a duplicate of the live apps and data goes with C (Copy the production environment);\n\nClear out the sandbox completely to start a new project goes with A (Reset);\n\nReturn the sandbox to how it was yesterday, before a change that went wrong goes with B (Restore a backup)."
+   },
+   {
+    "id": "d",
+    "text": "1 - B, 2 - A, 3 - C",
+    "explanation": "This is incorrect. Test a big update on a duplicate of the live apps and data is matched with B here, but it belongs with C (Copy the production environment);\n\nReturn the sandbox to how it was yesterday, before a change that went wrong is matched with C here, but it belongs with B (Restore a backup)."
    }
   ],
   "correct": [
-   "a"
+   "c"
   ]
  },
  {
