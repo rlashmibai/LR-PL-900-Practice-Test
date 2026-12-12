@@ -2215,14 +2215,14 @@
    },
    {
     "id": "d",
-    "text": "Agent Inventory in the Copilot Studio Kit",
+    "text": "Agent Inventory in the Copilot Agent Kit (formerly Copilot Studio Kit)",
     "explanation": "Correct. It gives tenant-wide visibility into agents across environments."
    }
   ],
   "correct": [
    "d"
   ],
-  "explanation": "The Copilot Studio Kit is installed separately. Its Agent Inventory shows details such as creation date, publish status and feature usage for each agent. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q70\" style=\"--c:#1350ae\"><caption>Agent Inventory</caption><tbody><tr><th scope=\"row\">Part of</th><td>The Copilot Studio Kit.</td></tr><tr><th scope=\"row\">Installation</th><td>The kit is installed separately as a solution.</td></tr><tr><th scope=\"row\">Scope</th><td>A tenant-wide view of agents across all environments, for administrators.</td></tr><tr><th scope=\"row\">Details shown</th><td>Creation date and publish status.</td></tr><tr><th scope=\"row\">Feature usage</th><td>Whether each agent uses knowledge sources or generative orchestration.</td></tr><tr><th scope=\"row\">Growth</th><td>Agent growth over time and adoption of AI features.</td></tr></tbody></table>",
+  "explanation": "The Copilot Agent Kit (formerly Copilot Studio Kit) is installed separately. Its Agent Inventory shows details such as creation date, publish status and feature usage for each agent. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/understand-features-copilot-studio-agents/monitor-agent-usage\" target=\"_blank\" rel=\"noopener noreferrer\">Describe how to monitor Copilot Studio agent usage and adoption - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"kp-q70\" style=\"--c:#1350ae\"><caption>Agent Inventory</caption><tbody><tr><th scope=\"row\">Part of</th><td>The Copilot Agent Kit.</td></tr><tr><th scope=\"row\">Installation</th><td>The kit is installed separately as a solution.</td></tr><tr><th scope=\"row\">Scope</th><td>A tenant-wide view of agents across all environments, for administrators.</td></tr><tr><th scope=\"row\">Details shown</th><td>Creation date and publish status.</td></tr><tr><th scope=\"row\">Feature usage</th><td>Whether each agent uses knowledge sources or generative orchestration.</td></tr><tr><th scope=\"row\">Growth</th><td>Agent growth over time and adoption of AI features.</td></tr></tbody></table>",
   "testSet": 4
  },
  {
@@ -5398,7 +5398,7 @@
  {
   "id": "q170",
   "type": "single",
-  "section": "Demonstrate the capabilities of Power Apps",
+  "section": "Describe the business value of Microsoft Power Platform",
   "text": "A council is building a Power Pages website for residents.<br><br>Match each building item to its purpose. Items: 1. Design studio, 2. Form, 3. List. Purposes: A. Collects information from a visitor into Dataverse, B. Displays several records in a grid on a page, C. The low-code workspace where the site is built.",
   "options": [
    {
@@ -5888,7 +5888,7 @@
   "id": "q185",
   "type": "single",
   "section": "Demonstrate the capabilities of Power Apps",
-  "text": "Your organization uses Dataverse for data management and wants an app to automate inventory tracking and reporting.<br><br>Which type of Power Apps app would you recommend?",
+  "text": "Your organization uses Dataverse for data management and wants an app for managing related inventory tables, with forms, views and dashboards generated from the data model.<br><br>Which type of Power Apps app would you recommend?",
   "options": [
    {
     "id": "a",
@@ -5909,7 +5909,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "Model-driven apps are tightly integrated with Dataverse and ideal for inventory tracking/reporting. B is for analytics, not app workflows. C could work but lacks built-in reporting features.",
+  "explanation": "Model-driven apps are tightly integrated with Dataverse and ideal for inventory tracking/reporting. B is for analytics, not app workflows. A canvas app is designed screen by screen and is not generated from the data model.",
   "testSet": 8
  },
  {
@@ -6649,7 +6649,7 @@
    {
     "id": "b",
     "text": "B. It is mainly used to create interactive dashboards and reports for business analytics",
-    "explanation": "While Microsoft Dataverse can be used to create interactive dashboards and reports for business analytics, its primary function in this case is to centralize and manage customer data across multiple systems, rather than solely focusing on analytics and reporting."
+    "explanation": "Interactive dashboards and reports for business analytics are the job of Power BI, which can use Dataverse data. In this case the need is to centralize and manage customer data across multiple systems."
    },
    {
     "id": "c",
@@ -6698,7 +6698,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "What is an environment in Power Platform? An environment is a dedicated space within Power Platform where your organization can store, manage, and share apps, data, flows, and agents. It acts as a container that helps separate solutions based on their purpose, security needs, or target audience.\n\nUse cases include: * Hosting all apps in a single environment * Creating separate environments for test and production * Assigning environments to specific teams or departments * Separating environments for global business branches\n\nWhat makes environments suitable for managing test and production apps? Environments can be configured independently, making them ideal for creating test and production versions of apps and databases. This allows teams to safely build and validate solutions in one environment before deploying them live in another.\n\nWhat is environment scope? Environment scope refers to the boundaries and restrictions tied to each environment. This includes: * Tenant Isolation: Each environment is created under a specific Microsoft Entra tenant and is accessible only to users within that tenant. * Geographic Binding: The environment is tied to a geographic location (e.g., United States), and all associated resources like apps, flows, databases which are hosted in datacenters in that region. * Data Access Restriction: Apps in an environment can only connect to data sources that reside within the same environment. Example: An app in the “Test” environment can only connect to the “Test” Dataverse database, not the “Dev” database.\n\nCan environments share or move resources? Yes. While environments are isolated by default, you can move resources between them. This supports app lifecycle needs like deploying from test to production.\n\nWhat is the role of Microsoft Dataverse in environments? Each environment can have zero or one Dataverse database, which acts as the storage layer for your apps and agents. Whether you can create a Dataverse database depends on: * Your Power Apps license * Your permission level in the environment\n\nWhat are the types of environments? Power Platform offers several environment types, each suited to different scenarios.\n\nWhat is the default environment? The default environment is automatically created for each Microsoft Entra tenant. It’s shared by all users within the tenant. New Power Apps users are added to the Maker role automatically. The environment is created in the region closest to the tenant’s default location.<img src=\"images/b3-image5.png\" alt=\"Reference diagram\">",
+  "explanation": "What is an environment in Power Platform? An environment is a dedicated space within Power Platform where your organization can store, manage, and share apps, data, flows, and agents. It acts as a container that helps separate solutions based on their purpose, security needs, or target audience.\n\nUse cases include: * Hosting all apps in a single environment * Creating separate environments for test and production * Assigning environments to specific teams or departments * Separating environments for global business branches\n\nWhat makes environments suitable for managing test and production apps? Environments can be configured independently, making them ideal for creating test and production versions of apps and databases. This allows teams to safely build and validate solutions in one environment before deploying them live in another.\n\nWhat is environment scope? Environment scope refers to the boundaries and restrictions tied to each environment. This includes: * Tenant Isolation: Each environment is created under a specific Microsoft Entra tenant and is accessible only to users within that tenant. * Geographic Binding: The environment is tied to a geographic location (e.g., United States), and all associated resources like apps, flows, databases which are hosted in datacenters in that region. * Data Access Restriction: Apps in an environment can only connect to data sources that reside within the same environment. Example: An app in the “Test” environment can only connect to the “Test” Dataverse database, not the “Dev” database.\n\nCan environments share or move resources? Yes. While environments are isolated by default, you can move resources between them. This supports app lifecycle needs like deploying from test to production.\n\nWhat is the role of Microsoft Dataverse in environments? Each environment can have zero or one Dataverse database, which acts as the storage layer for your apps and agents. Whether you can create a Dataverse database depends on: * Your Power Apps license * Your permission level in the environment\n\nWhat are the types of environments? Power Platform offers several environment types, each suited to different scenarios.\n\nWhat is the default environment? The default environment is automatically created for each Microsoft Entra tenant. It’s shared by all users within the tenant. New Power Apps users are added to the Maker role automatically. The environment is created in the region closest to the tenant’s default location.<table class=\"info-table\" data-pic=\"b3-image5\" style=\"--c:#1f3a5c\"><caption>Environment types</caption><thead><tr><th scope=\"col\">Type</th><th scope=\"col\">Purpose</th></tr></thead><tbody><tr><th scope=\"row\">Production</th><td>Permanent, live business work</td></tr><tr><th scope=\"row\">Default</th><td>Created automatically for each tenant and shared by all its users</td></tr><tr><th scope=\"row\">Sandbox</th><td>Development and testing; can be copied and reset</td></tr><tr><th scope=\"row\">Trial</th><td>Short-term testing; expires after 30 days</td></tr><tr><th scope=\"row\">Developer</th><td>The owner's own development work; unmanaged developer environments are deprecated</td></tr><tr><th scope=\"row\">Dataverse for Teams</th><td>Apps built inside a team; deprecated</td></tr></tbody></table>",
   "testSet": 8
  },
  {
@@ -9792,7 +9792,7 @@
    },
    {
     "id": "d",
-    "text": "The Agent Inventory, once the Copilot Agent Kit is installed",
+    "text": "The Agent Inventory, once the Copilot Agent Kit (formerly Copilot Studio Kit) is installed",
     "explanation": "This is incorrect. The Agent Inventory gives administrators a tenant-wide view of agents and is not a satisfaction page."
    }
   ],
@@ -14070,7 +14070,7 @@
    },
    {
     "id": "c",
-    "text": "The Agent Inventory in the Copilot Studio Kit",
+    "text": "The Agent Inventory in the Copilot Agent Kit (formerly Copilot Studio Kit)",
     "explanation": "This is incorrect. The inventory lists agents across the tenant; it is not for testing a change."
    },
    {
@@ -14611,7 +14611,7 @@
    {
     "id": "c",
     "text": "C) To encrypt all application data",
-    "explanation": "Role-Based Access Control (RBAC) does not primarily focus on encrypting application data. While encryption can be a security measure within RBAC, its main function is to control user access based on predefined roles and permissions."
+    "explanation": "Role-Based Access Control (RBAC) does not primarily focus on encrypting application data. Encryption is a separate security measure and is not part of RBAC. RBAC controls user access based on roles and permissions."
    },
    {
     "id": "d",
@@ -14622,7 +14622,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "Role-based access control (RBAC) allows administrators to assign security roles to users that define what actions they can perform and what data they can access. For example, a \"System Administrator\" role might grant full control over all resources, while a \"Basic User\" role might allow viewing specific records but not making changes. RBAC operates at multiple levels: Environment-level access: Controls access to apps, flows, and resources within specific environments, such as development or production. App-level access: Restricts access to individual apps or components within an environment. Record-level access: Provides granular control over who can view, edit, or delete specific records. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-power-platform-administration-governance/2-describe-microsoft-power-platform-security-model\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the Power Platform security model - Training | Microsoft Learn</a>",
+  "explanation": "Role-based access control (RBAC) allows administrators to assign security roles to users that define what actions they can perform and what data they can access. For example, a \"System Administrator\" role might grant full control over all resources, while a \"Basic User\" role lets someone run an app and do common tasks on the records they own. RBAC operates at multiple levels: Environment-level access: Controls access to apps, flows, and resources within specific environments, such as development or production. App-level access: Restricts access to individual apps or components within an environment. Record-level access: Provides granular control over who can view, edit, or delete specific records. References: <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-power-platform-administration-governance/2-describe-microsoft-power-platform-security-model\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the Power Platform security model - Training | Microsoft Learn</a>",
   "testSet": 8
  },
  {
@@ -15718,7 +15718,7 @@
    },
    {
     "id": "b",
-    "text": "All flow templates do not need any modifications before their run",
+    "text": "All flow templates can run without any modifications",
     "explanation": "This statement is incorrect as flow templates may require modifications before they can be successfully run. Depending on the specific requirements of the workflow, adjustments to the template may be necessary."
    },
    {
@@ -15734,7 +15734,7 @@
    {
     "id": "e",
     "text": "A flow should have a trigger",
-    "explanation": "This statement is correct as a flow in Power Automate must have a trigger to initiate the workflow. The trigger defines the event or condition that starts the flow's execution."
+    "explanation": "This statement is correct as a cloud flow in Power Automate must have a trigger to initiate the workflow. The trigger defines the event or condition that starts the flow's execution."
    }
   ],
   "correct": [
@@ -15742,7 +15742,7 @@
    "c",
    "e"
   ],
-  "explanation": "Correct statements about Power Automate operations: A flow can contain a condition that defines two possible actions = Flows can include conditional logic to determine different execution paths. Flows use connectors to access data sources' triggers and actions = Connectors provide the link between Power Automate and various apps, enabling data retrieval and automation. A flow should have a trigger = Every flow needs a trigger to start the automation process, whether manually, automatically, or scheduled. Why others are wrong? All flow templates do not need any modifications before their run = Many templates require customization to work with specific business processes or connected apps. You need to use automated flow for the button click in your application = Instant flows (not automated flows) are better suited for button-triggered actions in apps. References <a href=\"https://learn.microsoft.com/en-us/power-automate/flow-types\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/power-automate/flow-types</a>",
+  "explanation": "Correct statements about Power Automate operations: A flow can contain a condition that defines two possible actions = Flows can include conditional logic to determine different execution paths. Flows use connectors to access data sources' triggers and actions = Connectors provide the link between Power Automate and various apps, enabling data retrieval and automation. A flow should have a trigger = Every cloud flow needs a trigger to start the automation process, whether manually, automatically, or scheduled. Why others are wrong? All flow templates can run without any modifications = Many templates require customization to work with specific business processes or connected apps. You need to use automated flow for the button click in your application = Instant flows (not automated flows) are better suited for button-triggered actions in apps. References <a href=\"https://learn.microsoft.com/en-us/power-automate/flow-types\" target=\"_blank\" rel=\"noopener noreferrer\">https://learn.microsoft.com/en-us/power-automate/flow-types</a>",
   "testSet": 8
  },
  {
@@ -17372,7 +17372,7 @@
   "correct": [
    "d"
   ],
-  "explanation": "1 - B: Click buttons in a Windows accounting program goes with UI automation. UI automation works with windows and desktop applications.\n\n2 - C: Fill in fields on a supplier web page goes with Browser automation. Browser automation works with web pages.\n\n3 - A: Read cells from a monthly workbook goes with Excel actions. Excel actions read and write workbooks. References: <a href=\"https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/uiautomation\" target=\"_blank\" rel=\"noopener noreferrer\">UI automation actions reference - Power Automate | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/webautomation\" target=\"_blank\" rel=\"noopener noreferrer\">Browser automation actions reference - Power Automate | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/excel\" target=\"_blank\" rel=\"noopener noreferrer\">Excel actions reference - Power Automate | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-microsoft-power-automate-components/3-describe-use-cases-cloud-desktop-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for cloud and desktop flows - Training | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/training/modules/build-microsoft-power-automate-flow/9-build-basic-desktop-flow-use-record-copilot\" target=\"_blank\" rel=\"noopener noreferrer\">Build a basic desktop flow by using Record with Copilot - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"new-8.47\" style=\"--c:#1f513d\"><caption>Desktop flows and their actions</caption><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">What it does</th></tr></thead><tbody><tr><th scope=\"row\">Desktop flow</th><td>Uses robotic process automation to act like a person on screen: clicking buttons, filling in forms, reading spreadsheets</td></tr><tr><th scope=\"row\">When to use it</th><td>For installed or legacy applications with no API or cloud connector, and for taking data from websites</td></tr><tr><th scope=\"row\">UI automation actions</th><td>Work with Windows and desktop applications</td></tr><tr><th scope=\"row\">Browser automation actions</th><td>Work with web pages; start with a Launch browser action</td></tr><tr><th scope=\"row\">Excel actions</th><td>Read and write cells in Excel workbooks</td></tr><tr><th scope=\"row\">Record with Copilot</th><td>Builds a desktop flow while you show and describe the task</td></tr></tbody></table>",
+  "explanation": "1 - B: Click buttons in a Windows accounting program goes with UI automation. UI automation works with windows and desktop applications.\n\n2 - C: Fill in fields on a supplier web page goes with Browser automation. Browser automation works with web pages.\n\n3 - A: Read cells from a monthly workbook goes with Excel actions. Excel actions read and write workbooks. References: <a href=\"https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/uiautomation\" target=\"_blank\" rel=\"noopener noreferrer\">UI automation actions reference - Power Automate | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/webautomation\" target=\"_blank\" rel=\"noopener noreferrer\">Browser automation actions reference - Power Automate | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/excel\" target=\"_blank\" rel=\"noopener noreferrer\">Excel actions reference - Power Automate | Microsoft Learn</a> <a href=\"https://learn.microsoft.com/en-us/training/modules/identify-microsoft-power-automate-components/3-describe-use-cases-cloud-desktop-flows\" target=\"_blank\" rel=\"noopener noreferrer\">Describe use cases for cloud and desktop flows - Training | Microsoft Learn</a><table class=\"info-table\" data-pic=\"new-8.47\" style=\"--c:#1f513d\"><caption>Desktop flows and their actions</caption><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">What it does</th></tr></thead><tbody><tr><th scope=\"row\">Desktop flow</th><td>Uses robotic process automation to act like a person on screen: clicking buttons, filling in forms, reading spreadsheets</td></tr><tr><th scope=\"row\">When to use it</th><td>For installed or legacy applications with no API or cloud connector, and for taking data from websites</td></tr><tr><th scope=\"row\">UI automation actions</th><td>Work with Windows and desktop applications</td></tr><tr><th scope=\"row\">Browser automation actions</th><td>Work with web pages; start with a Launch browser action</td></tr><tr><th scope=\"row\">Excel actions</th><td>Read and write cells in Excel workbooks</td></tr><tr><th scope=\"row\">Recorder</th><td>Captures your mouse and keyboard actions and turns them into desktop flow steps</td></tr></tbody></table>",
   "testSet": 8
  },
  {
