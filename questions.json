@@ -1230,7 +1230,7 @@
    {
     "id": "d",
     "text": "Export from the default environment and import to the production environment.",
-    "explanation": "Exporting from the default environment and importing to the production environment is the correct method to move an app from one environment to another. This process ensures that all configurations, data, and dependencies are transferred along with the app to the production environment for seamless functionality."
+    "explanation": "Exporting from the default environment and importing to the production environment is the correct method to move an app from one environment to another. This process packages the app and its dependent components and moves them to the production environment."
    }
   ],
   "correct": [
@@ -3881,7 +3881,7 @@
   "correct": [
    "b"
   ],
-  "explanation": "<strong>Sharing Canvas Apps with External Users</strong>\n\n<strong>Requirements:</strong> * The external user must be added as a Guest in the organization’s Microsoft Entra ID (formerly Azure Active Directory). * The external user must be assigned a Power Apps license (either provided by the organization or through their own license).\n\n<strong>How It Works:</strong> Once added to Entra ID as a guest and licensed, the external user can access the shared app just like internal users. Permissions and licensing must be properly configured to ensure secure access. This process enables organizations to collaborate with external partners, vendors, or clients while maintaining security.\n\n<strong>Key Points:</strong> * Guest access is managed through Microsoft Entra ID, ensuring secure identity and access management. * Licensing is mandatory - without a Power Apps license, the guest cannot use the app. * External sharing is more restrictive than internal sharing, requiring both guest setup and licensing.\n\nKey point: Practise scenarios on sharing apps with external users.",
+  "explanation": "<strong>Sharing Canvas Apps with External Users</strong>\n\n<strong>Requirements:</strong> * The external user must be added as a Guest in the organization’s Microsoft Entra ID (formerly Azure Active Directory). * The external user must be assigned a Power Apps license (either provided by the organization or through their own license).\n\n<strong>How It Works:</strong> Once added to Entra ID as a guest and licensed, the external user can access the shared app just like internal users. Permissions and licensing must be properly configured to ensure secure access. This process enables organizations to collaborate with external partners, vendors, or clients while maintaining security.\n\n<strong>Key Points:</strong> * Guest access is managed through Microsoft Entra ID, ensuring secure identity and access management. * Licensing is mandatory - without a license that includes Power Apps use rights, the guest cannot use the app. * External sharing is more restrictive than internal sharing, requiring both guest setup and licensing.\n\nKey point: Practise scenarios on sharing apps with external users.",
   "testSet": 6
  },
  {
@@ -3959,7 +3959,7 @@
    {
     "id": "c",
     "text": "C. Elimination of governance requirements",
-    "explanation": "While governance requirements may be streamlined or simplified with the use of Copilot Studio, the primary value of the tool is not the elimination of governance requirements. Its main focus is on accelerating agent deployment through low-code development."
+    "explanation": "Governance requirements still apply: a Copilot Studio agent inherits the security model of its environment and is subject to DLP policies. The primary value of the tool is not the elimination of governance requirements. Its main focus is on accelerating agent deployment through low-code development."
    },
    {
     "id": "d",
@@ -3970,7 +3970,7 @@
   "correct": [
    "a"
   ],
-  "explanation": "A. Low-code development that accelerates agent creation - Correct Copilot Studio provides a low-code/no-code environment. This means business users and citizen developers can build agents quickly without needing advanced coding skills. Instead of months of traditional development, agents can be created and deployed in days. This is the primary value of Copilot Studio in this scenario. B. Automatic replacement of APIs - Wrong Copilot Studio integrates with APIs and external systems through Tools or MCP Servers. It does not automatically replace APIs - developers still configure integrations. This does not explain the speed of agent creation. C. Elimination of governance requirements - Wrong Governance is still required in Copilot Studio (security roles, Dataverse permissions, compliance). Copilot Studio does not eliminate governance; it works within Microsoft’s governance framework. D. Automatic deployment to all channels - Wrong Agents can be published to multiple Channels (Teams, Website, Outlook, etc.), but deployment is not automatic to all channels. You choose where to publish. This is a feature, but not the primary value for rapid deployment.",
+  "explanation": "A. Low-code development that accelerates agent creation - Correct Copilot Studio provides a low-code/no-code environment. This means business users and citizen developers can build agents quickly without needing advanced coding skills. Instead of months of traditional development, agents can be created and deployed in days. This is the primary value of Copilot Studio in this scenario. B. Automatic replacement of APIs - Wrong Copilot Studio integrates with APIs and external systems through Tools or MCP Servers. It does not automatically replace APIs - developers still configure integrations. This does not explain the speed of agent creation. C. Elimination of governance requirements - Wrong Governance is still required in Copilot Studio (security roles, Dataverse permissions, compliance). Copilot Studio does not eliminate governance; it works within Microsoft’s governance framework. D. Automatic deployment to all channels - Wrong Agents can be published to multiple Channels (Teams, Website, SharePoint, etc.), but deployment is not automatic to all channels. You choose where to publish. This is a feature, but not the primary value for rapid deployment.",
   "testSet": 6
  },
  {
@@ -4383,33 +4383,33 @@
   "id": "q138",
   "type": "single",
   "section": "Describe features and capabilities of agents in Microsoft Copilot Studio",
-  "text": "A company building a customer service agent in Copilot Studio wants the conversation to restart if the agent fails to understand the user after several tries.<br><br>Which capability handles that?",
+  "text": "A company is building a customer service agent in Copilot Studio. If the agent still cannot understand a user after a couple of tries, it should hand the conversation over to a person.<br><br>Which capability handles that?",
   "options": [
    {
     "id": "a",
     "text": "A. Knowledge Sources",
-    "explanation": "Knowledge Sources in Microsoft Copilot Studio are used to provide the agent with information and resources to answer user queries. While important for providing accurate responses, it does not directly address the need for restarting the conversation when the agent cannot understand a user's message after several attempts."
+    "explanation": "Knowledge Sources give the agent information to answer questions. They do not decide what happens when the agent cannot understand a user, and they do not hand the conversation over to a person."
    },
    {
     "id": "b",
     "text": "B. Fallback or Escalation system topic",
-    "explanation": "Configuring a Fallback or Escalation system topic in Microsoft Copilot Studio allows the conversation to restart when the agent cannot understand a user's message after several attempts. This capability ensures a seamless user experience by providing a mechanism to handle communication breakdowns effectively."
+    "explanation": "The Fallback system topic runs when the agent cannot match a message to a topic and asks the user to try again. If the agent still does not understand, it redirects to the Escalate system topic, which is used to bring in a person."
    },
    {
     "id": "c",
     "text": "C. Generative Answers",
-    "explanation": "Generative Answers in Microsoft Copilot Studio use generative AI to answer questions from connected knowledge sources. While useful for answering more questions, it does not specifically address the requirement of restarting the conversation when the agent cannot understand a user's message after several attempts."
+    "explanation": "Generative Answers use generative AI to answer questions from connected knowledge sources. They help the agent answer more questions, but they do not hand the conversation over to a person."
    },
    {
     "id": "d",
     "text": "D. Channels",
-    "explanation": "Channels in Microsoft Copilot Studio refer to the communication channels through which the agent interacts with users, such as text messaging, voice calls, or chat interfaces. While important for determining the communication medium, it does not directly relate to the capability of restarting the conversation when the agent cannot understand a user's message after several attempts."
+    "explanation": "Channels are where the agent is published, such as Microsoft Teams or a website. They do not control what happens when the agent cannot understand a user."
    }
   ],
   "correct": [
    "b"
   ],
-  "explanation": "Copilot Studio includes system topics that handle specific situations, such as greetings, escalation, and unrecognized user input. The fallback or escalation topic can be configured to: Ask the user to rephrase the question. Redirect the user to another topic. Escalate to a human agent. Restart the conversation flow. This helps improve the user experience when the agent cannot determine the user's intent. Why the other options are incorrect A. Knowledge Sources Knowledge Sources provide information that the agent can use to answer questions. They do not control what happens when the user's input is not understood. C. Generative Answers Generative Answers help the agent answer questions from websites and documents. They do not manage conversation restart behavior. D. Channels Channels determine where the agent is published, such as Microsoft Teams or a website. They do not control conversation flow.",
+  "explanation": "Copilot Studio includes system topics for common situations. The Fallback system topic handles messages the agent cannot understand: it asks the user to rephrase, and after two tries it redirects to the Escalate system topic, which is where the handover to a person is set up. Why the other options are incorrect A. Knowledge Sources Knowledge Sources provide information for answers. They do not control what happens when the user is not understood. C. Generative Answers Generative Answers help the agent answer questions from websites and documents. They do not hand the conversation over to a person. D. Channels Channels determine where the agent is published, such as Microsoft Teams or a website. They do not control the conversation flow.",
   "testSet": 6
  },
  {
@@ -8052,7 +8052,7 @@
    {
     "id": "a",
     "text": "It provides an additional layer of security by requiring users to verify their identity through multiple factors, reducing the risk of unauthorized access",
-    "explanation": "Multifactor authentication in the Power Platform security model enhances security by requiring users to provide multiple forms of verification before accessing apps. This reduces the risk of unauthorized access, as it adds an extra layer of protection beyond just a username and password. <a href=\"https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/administration/conditional-access-and-multi-factor-authentication-in-flow\" target=\"_blank\" rel=\"noopener noreferrer\">Conditional access and multifactor authentication in Power Automate (Flow) - Power Automate | Microsoft Learn</a>"
+    "explanation": "Multifactor authentication in the Power Platform security model enhances security by requiring users to provide multiple forms of verification before accessing apps. This reduces the risk of unauthorized access, as it adds an extra layer of protection beyond just a username and password. <a href=\"https://learn.microsoft.com/en-us/training/modules/describe-microsoft-power-platform-administration-governance/2-describe-microsoft-power-platform-security-model\" target=\"_blank\" rel=\"noopener noreferrer\">Describe the Microsoft Power Platform security model - Training | Microsoft Learn</a>"
    },
    {
     "id": "b",
@@ -10647,7 +10647,7 @@
    {
     "id": "b",
     "text": "B. Publish the finished site to production automatically without any review.",
-    "explanation": "Copilot in Power Pages does not publish a site on its own. Its design studio is available while a site is in private mode, so AI-generated content is not published automatically, and the maker reviews the suggested updates and can undo them."
+    "explanation": "Copilot in Power Pages does not publish a site on its own. Generated pages and text appear as a preview that the maker reviews, edits and adds to the site, and the maker decides when to make the site public, so AI-generated content is not published automatically."
    },
    {
     "id": "c",
@@ -10665,7 +10665,7 @@
    "c",
    "d"
   ],
-  "explanation": "A. Generate site pages and layouts: Copilot can create new pages by interpreting natural language instructions. B. Publish the site automatically: Copilot works while the site is in private mode and the maker reviews its suggested updates, so nothing is published without review. C. Suggest themes and styles: Copilot can recommend branding elements like colors and fonts to match your description. D. Edit existing content: Copilot helps modify text and layouts interactively.",
+  "explanation": "A. Generate site pages and layouts: Copilot can create new pages by interpreting natural language instructions. B. Publish the site automatically: Copilot generates previews that the maker reviews and adds, and the maker decides when to make the site public, so nothing is published without review. C. Suggest themes and styles: Copilot can recommend branding elements like colors and fonts to match your description. D. Edit existing content: Copilot helps modify text and layouts interactively.",
   "testSet": 6
  },
  {
