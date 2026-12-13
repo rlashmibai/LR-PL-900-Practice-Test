@@ -1,10 +1,18 @@
-# PL-900 Microsoft Power Platform Fundamentals Practice Test
+# Free PL-900 Power Platform Fundamentals Practice Test & Mock Test
 
-A free online PL-900 practice test created by Lashmi Bai Ravindrapandian to help learners prepare for the Microsoft Power Platform Fundamentals (PL-900) certification exam.
+A free online PL-900 practice test and mock test created by Lashmi Bai Ravindrapandian to help learners prepare for the Microsoft Power Platform Fundamentals (PL-900) certification exam.
 
 **Practice Online:** [PL-900 Practice Test](https://tinyurl.com/LR-PL-900-Practice-Test)
 
 The practice application is designed to help you test your Power Platform knowledge, identify areas that need more attention, and build confidence before taking the actual exam.
+
+## What You Get
+
+- 600 free PL-900 practice questions with detailed explanations
+- 12 PL-900 practice tests with 50 questions each
+- Timed mock tests (Timed Mode), and Practice Mode with the answer after each question
+- PL-900 practice by topic and a score breakdown by topic
+- No sign-up and no subscription, on phone or computer
 
 ## What This Practice Test Covers
 

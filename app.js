@@ -152,6 +152,9 @@ function show(viewId, fromHistory) {
   document.querySelectorAll(".view").forEach((v) => v.classList.remove("active"));
   document.getElementById(viewId).classList.add("active");
   document.querySelector(".container").classList.toggle("wide", viewId === "view-test");
+  // No "Start" button in the header while a test is running or paused, so a
+  // stray click can't walk away from it.
+  document.getElementById("headerStartBtn").hidden = viewId === "view-test" || viewId === "view-paused-test";
   // Switching views doesn't reset scroll position on its own — without this,
   // starting a test (or any other view switch) from partway down a long page
   // (e.g. the Choose Test grid) leaves the new view rendering mid-page instead
@@ -1129,6 +1132,7 @@ async function boot() {
   // screenshots, above the copyright note) so a visitor who scrolls all the
   // way down doesn't have to scroll back up to start.
   document.getElementById("homeReadyBtnBottom").addEventListener("click", goToChooseTest);
+  document.getElementById("headerStartBtn").addEventListener("click", goToChooseTest);
   document.getElementById("chooseTestGoHomeBtn").addEventListener("click", () => show("view-home"));
   document.getElementById("clearHistoryBtn").addEventListener("click", async () => {
     if (!(await showConfirm("Delete all your past attempts from this browser? This cannot be undone."))) return;

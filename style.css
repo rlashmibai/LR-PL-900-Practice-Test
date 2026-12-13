@@ -64,6 +64,14 @@ input, textarea {
   .app-header-title { display: none; }
 }
 
+/* "Start Free Practice Test" sits before About Me; on a phone it takes its own row. */
+.app-header .header-start-btn { margin-left: auto; background: #1b8f96; flex-shrink: 0; }
+.app-header .header-start-btn:hover { background: #156d73; }
+@media (max-width: 720px) {
+  .app-header { flex-wrap: wrap; }
+  .app-header .header-start-btn { order: 3; flex-basis: 100%; margin-left: 0; }
+}
+
 .app-header-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
 
 .header-nav-btn {
@@ -132,7 +140,9 @@ h3 { margin: 18px 0 8px; font-size: 1rem; }
 }
 
 .hero-card { background: linear-gradient(135deg, var(--accent-light), #ffffff); border-color: var(--accent); }
-.hero-card > h2, .hero-card > .hero-sub { text-align: center; }
+.hero-card > h1, .hero-card > h2, .hero-card > .hero-sub { text-align: center; }
+/* The home page heading is an h1 for search engines, sized like the h2s. */
+.hero-card > h1 { font-size: 1.5em; margin-top: 0; font-weight: 800; letter-spacing: -0.01em; }
 .hero-badges { justify-content: center; }
 .hero-grid { display: grid; grid-template-columns: minmax(240px, 360px) 1fr; gap: 28px; align-items: center; margin-bottom: 28px; }
 .hero-grid-second { margin-bottom: 20px; }
@@ -143,7 +153,7 @@ h3 { margin: 18px 0 8px; font-size: 1rem; }
 .hero-text-list { margin: 0; padding-left: 22px; }
 .hero-text-list li { margin-bottom: 4px; }
 .hero-closing { padding-top: 4px; }
-.hero-closing .btn-row { flex-wrap: nowrap; gap: 16px; }
+.hero-closing .btn-row { flex-wrap: nowrap; gap: 16px; justify-content: center; }
 @media (max-width: 560px) {
   .hero-closing .btn-row { flex-wrap: wrap; }
 }
