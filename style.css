@@ -144,6 +144,18 @@ h3 { margin: 18px 0 8px; font-size: 1rem; }
 /* The home page heading is an h1 for search engines, sized like the h2s. */
 .hero-card > h1 { font-size: 1.5em; margin-top: 0; font-weight: 800; letter-spacing: -0.01em; }
 .hero-badges { justify-content: center; }
+
+/* Photo beside the text on About Me and Contact Me; above it on a phone. */
+.profile-row { display: flex; gap: 28px; align-items: center; }
+.profile-photo {
+  width: 200px; height: 200px; flex-shrink: 0; object-fit: cover;
+  border-radius: 50%; border: 3px solid var(--accent);
+}
+.profile-row > div > :first-child { margin-top: 0; }
+@media (max-width: 640px) {
+  .profile-row { flex-direction: column; gap: 12px; }
+  .profile-photo { width: 160px; height: 160px; }
+}
 .hero-grid { display: grid; grid-template-columns: minmax(240px, 360px) 1fr; gap: 28px; align-items: center; margin-bottom: 28px; }
 .hero-grid-second { margin-bottom: 20px; }
 .hero-image { width: 100%; height: auto; object-fit: contain; border-radius: 10px; border: 1px solid var(--border); display: block; background: #fff; }
