@@ -799,6 +799,12 @@
       window.addEventListener("load", () => {
         navigator.serviceWorker.register("sw.js").catch((err) => console.warn("SW registration failed:", err));
       });
+      // The installed app saves every question picture for offline use. A normal
+      // browser visit does not, to spare the visitor's mobile data.
+      const savePictures = () =>
+        navigator.serviceWorker.ready.then((reg) => reg.active && reg.active.postMessage("save-pictures"));
+      if (window.matchMedia("(display-mode: standalone)").matches || navigator.standalone) savePictures();
+      window.addEventListener("appinstalled", savePictures);
     }
   </script>
 </body>

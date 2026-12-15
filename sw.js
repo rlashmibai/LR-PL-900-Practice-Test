@@ -1,7 +1,9 @@
 // Minimal service worker: caches the app shell so the site is installable
 // and works offline for a repeat visitor. Bump CACHE_NAME when app files change
 // to force clients to pick up the new version.
-const CACHE_NAME = "pl900-shell-v141";
+const CACHE_NAME = "pl900-shell-v142";
+// Question pictures. Kept across releases so they are not downloaded again each time.
+const PICTURE_CACHE = "pl900-pictures";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -34,13 +36,40 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
+      // Other sites on this web address (PL-300) keep their own caches: only
+      // remove old PL-900 ones.
+      .then((keys) =>
+        Promise.all(keys.filter((k) => k.startsWith("pl900-shell-") && k !== CACHE_NAME).map((k) => caches.delete(k)))
+      )
       .then(() => self.clients.claim())
   );
 });
 
-// Network-first for questions.json (so new questions show up promptly),
-// cache-first for everything else in the app shell.
+// The installed app asks for every question picture to be saved, so explanations
+// still show them offline. Pictures already saved are skipped.
+async function savePictures() {
+  const shell = await caches.open(CACHE_NAME);
+  const questions = (await shell.match("./questions.json")) || (await fetch("questions.json"));
+  const text = await questions.text();
+  const names = [...new Set(text.match(/images\/[\w.-]+\.(?:png|jpe?g|webp|gif|svg)/g) || [])];
+  const cache = await caches.open(PICTURE_CACHE);
+  for (const name of names) {
+    if (await cache.match(name)) continue;
+    try {
+      const res = await fetch(name);
+      if (res.ok) await cache.put(name, res);
+    } catch (err) {
+      // Connection dropped: the rest are picked up the next time the app opens.
+    }
+  }
+}
+
+self.addEventListener("message", (event) => {
+  if (event.data === "save-pictures") event.waitUntil(savePictures());
+});
+
+// Network-first for questions.json and question pictures (so changes show up
+// promptly), cache-first for everything else in the app shell.
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== location.origin) return;
@@ -51,6 +80,22 @@ self.addEventListener("fetch", (event) => {
         .then((res) => {
           const copy = res.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          return res;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
+  // A picture seen once is kept, so it also shows offline.
+  if (url.pathname.includes("/images/")) {
+    event.respondWith(
+      fetch(event.request)
+        .then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(PICTURE_CACHE).then((cache) => cache.put(event.request, copy));
+          }
           return res;
         })
         .catch(() => caches.match(event.request))
