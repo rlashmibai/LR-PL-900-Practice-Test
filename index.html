@@ -19,7 +19,7 @@
   <link rel="manifest" href="manifest.json" />
   <meta name="theme-color" content="#3D3A7A" />
   <link rel="icon" href="icons/icon-192.png" />
-  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="LR PL900" />
@@ -31,13 +31,16 @@
 <body>
   <header class="app-header">
     <div class="app-brand" id="appHomeLink" role="button" tabindex="0">🏠 LR PL900<span class="brand-rest"> Practice Test</span></div>
-    <div class="app-header-title">Microsoft Power Platform Fundamentals PL-900 Practice Test</div>
-    <button class="header-nav-btn header-start-btn" id="headerStartBtn" type="button">Start Free Practice Test</button>
-    <div class="app-header-right">
+    <div class="app-header-title">Microsoft Power Platform Fundamentals PL-900</div>
+    <button class="header-menu-btn" id="headerMenuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerMenu">☰</button>
+    <nav class="header-menu" id="headerMenu" aria-label="Main menu">
+      <button class="header-nav-btn header-start-btn" id="headerStartBtn" type="button">Start Free Practice Test</button>
+      <button class="header-nav-btn install-app-btn" id="headerInstallBtn" type="button" hidden>Install App</button>
       <button class="header-nav-btn" id="headerAboutBtn" type="button">About Me</button>
       <button class="header-nav-btn" id="headerContactBtn" type="button">Contact Me</button>
-    </div>
+    </nav>
   </header>
+  <div id="installToast" class="install-toast" role="status" hidden></div>
 
   <button id="backToTopBtn" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">▲</button>
 
@@ -88,6 +91,7 @@
           <p>This practice test is aligned to the official Microsoft <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900" target="_blank" rel="noopener">PL-900 study guide</a> of July 24, 2026, reflecting its emphasis on AI capabilities, Copilot Studio, and Power Platform administration and governance.</p>
           <div class="btn-row">
             <button id="homeReadyBtn" class="btn brand-a">Start Free Practice Test</button>
+            <button type="button" class="btn brand-b install-app-btn" hidden>Install App</button>
           </div>
         </div>
       </div>
@@ -442,6 +446,7 @@
 
       <div class="btn-row home-bottom-cta">
         <button id="homeReadyBtnBottom" class="btn brand-a">Start Free Practice Test</button>
+        <button type="button" class="btn brand-b install-app-btn" hidden>Install App</button>
       </div>
 
       <p class="copyright-note">&copy; 2026 Lashmi Bai Ravindrapandian. All rights reserved. &middot; Last Updated: Aug 2026</p>
@@ -739,6 +744,21 @@
   <!-- Custom confirm dialog: replaces the native browser confirm() for
        leave/cancel/submit-test prompts, which felt jarring and inconsistent
        with the rest of the app (especially on mobile). -->
+  <!-- iPhone and iPad: Apple gives no one-tap install, so this shows the steps. -->
+  <div id="installHelpOverlay" class="modal-overlay hidden">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="installHelpTitle">
+      <h3 id="installHelpTitle">Add LR PL900 to your Home Screen</h3>
+      <ol class="install-steps">
+        <li>Tap the <strong>Share</strong> button (the square with an arrow).</li>
+        <li>Scroll down and tap <strong>Add to Home Screen</strong>.</li>
+        <li>Tap <strong>Add</strong>.</li>
+      </ol>
+      <div class="btn-row modal-actions">
+        <button type="button" id="installHelpCloseBtn" class="btn">Got it</button>
+      </div>
+    </div>
+  </div>
+
   <div id="confirmModalOverlay" class="modal-overlay hidden">
     <div class="modal-card">
       <p class="modal-message" id="confirmModalMessage"></p>

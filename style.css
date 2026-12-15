@@ -60,19 +60,40 @@ input, textarea {
   flex: 1; padding: 0 16px; letter-spacing: -0.01em;
 }
 /* The long middle title only fits on a wide, reasonably tall screen. */
-@media (max-width: 1100px), (max-height: 500px) {
+@media (max-width: 1279px), (max-height: 500px) {
   .app-header-title { display: none; }
 }
 
-/* "Start Free Practice Test" sits before About Me; on a phone it takes its own row. */
-.app-header .header-start-btn { margin-left: auto; background: #1b8f96; flex-shrink: 0; }
+/* Header buttons: one row on a laptop; a menu behind the ☰ button on phones and
+   upright tablets (1000px and narrower), where they no longer fit. */
+.header-menu { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.header-menu-btn { display: none; }
+.app-header .header-start-btn { background: #1b8f96; }
 .app-header .header-start-btn:hover { background: #156d73; }
-@media (max-width: 720px) {
-  .app-header { flex-wrap: wrap; }
-  .app-header .header-start-btn { order: 3; flex-basis: 100%; margin-left: 0; }
+.install-app-btn[hidden] { display: none !important; }
+/* No Start or Install button in the header while a test is running or paused. */
+body.test-active #headerStartBtn, body.test-active #headerInstallBtn { display: none !important; }
+@media (max-width: 1000px) {
+  .header-menu-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 44px; height: 44px; flex-shrink: 0; padding: 0;
+    background: rgba(255, 255, 255, 0.12); color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 12px;
+    font-size: 1.4rem; line-height: 1; cursor: pointer; font-family: inherit;
+  }
+  .header-menu-btn:hover { background: rgba(255, 255, 255, 0.22); }
+  .header-menu {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; align-items: stretch; gap: 10px;
+    padding: 14px 16px 16px; background: var(--accent-dark);
+    box-shadow: 0 12px 18px rgba(0, 0, 0, 0.25);
+  }
+  .header-menu.open { display: flex; }
+  /* Same width, centred text, finger-sized. */
+  .header-menu .header-nav-btn {
+    width: 100%; min-height: 48px; padding: 12px 16px; font-size: 1rem; text-align: center;
+  }
 }
-
-.app-header-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
 
 .header-nav-btn {
   background: rgba(255, 255, 255, 0.12);
@@ -166,8 +187,11 @@ h3 { margin: 18px 0 8px; font-size: 1rem; }
 .hero-text-list li { margin-bottom: 4px; }
 .hero-closing { padding-top: 4px; }
 .hero-closing .btn-row { flex-wrap: nowrap; gap: 16px; justify-content: center; }
+.hero-closing .btn-row .btn, .home-bottom-cta .btn { min-width: 200px; }
+/* Phones: the Start and Install buttons stack, same width, centred. */
 @media (max-width: 560px) {
-  .hero-closing .btn-row { flex-wrap: wrap; }
+  .hero-closing .btn-row, .home-bottom-cta { flex-direction: column; align-items: stretch; flex-wrap: wrap; }
+  .hero-closing .btn-row .btn, .home-bottom-cta .btn { width: 100%; min-width: 0; }
 }
 @media (max-width: 760px) {
   .hero-grid { grid-template-columns: 1fr; }
@@ -429,6 +453,15 @@ input[type="text"], input[type="email"], textarea {
    left-aligned .btn-row default used elsewhere) with extra bottom margin so
    it doesn't crowd the copyright note directly below it. */
 .home-bottom-cta { justify-content: center; margin-top: 24px; margin-bottom: 24px; }
+
+/* iPhone / iPad "Add to Home Screen" steps and the "installed" note */
+.install-steps { margin: 0 0 18px; padding-left: 22px; line-height: 1.6; }
+.install-toast {
+  position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 1100;
+  max-width: calc(100% - 32px); padding: 12px 18px; border-radius: 12px; text-align: center;
+  background: var(--accent-dark); color: #fff; font-weight: 600; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+.install-toast[hidden] { display: none; }
 
 .section-list { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
 .section-item {
@@ -801,7 +834,6 @@ figure.learn-pic figcaption { font-size: 0.8rem; color: var(--text-muted); }
 @media (max-width: 640px) {
   .app-header { padding: 10px 12px; gap: 8px; }
   .app-brand { font-size: 0.95rem; min-width: 0; line-height: 1.25; }
-  .app-header-right { gap: 6px; }
   .header-nav-btn { padding: 7px 10px; font-size: 0.8rem; }
 }
 @media (max-width: 360px) {

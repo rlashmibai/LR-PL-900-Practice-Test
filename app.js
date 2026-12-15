@@ -111,6 +111,78 @@ const DB = {
   },
 };
 
+// ---------- Header ☰ menu (phones and upright tablets) ----------
+function closeHeaderMenu() {
+  const menu = document.getElementById("headerMenu");
+  const btn = document.getElementById("headerMenuBtn");
+  menu.classList.remove("open");
+  btn.setAttribute("aria-expanded", "false");
+  btn.textContent = "☰";
+}
+
+// ---------- Install App button (desktop shortcut / Home Screen icon) ----------
+let installPrompt = null; // set when the browser says this site can be installed
+const IS_IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+function isInstalledApp() {
+  return window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+}
+
+// Chrome and Edge announce that the site can be installed. iPhone and iPad never do,
+// so they always get the button, which shows the Add to Home Screen steps. Nothing
+// is shown in other browsers or inside the installed app.
+function updateInstallButtons() {
+  const show = !isInstalledApp() && (!!installPrompt || IS_IOS);
+  document.querySelectorAll(".install-app-btn").forEach((b) => { b.hidden = !show; });
+}
+
+function showInstallToast(message) {
+  const toast = document.getElementById("installToast");
+  toast.textContent = message;
+  toast.hidden = false;
+  clearTimeout(showInstallToast.timer);
+  showInstallToast.timer = setTimeout(() => { toast.hidden = true; }, 6000);
+}
+
+window.addEventListener("beforeinstallprompt", (e) => {
+  e.preventDefault(); // keep the browser's own prompt back until the visitor clicks Install App
+  installPrompt = e;
+  updateInstallButtons();
+});
+window.addEventListener("appinstalled", () => {
+  installPrompt = null;
+  updateInstallButtons();
+  showInstallToast("Installed. Open LR PL900 from your desktop or Home Screen.");
+});
+
+async function onInstallClick() {
+  if (installPrompt) {
+    const promptEvent = installPrompt;
+    installPrompt = null; // a browser prompt can only be used once
+    promptEvent.prompt(); // must run straight from the click
+    await promptEvent.userChoice;
+    updateInstallButtons();
+  } else if (IS_IOS) {
+    openInstallHelp();
+  }
+}
+
+function openInstallHelp() {
+  const overlay = document.getElementById("installHelpOverlay");
+  const close = () => {
+    overlay.classList.add("hidden");
+    overlay.onclick = null;
+    document.getElementById("installHelpCloseBtn").onclick = null;
+    document.removeEventListener("keydown", onKeydown);
+  };
+  const onKeydown = (e) => { if (e.key === "Escape") close(); };
+  overlay.classList.remove("hidden");
+  overlay.onclick = (e) => { if (e.target === overlay) close(); };
+  document.getElementById("installHelpCloseBtn").onclick = close;
+  document.addEventListener("keydown", onKeydown);
+  document.getElementById("installHelpCloseBtn").focus();
+}
+
 // ---------- App state ----------
 let ALL_QUESTIONS = [];
 let session = null; // active test session
@@ -152,9 +224,10 @@ function show(viewId, fromHistory) {
   document.querySelectorAll(".view").forEach((v) => v.classList.remove("active"));
   document.getElementById(viewId).classList.add("active");
   document.querySelector(".container").classList.toggle("wide", viewId === "view-test");
-  // No "Start" button in the header while a test is running or paused, so a
-  // stray click can't walk away from it.
-  document.getElementById("headerStartBtn").hidden = viewId === "view-test" || viewId === "view-paused-test";
+  // No Start or Install button in the header while a test is running or paused,
+  // so a stray click can't walk away from it (see body.test-active in style.css).
+  document.body.classList.toggle("test-active", viewId === "view-test" || viewId === "view-paused-test");
+  closeHeaderMenu();
   // Switching views doesn't reset scroll position on its own — without this,
   // starting a test (or any other view switch) from partway down a long page
   // (e.g. the Choose Test grid) leaves the new view rendering mid-page instead
@@ -174,6 +247,7 @@ function show(viewId, fromHistory) {
 }
 
 function closeOpenPopups() {
+  document.getElementById("installHelpOverlay").classList.add("hidden");
   if (!document.getElementById("modeModalOverlay").classList.contains("hidden")) {
     document.getElementById("modeModalCancelBtn").click();
   }
@@ -1111,6 +1185,32 @@ async function boot() {
   // Header About / Contact links, available from anywhere in the app
   document.getElementById("headerAboutBtn").addEventListener("click", () => show("view-about"));
   document.getElementById("headerContactBtn").addEventListener("click", () => show("view-contact"));
+
+  // ☰ menu button, and closing the menu by choosing an item, clicking elsewhere or Escape
+  const menuBtn = document.getElementById("headerMenuBtn");
+  menuBtn.addEventListener("click", () => {
+    const menu = document.getElementById("headerMenu");
+    const open = !menu.classList.contains("open");
+    menu.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.textContent = open ? "✕" : "☰";
+  });
+  document.getElementById("headerMenu").addEventListener("click", (e) => {
+    if (e.target.closest("button")) closeHeaderMenu();
+  });
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".app-header")) closeHeaderMenu();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && document.getElementById("headerMenu").classList.contains("open")) {
+      closeHeaderMenu();
+      menuBtn.focus();
+    }
+  });
+
+  // Install App buttons (header menu, top and bottom of the home page)
+  document.querySelectorAll(".install-app-btn").forEach((b) => b.addEventListener("click", onInstallClick));
+  updateInstallButtons();
   document.getElementById("aboutGoHomeBtn").addEventListener("click", goHome);
   document.getElementById("contactGoHomeBtn").addEventListener("click", goHome);
   document.getElementById("contactForm").addEventListener("submit", onContactSubmit);
