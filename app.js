@@ -124,6 +124,8 @@ function closeHeaderMenu() {
 let installPrompt = null; // set when the browser says this site can be installed
 const IS_IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
+const IS_IOS_OTHER_BROWSER = IS_IOS && /CriOS|FxiOS|EdgiOS/.test(navigator.userAgent);
+
 function isInstalledApp() {
   return window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 }
@@ -163,21 +165,9 @@ async function onInstallClick() {
     await promptEvent.userChoice;
     updateInstallButtons();
   } else if (IS_IOS) {
-    // Apple lets no website install itself. The nearest thing to one tap: open the
-    // phone's own share sheet, where "Add to Home Screen" is one tap away. The steps
-    // box shows only if the share sheet cannot open (for example inside the WhatsApp browser).
-    if (navigator.share) {
-      showInstallToast("Choose Add to Home Screen from the list.");
-      try {
-        await navigator.share({ title: "LR PL900 Practice Test", url: location.href.split("#")[0] });
-        document.getElementById("installToast").hidden = true;
-      } catch (e) {
-        document.getElementById("installToast").hidden = true;
-        if (e && e.name !== "AbortError") openInstallHelp();
-      }
-    } else {
-      openInstallHelp();
-    }
+    // Apple lets no website install itself, so show the steps. (A share sheet opened
+    // from the page does not offer "Add to Home Screen" in every browser.)
+    openInstallHelp();
   }
 }
 
@@ -190,6 +180,9 @@ function openInstallHelp() {
     document.removeEventListener("keydown", onKeydown);
   };
   const onKeydown = (e) => { if (e.key === "Escape") close(); };
+  document.getElementById("installStep1").innerHTML = IS_IOS_OTHER_BROWSER
+    ? "Tap the <strong>Share</strong> button (the square with an arrow) in the address bar at the top."
+    : "Tap the <strong>Share</strong> button (the square with an arrow).";
   overlay.classList.remove("hidden");
   overlay.onclick = (e) => { if (e.target === overlay) close(); };
   document.getElementById("installHelpCloseBtn").onclick = close;

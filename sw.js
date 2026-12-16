@@ -1,7 +1,7 @@
 // Minimal service worker: caches the app shell so the site is installable
 // and works offline for a repeat visitor. Bump CACHE_NAME when app files change
 // to force clients to pick up the new version.
-const CACHE_NAME = "pl900-shell-v144";
+const CACHE_NAME = "pl900-shell-v145";
 // Question pictures. Kept across releases so they are not downloaded again each time.
 const PICTURE_CACHE = "pl900-pictures";
 const APP_SHELL = [
