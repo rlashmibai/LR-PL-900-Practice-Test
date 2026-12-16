@@ -163,7 +163,21 @@ async function onInstallClick() {
     await promptEvent.userChoice;
     updateInstallButtons();
   } else if (IS_IOS) {
-    openInstallHelp();
+    // Apple lets no website install itself. The nearest thing to one tap: open the
+    // phone's own share sheet, where "Add to Home Screen" is one tap away. The steps
+    // box shows only if the share sheet cannot open (for example inside the WhatsApp browser).
+    if (navigator.share) {
+      showInstallToast("Choose Add to Home Screen from the list.");
+      try {
+        await navigator.share({ title: "LR PL900 Practice Test", url: location.href.split("#")[0] });
+        document.getElementById("installToast").hidden = true;
+      } catch (e) {
+        document.getElementById("installToast").hidden = true;
+        if (e && e.name !== "AbortError") openInstallHelp();
+      }
+    } else {
+      openInstallHelp();
+    }
   }
 }
 
