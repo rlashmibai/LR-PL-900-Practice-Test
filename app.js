@@ -136,6 +136,20 @@ function isInstalledApp() {
 function updateInstallButtons() {
   const show = !isInstalledApp() && (!!installPrompt || IS_IOS);
   document.querySelectorAll(".install-app-btn").forEach((b) => { b.hidden = !show; });
+  // The small "Install Shortcut App?" bar, until the visitor answers it.
+  const bar = document.getElementById("installBar");
+  bar.hidden = !show || installBarAnswered;
+  document.body.classList.toggle("install-bar-open", !bar.hidden);
+}
+
+// Answered bars stay away until the tab is closed; nothing is kept after that.
+let installBarAnswered = false;
+try { installBarAnswered = sessionStorage.getItem("pl900_install_bar") === "answered"; } catch (e) { /* storage blocked */ }
+
+function answerInstallBar() {
+  installBarAnswered = true;
+  try { sessionStorage.setItem("pl900_install_bar", "answered"); } catch (e) { /* storage blocked */ }
+  updateInstallButtons();
 }
 
 function showInstallToast(message) {
@@ -1217,6 +1231,11 @@ async function boot() {
 
   // Install App buttons (header menu, top and bottom of the home page)
   document.querySelectorAll(".install-app-btn").forEach((b) => b.addEventListener("click", onInstallClick));
+  document.getElementById("installBarYesBtn").addEventListener("click", () => {
+    onInstallClick(); // first, so the browser's install box opens straight from this click
+    answerInstallBar();
+  });
+  document.getElementById("installBarNoBtn").addEventListener("click", answerInstallBar);
   updateInstallButtons();
   document.getElementById("aboutGoHomeBtn").addEventListener("click", goHome);
   document.getElementById("contactGoHomeBtn").addEventListener("click", goHome);

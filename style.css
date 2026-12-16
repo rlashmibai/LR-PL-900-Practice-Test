@@ -472,6 +472,25 @@ input[type="text"], input[type="email"], textarea {
 }
 .install-toast[hidden] { display: none; }
 
+/* "Install Shortcut App?" bar: bottom of the screen, never over a running test. */
+.install-bar {
+  position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 950;
+  width: max-content; max-width: calc(100% - 20px); box-sizing: border-box;
+  display: flex; align-items: center; gap: 10px; padding: 10px 14px;
+  background: var(--accent-dark); color: #fff; border-radius: 14px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.install-bar[hidden], body.test-active .install-bar { display: none; }
+.install-bar-text { font-weight: 700; margin-right: 4px; }
+.install-bar .btn { padding: 8px 18px; min-height: 40px; }
+/* Room so the bar never covers the end of the page or the back-to-top button. */
+body.install-bar-open:not(.test-active) { padding-bottom: 80px; }
+body.install-bar-open:not(.test-active) .back-to-top { bottom: 84px; }
+@media (max-width: 560px) {
+  .install-bar { left: 10px; right: 10px; bottom: 10px; transform: none; width: auto; max-width: none; gap: 8px; padding: 10px; }
+  .install-bar-text { flex: 1; font-size: 0.95rem; line-height: 1.3; }
+  .install-bar .btn { padding: 8px 14px; }
+}
+
 .section-list { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
 .section-item {
   display: flex; justify-content: space-between; align-items: center;
