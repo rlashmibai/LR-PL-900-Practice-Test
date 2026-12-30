@@ -79,6 +79,10 @@ That is why I created this practice test.
 
 I wanted a simple, practical place where learners could test themselves, revisit topics they found difficult, and build confidence before sitting for the actual exam.
 
+## Connected Tools
+
+**Microsoft Learn MCP connector:** connected in my Claude app. MCP (Model Context Protocol) is a standard that lets an AI assistant work with another service, and this connector lets it search official Microsoft Learn documentation when I ask.
+
 ## About the Creator
 
 Lashmi Bai Ravindrapandian is a Strategic PMO and Digital Transformation Leader with 14+ years of experience helping organizations deliver large transformation programs.
