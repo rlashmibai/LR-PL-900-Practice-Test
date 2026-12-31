@@ -85,7 +85,7 @@ I wanted a simple, practical place where learners could test themselves, revisit
 
 ## About the Creator
 
-Lashmi Bai Ravindrapandian is a Strategic PMO and Digital Transformation Leader with 14+ years of experience helping organizations deliver large transformation programs.
+Lashmi Bai Ravindrapandian is a Strategic PMO & Product Manager with 14+ years of experience helping organizations deliver large transformation programs.
 
 Over the years, I have partnered closely with business and technology leaders to drive delivery excellence, strengthen governance, lead product management initiatives, and simplify operations.
 
